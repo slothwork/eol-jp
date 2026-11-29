@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-11-28T00:08:17+00:00",
+  "updatedAt": "2026-11-29T00:08:34+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -13563,6 +13563,48 @@
       "release": "8",
       "from": "2030-12-31",
       "to": "2032-12-31"
+    },
+    {
+      "detectedAt": "2026-11-29T00:08:34+00:00",
+      "type": "release-added",
+      "product": "renovate",
+      "label": "Renovate CLI",
+      "release": "45",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-11-29T00:08:34+00:00",
+      "type": "eol-changed",
+      "product": "renovate",
+      "label": "Renovate CLI",
+      "release": "44",
+      "from": null,
+      "to": "2026-11-26"
+    },
+    {
+      "detectedAt": "2026-11-29T00:08:34+00:00",
+      "type": "release-added",
+      "product": "spring-cloud",
+      "label": "Spring Cloud",
+      "release": "2026.0",
+      "eolFrom": "2027-12-31"
+    },
+    {
+      "detectedAt": "2026-11-29T00:08:34+00:00",
+      "type": "release-added",
+      "product": "youtrack",
+      "label": "YouTrack",
+      "release": "2026.3",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-11-29T00:08:34+00:00",
+      "type": "eol-changed",
+      "product": "youtrack",
+      "label": "YouTrack",
+      "release": "2025.3",
+      "from": null,
+      "to": "2026-11-24"
     }
   ]
 }
