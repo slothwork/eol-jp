@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-11-28T07:47:38.301Z",
+  "updatedAt": "2026-11-29T07:25:58.685Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -8658,6 +8658,72 @@
         {
           "slug": "unrealircd",
           "label": "UnrealIRCd"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29T07:25:58.685Z-4a2fc8a7368c",
+      "syncedAt": "2026-11-29T07:25:58.685Z",
+      "sourceGeneratedAt": "2026-11-29T00:08:34+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "f3f367e1bc215dfb8e9ab5beaeb7f21fc2dd473248d7e07a31719c0f7f1c13ec",
+      "afterSha256": "4a2fc8a7368cf90e7b794d289d0175e34493d5eef3891abb2e9501524653fa64",
+      "productCount": 490,
+      "releaseCount": 9492,
+      "changes": {
+        "total": 20,
+        "releaseAdded": 3,
+        "releaseRemoved": 0,
+        "eolChanged": 2,
+        "supportChanged": 0,
+        "latestChanged": 10,
+        "releaseMetadataChanged": 5,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "angular",
+          "label": "Angular"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "ffmpeg",
+          "label": "FFmpeg"
+        },
+        {
+          "slug": "kirby",
+          "label": "Kirby"
+        },
+        {
+          "slug": "metabase",
+          "label": "Metabase"
+        },
+        {
+          "slug": "redhat-satellite",
+          "label": "Red Hat Satellite"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "spring-cloud",
+          "label": "Spring Cloud"
+        },
+        {
+          "slug": "ubuntu",
+          "label": "Ubuntu"
+        },
+        {
+          "slug": "vmware-cloud-foundation",
+          "label": "VMware Cloud Foundation"
+        },
+        {
+          "slug": "youtrack",
+          "label": "YouTrack"
         }
       ]
     }
