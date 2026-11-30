@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2.1",
-  "generatedAt": "2026-11-29T00:08:34+00:00",
+  "generatedAt": "2026-11-30T00:09:08+00:00",
   "sourceUrl": "https://endoflife.date/api/v1/products/full",
   "products": [
     {
@@ -31931,8 +31931,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.10.16.15",
-            "date": "2026-11-28",
+            "name": "26.10.17.2",
+            "date": "2026-11-29",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -31948,8 +31948,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.9.41.4",
-            "date": "2026-11-27",
+            "name": "26.9.42.15",
+            "date": "2026-11-29",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -31965,8 +31965,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.8.50.9",
-            "date": "2026-11-28",
+            "name": "26.8.51.4",
+            "date": "2026-11-29",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32050,8 +32050,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.3.74.3",
-            "date": "2026-11-28",
+            "name": "26.3.75.5",
+            "date": "2026-11-29",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -88155,9 +88155,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "1.6.45",
-            "date": "2026-07-09",
-            "link": "https://github.com/memcached/memcached/wiki/ReleaseNotes1645"
+            "name": "1.6.46",
+            "date": "2026-11-28",
+            "link": "https://github.com/memcached/memcached/wiki/ReleaseNotes1646"
           }
         },
         {
@@ -118540,9 +118540,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "12.24.0",
-            "date": "2026-11-26",
-            "link": "https://github.com/pnpm/pnpm/releases/tag/v12.24.0"
+            "name": "12.25.0",
+            "date": "2026-11-29",
+            "link": "https://github.com/pnpm/pnpm/releases/tag/v12.25.0"
           }
         },
         {
@@ -151330,6 +151330,23 @@
       },
       "releases": [
         {
+          "name": "8.2",
+          "label": "8.2",
+          "codename": null,
+          "releaseDate": "2026-11-28",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": "2027-07-31",
+          "eolFrom": "2027-07-31",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "8.2.0",
+            "date": "2026-11-28",
+            "link": "https://symfony.com/blog/symfony-8-2-0-released"
+          }
+        },
+        {
           "name": "8.1",
           "label": "8.1",
           "codename": null,
@@ -152479,8 +152496,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-11-29",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "3.3.5",
             "date": "2026-05-25",

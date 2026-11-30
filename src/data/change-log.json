@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-11-29T00:08:34+00:00",
+  "updatedAt": "2026-11-30T00:09:08+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -13605,6 +13605,14 @@
       "release": "2025.3",
       "from": null,
       "to": "2026-11-24"
+    },
+    {
+      "detectedAt": "2026-11-30T00:09:08+00:00",
+      "type": "release-added",
+      "product": "symfony",
+      "label": "Symfony",
+      "release": "8.2",
+      "eolFrom": "2027-07-31"
     }
   ]
 }
