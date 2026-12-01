@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-11-30T08:20:24.455Z",
+  "updatedAt": "2026-12-01T16:04:06.086Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -8766,6 +8766,92 @@
         {
           "slug": "tarantool",
           "label": "Tarantool"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01T16:04:06.086Z-c2872d7c1c4e",
+      "syncedAt": "2026-12-01T16:04:06.086Z",
+      "sourceGeneratedAt": "2026-12-01T01:43:41+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "eb751731eb1282a5f7afb9dc53d3b2c6141128138326a53d273401a3ca35689b",
+      "afterSha256": "c2872d7c1c4e992dbf973bba4eb285de49f105d21dc0c134b80d233fb0acc49d",
+      "productCount": 490,
+      "releaseCount": 9493,
+      "changes": {
+        "total": 22,
+        "releaseAdded": 0,
+        "releaseRemoved": 0,
+        "eolChanged": 2,
+        "supportChanged": 0,
+        "latestChanged": 6,
+        "releaseMetadataChanged": 13,
+        "productMetadataChanged": 1
+      },
+      "affectedProducts": [
+        {
+          "slug": "adonisjs",
+          "label": "AdonisJS"
+        },
+        {
+          "slug": "ansible-core",
+          "label": "Ansible-core"
+        },
+        {
+          "slug": "claude",
+          "label": "Anthropic Claude"
+        },
+        {
+          "slug": "azure-kubernetes-service",
+          "label": "Azure Kubernetes Service"
+        },
+        {
+          "slug": "cnspec",
+          "label": "cnspec"
+        },
+        {
+          "slug": "ibm-aix",
+          "label": "IBM AIX"
+        },
+        {
+          "slug": "libreoffice",
+          "label": "LibreOffice"
+        },
+        {
+          "slug": "looker",
+          "label": "Looker"
+        },
+        {
+          "slug": "pnpm",
+          "label": "pnpm"
+        },
+        {
+          "slug": "podman",
+          "label": "Podman"
+        },
+        {
+          "slug": "redhat-build-of-openjdk",
+          "label": "Red Hat build of OpenJDK"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "spring-boot",
+          "label": "Spring Boot"
+        },
+        {
+          "slug": "spring-framework",
+          "label": "Spring Framework"
+        },
+        {
+          "slug": "ubuntu",
+          "label": "Ubuntu"
+        },
+        {
+          "slug": "vmware-cloud-foundation",
+          "label": "VMware Cloud Foundation"
         }
       ]
     }
