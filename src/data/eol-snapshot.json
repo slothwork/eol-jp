@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2.1",
-  "generatedAt": "2026-11-30T00:09:08+00:00",
+  "generatedAt": "2026-12-01T01:43:41+00:00",
   "sourceUrl": "https://endoflife.date/api/v1/products/full",
   "products": [
     {
@@ -25,9 +25,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "7.7.1",
-            "date": "2026-11-27",
-            "link": "https://github.com/adonisjs/core/releases/tag/v7.7.1"
+            "name": "7.7.2",
+            "date": "2026-11-30",
+            "link": "https://github.com/adonisjs/core/releases/tag/v7.7.2"
           }
         },
         {
@@ -6359,7 +6359,7 @@
           "name": "2.22",
           "label": "2.22",
           "codename": null,
-          "releaseDate": "2026-11-02",
+          "releaseDate": "2026-11-30",
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
@@ -6415,8 +6415,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-11-30",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "2.19.15",
             "date": "2026-11-02",
@@ -7170,8 +7170,8 @@
           "ltsFrom": null,
           "eoasFrom": "2026-09-30",
           "eolFrom": "2026-11-30",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -18851,7 +18851,7 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-11-30",
-          "isEol": false,
+          "isEol": true,
           "isMaintained": true,
           "latest": {
             "name": null,
@@ -18903,7 +18903,7 @@
           "eoasFrom": null,
           "eolFrom": "2025-11-01",
           "isEol": true,
-          "isMaintained": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -32363,9 +32363,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "14.14.0",
-            "date": "2026-11-24",
-            "link": "https://github.com/mondoohq/cnspec/releases/tag/v14.14.0"
+            "name": "14.15.0",
+            "date": "2026-11-30",
+            "link": "https://github.com/mondoohq/cnspec/releases/tag/v14.15.0"
           }
         },
         {
@@ -62213,8 +62213,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-11-30",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "7.3.2",
             "date": "2023-11-30",
@@ -79172,8 +79172,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-11-30",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "26.2.7",
             "date": "2026-11-03",
@@ -81852,10 +81852,10 @@
         },
         {
           "name": "26.18",
-          "label": "26.18 (Upcoming ESR)",
+          "label": "26.18 (ESR)",
           "codename": null,
           "releaseDate": "2026-09-17",
-          "isLts": false,
+          "isLts": true,
           "ltsFrom": "2026-11-30",
           "eoasFrom": null,
           "eolFrom": "2027-02-28",
@@ -81910,8 +81910,8 @@
           "ltsFrom": "2026-08-31",
           "eoasFrom": null,
           "eolFrom": "2026-11-30",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -118540,9 +118540,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "12.25.0",
+            "name": "12.25.1",
             "date": "2026-11-29",
-            "link": "https://github.com/pnpm/pnpm/releases/tag/v12.25.0"
+            "link": "https://github.com/pnpm/pnpm/releases/tag/v12.25.1"
           }
         },
         {
@@ -118690,7 +118690,7 @@
       "versionCommand": "podman --remote version --format '{{.Server.Version}}'",
       "links": {
         "html": "https://endoflife.date/podman",
-        "releasePolicy": null
+        "releasePolicy": "https://github.com/podman-container-tools/community/blob/main/SUPPORT.md"
       },
       "releases": [
         {
@@ -118746,15 +118746,15 @@
         },
         {
           "name": "5.8",
-          "label": "5.8",
+          "label": "5.8 (LTS)",
           "codename": null,
           "releaseDate": "2026-02-12",
-          "isLts": false,
+          "isLts": true,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2026-09-26",
-          "isEol": true,
-          "isMaintained": false,
+          "eolFrom": "2027-06-07",
+          "isEol": false,
+          "isMaintained": true,
           "latest": {
             "name": "5.8.11",
             "date": "2026-11-24",
@@ -125938,8 +125938,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-11-30",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "1.8.0.472.b08-1",
             "date": "2025-10-16",
@@ -127288,9 +127288,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "45.4.0",
-            "date": "2026-11-28",
-            "link": "https://github.com/renovatebot/renovate/releases/tag/45.4.0"
+            "name": "45.5.0",
+            "date": "2026-11-30",
+            "link": "https://github.com/renovatebot/renovate/releases/tag/45.5.0"
           }
         },
         {
@@ -148037,7 +148037,7 @@
           "name": "4.2",
           "label": "4.2",
           "codename": null,
-          "releaseDate": "2026-11-20",
+          "releaseDate": "2026-11-30",
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
@@ -148503,7 +148503,7 @@
           "name": "7.1",
           "label": "7.1",
           "codename": null,
-          "releaseDate": "2026-11-20",
+          "releaseDate": "2026-11-30",
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
@@ -155007,7 +155007,7 @@
           "isMaintained": true,
           "latest": {
             "name": "26.04.1",
-            "date": "2026-08-27",
+            "date": "2026-08-31",
             "link": "https://wiki.ubuntu.com/ResoluteRaccoon/ReleaseNotes/"
           }
         },
@@ -155075,7 +155075,7 @@
           "isMaintained": true,
           "latest": {
             "name": "24.04.5",
-            "date": "2026-09-10",
+            "date": "2026-09-30",
             "link": "https://wiki.ubuntu.com/NobleNumbat/ReleaseNotes/"
           }
         },
@@ -159109,7 +159109,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2027-09-17",
+          "eolFrom": "2027-11-12",
           "isEol": false,
           "isMaintained": true,
           "latest": {
