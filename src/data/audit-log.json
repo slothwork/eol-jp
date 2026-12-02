@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-01T16:04:06.086Z",
+  "updatedAt": "2026-12-02T21:37:59.023Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -8852,6 +8852,244 @@
         {
           "slug": "vmware-cloud-foundation",
           "label": "VMware Cloud Foundation"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02T21:37:59.023Z-ed3cec1e269d",
+      "syncedAt": "2026-12-02T21:37:59.023Z",
+      "sourceGeneratedAt": "2026-12-02T03:10:49+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "c2872d7c1c4e992dbf973bba4eb285de49f105d21dc0c134b80d233fb0acc49d",
+      "afterSha256": "ed3cec1e269dab70f4055b6fb66e92ff4af799c318c4526e3e741a40ea247aba",
+      "productCount": 490,
+      "releaseCount": 9496,
+      "changes": {
+        "total": 113,
+        "releaseAdded": 3,
+        "releaseRemoved": 0,
+        "eolChanged": 9,
+        "supportChanged": 2,
+        "latestChanged": 90,
+        "releaseMetadataChanged": 9,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "alibaba-dragonwell",
+          "label": "Alibaba Dragonwell"
+        },
+        {
+          "slug": "angular",
+          "label": "Angular"
+        },
+        {
+          "slug": "ansible",
+          "label": "Ansible"
+        },
+        {
+          "slug": "ansible-core",
+          "label": "Ansible-core"
+        },
+        {
+          "slug": "apache-flink",
+          "label": "Apache Flink"
+        },
+        {
+          "slug": "apache-nifi",
+          "label": "Apache NiFi"
+        },
+        {
+          "slug": "argo-cd",
+          "label": "Argo CD"
+        },
+        {
+          "slug": "bamboo",
+          "label": "Bamboo"
+        },
+        {
+          "slug": "bigbluebutton",
+          "label": "BigBlueButton"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "cnspec",
+          "label": "cnspec"
+        },
+        {
+          "slug": "confluence",
+          "label": "Confluence"
+        },
+        {
+          "slug": "contao",
+          "label": "Contao"
+        },
+        {
+          "slug": "craft-cms",
+          "label": "Craft CMS"
+        },
+        {
+          "slug": "discourse",
+          "label": "Discourse"
+        },
+        {
+          "slug": "exim",
+          "label": "Exim"
+        },
+        {
+          "slug": "fedora",
+          "label": "Fedora Linux"
+        },
+        {
+          "slug": "ffmpeg",
+          "label": "FFmpeg"
+        },
+        {
+          "slug": "freedesktop-sdk",
+          "label": "Freedesktop SDK"
+        },
+        {
+          "slug": "ghc",
+          "label": "Glasgow Haskell Compiler (GHC)"
+        },
+        {
+          "slug": "chrome",
+          "label": "Google Chrome"
+        },
+        {
+          "slug": "guzzle",
+          "label": "Guzzle"
+        },
+        {
+          "slug": "consul",
+          "label": "Hashicorp Consul"
+        },
+        {
+          "slug": "jenkins",
+          "label": "Jenkins"
+        },
+        {
+          "slug": "jira-software",
+          "label": "Jira Software"
+        },
+        {
+          "slug": "joomla",
+          "label": "Joomla!"
+        },
+        {
+          "slug": "kde-plasma",
+          "label": "KDE Plasma"
+        },
+        {
+          "slug": "kirby",
+          "label": "Kirby"
+        },
+        {
+          "slug": "knative",
+          "label": "Knative"
+        },
+        {
+          "slug": "laravel",
+          "label": "Laravel"
+        },
+        {
+          "slug": "linux",
+          "label": "Linux Kernel"
+        },
+        {
+          "slug": "mattermost",
+          "label": "Mattermost"
+        },
+        {
+          "slug": "mediawiki",
+          "label": "MediaWiki"
+        },
+        {
+          "slug": "metabase",
+          "label": "Metabase"
+        },
+        {
+          "slug": "neos",
+          "label": "Neos"
+        },
+        {
+          "slug": "nodejs",
+          "label": "Node.js"
+        },
+        {
+          "slug": "nutanix-aos",
+          "label": "Nutanix AOS"
+        },
+        {
+          "slug": "nuxt",
+          "label": "Nuxt"
+        },
+        {
+          "slug": "openai-api-models",
+          "label": "OpenAI API Models"
+        },
+        {
+          "slug": "openssl",
+          "label": "OpenSSL"
+        },
+        {
+          "slug": "opentofu",
+          "label": "OpenTofu"
+        },
+        {
+          "slug": "openzfs",
+          "label": "OpenZFS"
+        },
+        {
+          "slug": "pnpm",
+          "label": "pnpm"
+        },
+        {
+          "slug": "redis",
+          "label": "Redis"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "salt",
+          "label": "Salt"
+        },
+        {
+          "slug": "samba",
+          "label": "Samba"
+        },
+        {
+          "slug": "samsung-mobile",
+          "label": "Samsung Mobile"
+        },
+        {
+          "slug": "ubuntu",
+          "label": "Ubuntu"
+        },
+        {
+          "slug": "veeam-backup-and-replication",
+          "label": "Veeam Backup & Replication"
+        },
+        {
+          "slug": "veeam-backup-for-microsoft-365",
+          "label": "Veeam Backup for Microsoft 365"
+        },
+        {
+          "slug": "veeam-one",
+          "label": "Veeam ONE"
+        },
+        {
+          "slug": "vuetify",
+          "label": "Vuetify"
+        },
+        {
+          "slug": "youtrack",
+          "label": "YouTrack"
         }
       ]
     }
