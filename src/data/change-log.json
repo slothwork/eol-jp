@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-02T03:10:49+00:00",
+  "updatedAt": "2026-12-05T00:07:03+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -13752,6 +13752,223 @@
       "product": "samsung-mobile",
       "label": "Samsung Mobile",
       "release": "galaxy-a04",
+      "from": null,
+      "to": "2026-12-02"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "release-added",
+      "product": "alpine-linux",
+      "label": "Alpine Linux",
+      "release": "3.25",
+      "eolFrom": "2028-11-01"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "eol-changed",
+      "product": "chef-infra-client",
+      "label": "Chef Infra Client",
+      "release": "18",
+      "from": null,
+      "to": "2027-08-31"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "eol-changed",
+      "product": "chef-infra-server",
+      "label": "Chef Infra Server",
+      "release": "15",
+      "from": null,
+      "to": "2026-11-30"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "support-changed",
+      "product": "chef-infra-server",
+      "label": "Chef Infra Server",
+      "release": "15",
+      "from": null,
+      "to": "2026-11-30"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "eol-changed",
+      "product": "chef-inspec",
+      "label": "Chef InSpec",
+      "release": "6",
+      "from": null,
+      "to": "2027-08-31"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "eol-changed",
+      "product": "chef-inspec",
+      "label": "Chef InSpec",
+      "release": "5",
+      "from": "2025-10-16",
+      "to": "2027-08-31"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "eol-changed",
+      "product": "chef-inspec",
+      "label": "Chef InSpec",
+      "release": "4",
+      "from": "2023-11-14",
+      "to": "2026-07-31"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "eol-changed",
+      "product": "chef-supermarket",
+      "label": "Chef Supermarket",
+      "release": "5",
+      "from": null,
+      "to": "2027-05-31"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "release-added",
+      "product": "chef-workstation",
+      "label": "Chef Workstation",
+      "release": "26",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "eol-changed",
+      "product": "chef-workstation",
+      "label": "Chef Workstation",
+      "release": "25",
+      "from": null,
+      "to": "2027-08-31"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "support-changed",
+      "product": "chef-workstation",
+      "label": "Chef Workstation",
+      "release": "25",
+      "from": null,
+      "to": "2026-04-13"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "eol-changed",
+      "product": "looker",
+      "label": "Looker",
+      "release": "26.22",
+      "from": "2027-01-31",
+      "to": "2026-12-31"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "release-added",
+      "product": "mastodon",
+      "label": "Mastodon",
+      "release": "5.0",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "eol-changed",
+      "product": "mastodon",
+      "label": "Mastodon",
+      "release": "4.6",
+      "from": null,
+      "to": "2027-02-20"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "release-added",
+      "product": "mediawiki",
+      "label": "MediaWiki",
+      "release": "1.47",
+      "eolFrom": "2029-11-30"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "release-added",
+      "product": "meilisearch",
+      "label": "Meilisearch",
+      "release": "1.59",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "eol-changed",
+      "product": "meilisearch",
+      "label": "Meilisearch",
+      "release": "1.58",
+      "from": null,
+      "to": "2026-11-30"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "release-added",
+      "product": "motorola-mobility",
+      "label": "Motorola Mobility",
+      "release": "motorola-signature-27",
+      "eolFrom": "2033-11-30"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "release-added",
+      "product": "sonarqube-community",
+      "label": "SonarQube Community Build",
+      "release": "26.12",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "eol-changed",
+      "product": "sonarqube-community",
+      "label": "SonarQube Community Build",
+      "release": "26.11",
+      "from": null,
+      "to": "2026-12-03"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "eol-changed",
+      "product": "sylius",
+      "label": "Sylius",
+      "release": "2.2",
+      "from": "2027-03-31",
+      "to": "2028-12-31"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "support-changed",
+      "product": "sylius",
+      "label": "Sylius",
+      "release": "2.2",
+      "from": "2026-11-30",
+      "to": "2027-12-31"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "release-added",
+      "product": "wireshark",
+      "label": "Wireshark",
+      "release": "5.0",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "support-changed",
+      "product": "wireshark",
+      "label": "Wireshark",
+      "release": "4.6",
+      "from": null,
+      "to": "2026-12-02"
+    },
+    {
+      "detectedAt": "2026-12-05T00:07:03+00:00",
+      "type": "eol-changed",
+      "product": "wireshark",
+      "label": "Wireshark",
+      "release": "4.4",
       "from": null,
       "to": "2026-12-02"
     }
