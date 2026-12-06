@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-05T00:07:03+00:00",
+  "updatedAt": "2026-12-06T00:07:18+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -13971,6 +13971,23 @@
       "release": "4.4",
       "from": null,
       "to": "2026-12-02"
+    },
+    {
+      "detectedAt": "2026-12-06T00:07:18+00:00",
+      "type": "release-added",
+      "product": "kotlin",
+      "label": "Kotlin",
+      "release": "2.5",
+      "eolFrom": "2028-06-02"
+    },
+    {
+      "detectedAt": "2026-12-06T00:07:18+00:00",
+      "type": "eol-changed",
+      "product": "kotlin",
+      "label": "Kotlin",
+      "release": "2.4",
+      "from": null,
+      "to": "2027-12-03"
     }
   ]
 }
