@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-06T07:30:42.943Z",
+  "updatedAt": "2026-12-07T08:08:15.571Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -9462,6 +9462,156 @@
         {
           "slug": "renovate",
           "label": "Renovate CLI"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07T08:08:15.571Z-d7f79ad99709",
+      "syncedAt": "2026-12-07T08:08:15.571Z",
+      "sourceGeneratedAt": "2026-12-07T00:08:06+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "e3b7cccae6eb68e269b95c7dcfb232bf8c83516940256c65f7f887110b90e9cb",
+      "afterSha256": "d7f79ad99709f02fafcfb76be804df6b982b2cac16175c793a3d1e06ae5247e8",
+      "productCount": 490,
+      "releaseCount": 9506,
+      "changes": {
+        "total": 88,
+        "releaseAdded": 1,
+        "releaseRemoved": 0,
+        "eolChanged": 25,
+        "supportChanged": 3,
+        "latestChanged": 29,
+        "releaseMetadataChanged": 22,
+        "productMetadataChanged": 8
+      },
+      "affectedProducts": [
+        {
+          "slug": "ansible",
+          "label": "Ansible"
+        },
+        {
+          "slug": "apache-subversion",
+          "label": "Apache Subversion"
+        },
+        {
+          "slug": "argo-cd",
+          "label": "Argo CD"
+        },
+        {
+          "slug": "artifactory",
+          "label": "Artifactory"
+        },
+        {
+          "slug": "bitbucket",
+          "label": "Bitbucket"
+        },
+        {
+          "slug": "ceph",
+          "label": "Ceph"
+        },
+        {
+          "slug": "checkmk",
+          "label": "Checkmk"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "contour",
+          "label": "Contour"
+        },
+        {
+          "slug": "exim",
+          "label": "Exim"
+        },
+        {
+          "slug": "grafana",
+          "label": "Grafana"
+        },
+        {
+          "slug": "greenlight",
+          "label": "Greenlight"
+        },
+        {
+          "slug": "hashicorp-packer",
+          "label": "Hashicorp Packer"
+        },
+        {
+          "slug": "influxdb",
+          "label": "InfluxDB"
+        },
+        {
+          "slug": "karpenter",
+          "label": "Karpenter"
+        },
+        {
+          "slug": "kyverno",
+          "label": "Kyverno"
+        },
+        {
+          "slug": "linux",
+          "label": "Linux Kernel"
+        },
+        {
+          "slug": "longhorn",
+          "label": "Longhorn"
+        },
+        {
+          "slug": "magento",
+          "label": "Magento"
+        },
+        {
+          "slug": "mautic",
+          "label": "Mautic"
+        },
+        {
+          "slug": "neos",
+          "label": "Neos"
+        },
+        {
+          "slug": "nginx",
+          "label": "nginx"
+        },
+        {
+          "slug": "openbao",
+          "label": "OpenBao"
+        },
+        {
+          "slug": "puppet",
+          "label": "Puppet"
+        },
+        {
+          "slug": "red-hat-openshift",
+          "label": "Red Hat OpenShift"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "shopware",
+          "label": "Shopware"
+        },
+        {
+          "slug": "sourcegraph",
+          "label": "Sourcegraph"
+        },
+        {
+          "slug": "splunk",
+          "label": "Splunk"
+        },
+        {
+          "slug": "teleport",
+          "label": "Teleport"
+        },
+        {
+          "slug": "traefik",
+          "label": "Traefik"
+        },
+        {
+          "slug": "typo3",
+          "label": "TYPO3"
         }
       ]
     }

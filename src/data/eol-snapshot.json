@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2.1",
-  "generatedAt": "2026-12-06T00:07:18+00:00",
+  "generatedAt": "2026-12-07T00:08:06+00:00",
   "sourceUrl": "https://endoflife.date/api/v1/products/full",
   "products": [
     {
@@ -6647,9 +6647,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-12-01",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "14.7.0",
             "date": "2026-12-01",
@@ -14205,10 +14205,10 @@
       "releases": [
         {
           "name": "1.15",
-          "label": "1.15 (LTS)",
+          "label": "1.15",
           "codename": null,
           "releaseDate": "2026-10-08",
-          "isLts": true,
+          "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": null,
@@ -14229,8 +14229,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": null,
-          "isEol": true,
-          "isMaintained": false,
+          "isEol": false,
+          "isMaintained": true,
           "latest": {
             "name": "1.14.5",
             "date": "2024-12-08",
@@ -15644,7 +15644,7 @@
           "name": "3.6",
           "label": "3.6",
           "codename": null,
-          "releaseDate": "2026-11-04",
+          "releaseDate": "2026-11-03",
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
@@ -15653,8 +15653,8 @@
           "isMaintained": true,
           "latest": {
             "name": "3.6.4",
-            "date": "2026-12-01",
-            "link": "https://blog.argoproj.io/argo-cd-v3-6-rc1-is-here-c0b562dc78d1"
+            "date": "2026-12-02",
+            "link": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.4"
           }
         },
         {
@@ -15699,7 +15699,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2026-11-04",
+          "eolFrom": "2026-11-03",
           "isEol": true,
           "isMaintained": false,
           "latest": {
@@ -15721,7 +15721,7 @@
           "isMaintained": false,
           "latest": {
             "name": "3.2.12",
-            "date": "2026-05-12",
+            "date": "2026-05-13",
             "link": "https://github.com/argoproj/argo-cd/releases/tag/v3.2.12"
           }
         },
@@ -15874,7 +15874,7 @@
           "isMaintained": false,
           "latest": {
             "name": "2.8.21",
-            "date": "2024-08-21",
+            "date": "2024-08-22",
             "link": "https://github.com/argoproj/argo-cd/releases/tag/v2.8.21"
           }
         },
@@ -16129,7 +16129,7 @@
           "isMaintained": false,
           "latest": {
             "name": "1.2.5",
-            "date": "2019-10-28",
+            "date": "2019-10-29",
             "link": "https://github.com/argoproj/argo-cd/releases/tag/v1.2.5"
           }
         },
@@ -16318,7 +16318,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2028-01-27",
+          "eolFrom": "2028-04-26",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -16365,11 +16365,11 @@
           "name": "7.133",
           "label": "7.133",
           "codename": null,
-          "releaseDate": "2025-10-30",
+          "releaseDate": "2026-01-22",
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2027-04-30",
+          "eolFrom": "2027-07-22",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -21975,7 +21975,7 @@
           "name": "10.4",
           "label": "10.4",
           "codename": null,
-          "releaseDate": "2026-05-12",
+          "releaseDate": "2026-07-21",
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
@@ -26493,7 +26493,7 @@
       "versionCommand": "ceph --version",
       "links": {
         "html": "https://endoflife.date/ceph",
-        "releasePolicy": "https://docs.ceph.com/en/latest/releases/general/"
+        "releasePolicy": "https://docs.ceph.com/en/latest/releases/"
       },
       "releases": [
         {
@@ -27224,9 +27224,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "2.5",
-            "date": "2026-04-28",
-            "link": "https://checkmk.com/product/latest-version"
+            "name": "2.5.0p22",
+            "date": "2026-11-30",
+            "link": "https://docs.checkmk.com/2.5.0/en/release_notes.html"
           }
         },
         {
@@ -27237,12 +27237,12 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2027-11-06",
+          "eolFrom": "2027-05-06",
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "2.4",
-            "date": "2025-05-06",
+            "name": "2.4.0p42",
+            "date": "2026-11-24",
             "link": "https://checkmk.com/company/newsroom/checkmk-24-integrates-opentelemetry-and-synthetic-testing"
           }
         },
@@ -27258,8 +27258,8 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": "2.3",
-            "date": "2024-04-29",
+            "name": "2.3.0p52",
+            "date": "2026-10-26",
             "link": "https://checkmk.com/company/newsroom/checkmk-takes-application-monitoring-next-level-synthetic-monitoring"
           }
         },
@@ -27275,9 +27275,9 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": "2.2",
-            "date": "2023-05-23",
-            "link": "https://checkmk.com/product/latest-version"
+            "name": "2.2.0p46",
+            "date": "2026-06-12",
+            "link": "https://docs.checkmk.com/2.2.0/en/release_notes.html"
           }
         },
         {
@@ -27292,8 +27292,8 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": "2.1",
-            "date": "2022-05-24",
+            "name": "2.1.0p49",
+            "date": "2024-11-20",
             "link": "https://docs.checkmk.com/2.1.0/en/cmk_versions.html"
           }
         },
@@ -27309,8 +27309,8 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": "2.0",
-            "date": "2021-03-09",
+            "name": "2.0.0p39",
+            "date": "2023-09-25",
             "link": "https://docs.checkmk.com/2.1.0/en/cmk_versions.html"
           }
         }
@@ -31965,8 +31965,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.11.11.13",
-            "date": "2026-12-05",
+            "name": "26.11.12.3",
+            "date": "2026-12-06",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -31982,8 +31982,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.10.22.17",
-            "date": "2026-12-05",
+            "name": "26.10.23.6",
+            "date": "2026-12-06",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -31999,8 +31999,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.9.47.10",
-            "date": "2026-12-05",
+            "name": "26.9.48.3",
+            "date": "2026-12-06",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32016,8 +32016,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.8.56.12",
-            "date": "2026-12-05",
+            "name": "26.8.57.3",
+            "date": "2026-12-06",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -36588,9 +36588,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-05-29",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "1.32.5",
             "date": "2026-04-20",
@@ -36605,9 +36605,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-05-29",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "1.31.6",
             "date": "2026-04-20",
@@ -45388,7 +45388,7 @@
           "latest": {
             "name": "4.100.3",
             "date": "2026-11-28",
-            "link": "https://code.exim.org/exim/exim/releases/tag/exim-4.100.1"
+            "link": "https://code.exim.org/exim/exim/releases/tag/exim-4.100.3"
           }
         },
         {
@@ -46034,7 +46034,7 @@
           "latest": {
             "name": "4.53",
             "date": "2005-09-26",
-            "link": "https://code.exim.org/exim/exim/releases/tag/exim-4_54"
+            "link": "https://code.exim.org/exim/exim/releases/tag/exim-4_53"
           }
         },
         {
@@ -58575,7 +58575,7 @@
       "versionCommand": "# For Grafana >= 13\ngrafana --version\n\n# For Grafana < 13\ngrafana-server -v",
       "links": {
         "html": "https://endoflife.date/grafana",
-        "releasePolicy": null
+        "releasePolicy": "https://grafana.com/docs/grafana/latest/upgrade-guide/when-to-upgrade/"
       },
       "releases": [
         {
@@ -59748,9 +59748,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "3.9.2",
-            "date": "2026-11-18",
-            "link": "https://github.com/bigbluebutton/greenlight/releases/tag/release-3.9.2"
+            "name": "3.9.2.1",
+            "date": "2026-11-19",
+            "link": "https://github.com/bigbluebutton/greenlight/releases/tag/release-3.9.2.1"
           }
         },
         {
@@ -61223,7 +61223,7 @@
       "versionCommand": "packer --version",
       "links": {
         "html": "https://endoflife.date/hashicorp-packer",
-        "releasePolicy": "https://support.hashicorp.com/hc/en-us/articles/360021185113-Support-Period-and-End-of-Life-EOL-Policy"
+        "releasePolicy": "https://web.archive.org/web/20260717205051/https://support.hashicorp.com/hc/en-us/articles/360021185113-Support-Period-and-End-of-Life-EOL-Policy"
       },
       "releases": [
         {
@@ -64297,9 +64297,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-10-02",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "3.10.6",
             "date": "2026-09-04",
@@ -73045,7 +73045,7 @@
       "versionCommand": null,
       "links": {
         "html": "https://endoflife.date/karpenter",
-        "releasePolicy": "https://github.com/kubernetes-sigs/karpenter/blob/main/RELEASE.md"
+        "releasePolicy": "https://karpenter.sh/docs/upgrading/compatibility/#support-policy"
       },
       "releases": [
         {
@@ -73067,15 +73067,15 @@
         },
         {
           "name": "1.14",
-          "label": "1.14",
+          "label": "1.14 (LTS)",
           "codename": null,
           "releaseDate": "2026-07-11",
-          "isLts": false,
+          "isLts": true,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2026-10-10",
-          "isEol": true,
-          "isMaintained": false,
+          "eolFrom": "2027-07-11",
+          "isEol": false,
+          "isMaintained": true,
           "latest": {
             "name": "1.14.4",
             "date": "2026-12-04",
@@ -73152,15 +73152,15 @@
         },
         {
           "name": "1.9",
-          "label": "1.9",
+          "label": "1.9 (LTS)",
           "codename": null,
           "releaseDate": "2026-02-06",
-          "isLts": false,
+          "isLts": true,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2026-03-20",
-          "isEol": true,
-          "isMaintained": false,
+          "eolFrom": "2027-02-06",
+          "isEol": false,
+          "isMaintained": true,
           "latest": {
             "name": "1.9.1",
             "date": "2026-07-08",
@@ -78697,9 +78697,9 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": "1.15.20",
-            "date": "2025-11-05",
-            "link": "https://github.com/kyverno/kyverno/releases/tag/v1.15.20"
+            "name": "1.15.3",
+            "date": "2026-01-27",
+            "link": "https://github.com/kyverno/kyverno/releases/tag/v1.15.3"
           }
         },
         {
@@ -80066,8 +80066,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "7.3.7",
-            "date": "2026-11-30",
+            "name": "7.3.8",
+            "date": "2026-12-06",
             "link": "https://kernelnewbies.org/Linux_7.3"
           }
         },
@@ -80151,8 +80151,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "6.18.66",
-            "date": "2026-11-30",
+            "name": "6.18.67",
+            "date": "2026-12-06",
             "link": "https://kernelnewbies.org/Linux_6.18"
           }
         },
@@ -80253,8 +80253,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "6.12.120",
-            "date": "2026-11-30",
+            "name": "6.12.121",
+            "date": "2026-12-06",
             "link": "https://kernelnewbies.org/Linux_6.12"
           }
         },
@@ -80355,8 +80355,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "6.6.163",
-            "date": "2026-11-23",
+            "name": "6.6.164",
+            "date": "2026-12-06",
             "link": "https://kernelnewbies.org/Linux_6.6"
           }
         },
@@ -80440,8 +80440,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "6.1.193",
-            "date": "2026-11-23",
+            "name": "6.1.194",
+            "date": "2026-12-06",
             "link": "https://kernelnewbies.org/Linux_6.1"
           }
         },
@@ -81676,7 +81676,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2027-11-29",
+          "eolFrom": null,
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -81693,7 +81693,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2027-08-14",
+          "eolFrom": null,
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -81710,9 +81710,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2027-07-29",
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-08-14",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "1.11.3",
             "date": "2026-07-01",
@@ -81727,9 +81727,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2027-03-25",
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-03-13",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "1.10.5",
             "date": "2026-11-27",
@@ -81744,7 +81744,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2026-11-27",
+          "eolFrom": "2025-11-12",
           "isEol": true,
           "isMaintained": false,
           "latest": {
@@ -81761,7 +81761,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2026-07-22",
+          "eolFrom": "2025-07-23",
           "isEol": true,
           "isMaintained": false,
           "latest": {
@@ -83976,7 +83976,7 @@
           "name": "2.4.8",
           "label": "2.4.8",
           "codename": null,
-          "releaseDate": "2025-04-03",
+          "releaseDate": "2025-04-08",
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
@@ -83993,7 +83993,7 @@
           "name": "2.4.7",
           "label": "2.4.7",
           "codename": null,
-          "releaseDate": "2024-04-04",
+          "releaseDate": "2024-04-09",
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
@@ -84010,7 +84010,7 @@
           "name": "2.4.6",
           "label": "2.4.6",
           "codename": null,
-          "releaseDate": "2023-02-28",
+          "releaseDate": "2023-03-14",
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
@@ -84027,7 +84027,7 @@
           "name": "2.4.5",
           "label": "2.4.5",
           "codename": null,
-          "releaseDate": "2022-08-01",
+          "releaseDate": "2022-08-09",
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": "2024-11-25",
@@ -84044,7 +84044,7 @@
           "name": "2.4.4",
           "label": "2.4.4",
           "codename": null,
-          "releaseDate": "2022-03-30",
+          "releaseDate": "2022-04-12",
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": "2024-11-25",
@@ -86686,8 +86686,8 @@
           "releaseDate": "2026-01-20",
           "isLts": false,
           "ltsFrom": null,
-          "eoasFrom": "2026-04-14",
-          "eolFrom": "2026-04-14",
+          "eoasFrom": "2026-03-31",
+          "eolFrom": "2026-03-31",
           "isEol": true,
           "isMaintained": true,
           "latest": {
@@ -86703,7 +86703,7 @@
           "releaseDate": "2025-03-25",
           "isLts": true,
           "ltsFrom": null,
-          "eoasFrom": "2025-09-30",
+          "eoasFrom": "2026-01-26",
           "eolFrom": "2026-09-30",
           "isEol": true,
           "isMaintained": true,
@@ -96070,8 +96070,8 @@
           "releaseDate": "2025-10-10",
           "isLts": true,
           "ltsFrom": null,
-          "eoasFrom": "2026-09-01",
-          "eolFrom": "2027-09-01",
+          "eoasFrom": "2027-04-01",
+          "eolFrom": "2028-04-01",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -98927,7 +98927,7 @@
       "versionCommand": "nginx -v",
       "links": {
         "html": "https://endoflife.date/nginx",
-        "releasePolicy": "https://www.nginx.com/blog/nginx-1-18-1-19-released/#NGINX-Versioning-Explained"
+        "releasePolicy": "https://web.archive.org/web/20240404205903/https://www.nginx.com/blog/nginx-1-18-1-19-released/#NGINX-Versioning-Explained"
       },
       "releases": [
         {
@@ -109481,7 +109481,7 @@
       "versionCommand": "bao version",
       "links": {
         "html": "https://endoflife.date/openbao",
-        "releasePolicy": "https://openbao.org/docs/policies/support/"
+        "releasePolicy": "https://openbao.org/community/policies/support/"
       },
       "releases": [
         {
@@ -122326,7 +122326,7 @@
       "versionCommand": "puppet --version",
       "links": {
         "html": "https://endoflife.date/puppet",
-        "releasePolicy": "https://help.puppet.com/core/8/Content/PuppetCore/platform_lifecycle.htm#Puppetreleasesandlifecycle"
+        "releasePolicy": "https://help.puppet.com/core/8/Content/PuppetCore/platform_lifecycle.htm#PuppetCorelifecycle"
       },
       "releases": [
         {
@@ -126314,7 +126314,7 @@
           "name": "4.21",
           "label": "4.21",
           "codename": null,
-          "releaseDate": "2025-10-21",
+          "releaseDate": "2026-02-03",
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": "2026-09-09",
@@ -127458,9 +127458,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "45.15.3",
-            "date": "2026-12-04",
-            "link": "https://github.com/renovatebot/renovate/releases/tag/45.15.3"
+            "name": "45.16.2",
+            "date": "2026-12-06",
+            "link": "https://github.com/renovatebot/renovate/releases/tag/45.16.2"
           }
         },
         {
@@ -144230,7 +144230,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2028-02-28",
+          "eolFrom": "2031-06-01",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -144247,7 +144247,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": "2025-06-17",
-          "eolFrom": "2028-02-28",
+          "eolFrom": "2029-06-01",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -144264,7 +144264,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": "2024-03-28",
-          "eolFrom": "2027-02-28",
+          "eolFrom": "2027-06-01",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -147853,7 +147853,7 @@
       "versionCommand": null,
       "links": {
         "html": "https://endoflife.date/sourcegraph",
-        "releasePolicy": "https://handbook.sourcegraph.com/departments/engineering/dev/process/releases/"
+        "releasePolicy": "https://sourcegraph.com/docs/self-hosted/updates"
       },
       "releases": [
         {
@@ -147954,6 +147954,23 @@
       },
       "releases": [
         {
+          "name": "10.6",
+          "label": "10.6",
+          "codename": null,
+          "releaseDate": "2026-09-30",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2028-09-30",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "10.6.2",
+            "date": "2026-11-19",
+            "link": "https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.6/"
+          }
+        },
+        {
           "name": "10.4",
           "label": "10.4",
           "codename": null,
@@ -147965,8 +147982,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "10.4.0",
-            "date": "2026-05-18",
+            "name": "10.4.6",
+            "date": "2026-11-24",
             "link": "https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.4/"
           }
         },
@@ -147982,8 +147999,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "10.2.4",
-            "date": "2026-05-29",
+            "name": "10.2.11",
+            "date": "2026-11-30",
             "link": "https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.2/"
           }
         },
@@ -147999,8 +148016,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "10.0.7",
-            "date": "2026-05-29",
+            "name": "10.0.13",
+            "date": "2026-11-24",
             "link": "https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.0/"
           }
         },
@@ -148016,8 +148033,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "9.4.12",
-            "date": "2026-05-29",
+            "name": "9.4.18",
+            "date": "2026-11-24",
             "link": "https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/9.4/"
           }
         },
@@ -148033,8 +148050,8 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": "9.3.13",
-            "date": "2026-05-29",
+            "name": "9.3.14",
+            "date": "2026-06-30",
             "link": "https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/9.3/"
           }
         },
@@ -153670,7 +153687,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
+          "eolFrom": "2027-08-31",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -153687,9 +153704,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": "2025-07-04",
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-11-30",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "17.7.34",
             "date": "2026-11-06",
@@ -154495,9 +154512,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": "2026-11-23",
-          "eolFrom": "2026-11-23",
-          "isEol": true,
-          "isMaintained": false,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
           "latest": {
             "name": "3.7.20",
             "date": "2026-11-23",
@@ -155094,7 +155111,7 @@
           "eoasFrom": "2021-10-31",
           "eolFrom": "2023-04-30",
           "isEol": true,
-          "isMaintained": false,
+          "isMaintained": true,
           "latest": {
             "name": "10.4.63",
             "date": "2026-11-17",
@@ -155143,7 +155160,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": "2017-04-01",
-          "eolFrom": "2018-12-01",
+          "eolFrom": "2018-11-27",
           "isEol": true,
           "isMaintained": false,
           "latest": {
