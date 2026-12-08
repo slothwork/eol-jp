@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-07T08:08:15.571Z",
+  "updatedAt": "2026-12-08T10:54:58.262Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -9612,6 +9612,56 @@
         {
           "slug": "typo3",
           "label": "TYPO3"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08T10:54:58.262Z-b896142142e0",
+      "syncedAt": "2026-12-08T10:54:58.262Z",
+      "sourceGeneratedAt": "2026-12-08T00:07:56+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "d7f79ad99709f02fafcfb76be804df6b982b2cac16175c793a3d1e06ae5247e8",
+      "afterSha256": "b896142142e056d9551d9f5f62041ec94df16a37b1fd1bcef3afbfffcd47a716",
+      "productCount": 490,
+      "releaseCount": 9508,
+      "changes": {
+        "total": 20,
+        "releaseAdded": 2,
+        "releaseRemoved": 0,
+        "eolChanged": 9,
+        "supportChanged": 0,
+        "latestChanged": 9,
+        "releaseMetadataChanged": 0,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "grails",
+          "label": "Apache Grails Framework"
+        },
+        {
+          "slug": "goaccess",
+          "label": "GoAccess"
+        },
+        {
+          "slug": "guzzle",
+          "label": "Guzzle"
+        },
+        {
+          "slug": "haproxy",
+          "label": "HAProxy"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "rocket-chat",
+          "label": "Rocket.Chat"
+        },
+        {
+          "slug": "traefik",
+          "label": "Traefik"
         }
       ]
     }
