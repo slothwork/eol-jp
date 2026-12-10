@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-09T11:19:54.138Z",
+  "updatedAt": "2026-12-10T14:27:13.338Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -9880,6 +9880,264 @@
         {
           "slug": "wordpress",
           "label": "WordPress"
+        },
+        {
+          "slug": "youtrack",
+          "label": "YouTrack"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10T14:27:13.338Z-2e3d2e82f119",
+      "syncedAt": "2026-12-10T14:27:13.338Z",
+      "sourceGeneratedAt": "2026-12-10T13:52:22+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "bfc0b082f00bc81c9751af6f62a89fdd401d030ae9cb5a903d569f87e118c698",
+      "afterSha256": "2e3d2e82f11964215ccb90d58fd8bd2ab38197acb6c09edaee5f94c1665b68e1",
+      "productCount": 490,
+      "releaseCount": 9520,
+      "changes": {
+        "total": 133,
+        "releaseAdded": 5,
+        "releaseRemoved": 0,
+        "eolChanged": 13,
+        "supportChanged": 0,
+        "latestChanged": 102,
+        "releaseMetadataChanged": 13,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "amazon-linux",
+          "label": "Amazon Linux"
+        },
+        {
+          "slug": "angular",
+          "label": "Angular"
+        },
+        {
+          "slug": "apache-flink",
+          "label": "Apache Flink"
+        },
+        {
+          "slug": "grails",
+          "label": "Apache Grails Framework"
+        },
+        {
+          "slug": "argo-cd",
+          "label": "Argo CD"
+        },
+        {
+          "slug": "bitbucket",
+          "label": "Bitbucket"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "cnspec",
+          "label": "cnspec"
+        },
+        {
+          "slug": "coder",
+          "label": "Coder"
+        },
+        {
+          "slug": "composer",
+          "label": "Composer"
+        },
+        {
+          "slug": "concrete-cms",
+          "label": "Concrete CMS"
+        },
+        {
+          "slug": "confluence",
+          "label": "Confluence"
+        },
+        {
+          "slug": "dependency-track",
+          "label": "Dependency-Track"
+        },
+        {
+          "slug": "drupal",
+          "label": "Drupal"
+        },
+        {
+          "slug": "beats",
+          "label": "Elastic Beats"
+        },
+        {
+          "slug": "elasticsearch",
+          "label": "Elasticsearch"
+        },
+        {
+          "slug": "electron",
+          "label": "Electron"
+        },
+        {
+          "slug": "erlang",
+          "label": "Erlang"
+        },
+        {
+          "slug": "gitlab",
+          "label": "GitLab"
+        },
+        {
+          "slug": "cos",
+          "label": "Google Container-Optimized OS (COS)"
+        },
+        {
+          "slug": "google-kubernetes-engine",
+          "label": "Google Kubernetes Engine"
+        },
+        {
+          "slug": "guzzle",
+          "label": "Guzzle"
+        },
+        {
+          "slug": "ionic",
+          "label": "Ionic Framework"
+        },
+        {
+          "slug": "jira-service-management",
+          "label": "Jira Service Management"
+        },
+        {
+          "slug": "jira-software",
+          "label": "Jira Software"
+        },
+        {
+          "slug": "kibana",
+          "label": "Kibana"
+        },
+        {
+          "slug": "kirby",
+          "label": "Kirby"
+        },
+        {
+          "slug": "kubernetes",
+          "label": "Kubernetes"
+        },
+        {
+          "slug": "liquibase",
+          "label": "Liquibase"
+        },
+        {
+          "slug": "logstash",
+          "label": "Logstash"
+        },
+        {
+          "slug": "mautic",
+          "label": "Mautic"
+        },
+        {
+          "slug": "meilisearch",
+          "label": "Meilisearch"
+        },
+        {
+          "slug": "metabase",
+          "label": "Metabase"
+        },
+        {
+          "slug": "micronaut",
+          "label": "Micronaut Framework"
+        },
+        {
+          "slug": "dotnet",
+          "label": "Microsoft .NET"
+        },
+        {
+          "slug": "msexchange",
+          "label": "Microsoft Exchange"
+        },
+        {
+          "slug": "powershell",
+          "label": "Microsoft PowerShell"
+        },
+        {
+          "slug": "sharepoint",
+          "label": "Microsoft SharePoint"
+        },
+        {
+          "slug": "mssqlserver",
+          "label": "Microsoft SQL Server"
+        },
+        {
+          "slug": "visual-studio",
+          "label": "Microsoft Visual Studio"
+        },
+        {
+          "slug": "mongodb",
+          "label": "MongoDB Server"
+        },
+        {
+          "slug": "nginx",
+          "label": "nginx"
+        },
+        {
+          "slug": "nodejs",
+          "label": "Node.js"
+        },
+        {
+          "slug": "numpy",
+          "label": "NumPy"
+        },
+        {
+          "slug": "nutanix-prism",
+          "label": "Nutanix Prism Central"
+        },
+        {
+          "slug": "openwrt",
+          "label": "OpenWrt"
+        },
+        {
+          "slug": "panos",
+          "label": "Palo Alto Networks PAN-OS"
+        },
+        {
+          "slug": "pnpm",
+          "label": "pnpm"
+        },
+        {
+          "slug": "prometheus",
+          "label": "Prometheus"
+        },
+        {
+          "slug": "quarkus-framework",
+          "label": "Quarkus"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "routeros",
+          "label": "RouterOS"
+        },
+        {
+          "slug": "strapi",
+          "label": "Strapi"
+        },
+        {
+          "slug": "tarteaucitron",
+          "label": "tarteaucitron"
+        },
+        {
+          "slug": "truenas",
+          "label": "TrueNAS"
+        },
+        {
+          "slug": "ubuntu",
+          "label": "Ubuntu"
+        },
+        {
+          "slug": "valkey",
+          "label": "Valkey"
+        },
+        {
+          "slug": "vuetify",
+          "label": "Vuetify"
         },
         {
           "slug": "youtrack",
