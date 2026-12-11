@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-10T13:52:22+00:00",
+  "updatedAt": "2026-12-11T00:07:48+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -14639,6 +14639,32 @@
       "release": "25.12",
       "from": null,
       "to": "2027-02-28"
+    },
+    {
+      "detectedAt": "2026-12-11T00:07:48+00:00",
+      "type": "eol-changed",
+      "product": "fedora",
+      "label": "Fedora Linux",
+      "release": "43",
+      "from": "2026-12-01",
+      "to": "2026-12-02"
+    },
+    {
+      "detectedAt": "2026-12-11T00:07:48+00:00",
+      "type": "release-added",
+      "product": "mautic",
+      "label": "Mautic",
+      "release": "7.3",
+      "eolFrom": "2027-12-31"
+    },
+    {
+      "detectedAt": "2026-12-11T00:07:48+00:00",
+      "type": "eol-changed",
+      "product": "teleport",
+      "label": "Teleport",
+      "release": "18",
+      "from": "2027-08-31",
+      "to": "2027-11-30"
     }
   ]
 }
