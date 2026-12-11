@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-10T14:27:13.338Z",
+  "updatedAt": "2026-12-11T15:03:59.534Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -10142,6 +10142,172 @@
         {
           "slug": "youtrack",
           "label": "YouTrack"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11T15:03:59.534Z-45cec033b79d",
+      "syncedAt": "2026-12-11T15:03:59.534Z",
+      "sourceGeneratedAt": "2026-12-11T00:07:48+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "2e3d2e82f11964215ccb90d58fd8bd2ab38197acb6c09edaee5f94c1665b68e1",
+      "afterSha256": "45cec033b79d5d974857ac9b477c6b9c7832f297a8b8d88a05704f49836c6a91",
+      "productCount": 490,
+      "releaseCount": 9521,
+      "changes": {
+        "total": 71,
+        "releaseAdded": 1,
+        "releaseRemoved": 0,
+        "eolChanged": 2,
+        "supportChanged": 0,
+        "latestChanged": 66,
+        "releaseMetadataChanged": 2,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "coldfusion",
+          "label": "Adobe ColdFusion"
+        },
+        {
+          "slug": "apache-maven",
+          "label": "Apache Maven"
+        },
+        {
+          "slug": "authentik",
+          "label": "authentik"
+        },
+        {
+          "slug": "bigbluebutton",
+          "label": "BigBlueButton"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "cnspec",
+          "label": "cnspec"
+        },
+        {
+          "slug": "craft-cms",
+          "label": "Craft CMS"
+        },
+        {
+          "slug": "docker-engine",
+          "label": "Docker Engine"
+        },
+        {
+          "slug": "fedora",
+          "label": "Fedora Linux"
+        },
+        {
+          "slug": "flux",
+          "label": "Flux"
+        },
+        {
+          "slug": "forgejo",
+          "label": "Forgejo"
+        },
+        {
+          "slug": "google-kubernetes-engine",
+          "label": "Google Kubernetes Engine"
+        },
+        {
+          "slug": "gradle",
+          "label": "Gradle"
+        },
+        {
+          "slug": "guzzle",
+          "label": "Guzzle"
+        },
+        {
+          "slug": "julia",
+          "label": "Julia"
+        },
+        {
+          "slug": "kuma",
+          "label": "Kuma"
+        },
+        {
+          "slug": "laravel",
+          "label": "Laravel"
+        },
+        {
+          "slug": "mastodon",
+          "label": "Mastodon"
+        },
+        {
+          "slug": "mautic",
+          "label": "Mautic"
+        },
+        {
+          "slug": "meilisearch",
+          "label": "Meilisearch"
+        },
+        {
+          "slug": "metabase",
+          "label": "Metabase"
+        },
+        {
+          "slug": "nextcloud",
+          "label": "Nextcloud"
+        },
+        {
+          "slug": "nexus",
+          "label": "Nexus Repository"
+        },
+        {
+          "slug": "otobo",
+          "label": "OTOBO"
+        },
+        {
+          "slug": "pgadmin",
+          "label": "pgAdmin"
+        },
+        {
+          "slug": "phoenix-framework",
+          "label": "Phoenix Framework"
+        },
+        {
+          "slug": "pnpm",
+          "label": "pnpm"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "samba",
+          "label": "Samba"
+        },
+        {
+          "slug": "sourcegraph",
+          "label": "Sourcegraph"
+        },
+        {
+          "slug": "symfony",
+          "label": "Symfony"
+        },
+        {
+          "slug": "teleport",
+          "label": "Teleport"
+        },
+        {
+          "slug": "traefik",
+          "label": "Traefik"
+        },
+        {
+          "slug": "ubuntu",
+          "label": "Ubuntu"
+        },
+        {
+          "slug": "umbraco",
+          "label": "Umbraco CMS"
+        },
+        {
+          "slug": "vinyl-cache",
+          "label": "Vinyl Cache"
         }
       ]
     }
