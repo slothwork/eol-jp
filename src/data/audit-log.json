@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-11T15:03:59.534Z",
+  "updatedAt": "2026-12-12T14:46:56.491Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -10308,6 +10308,196 @@
         {
           "slug": "vinyl-cache",
           "label": "Vinyl Cache"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12T14:46:56.491Z-cd984ecf33b6",
+      "syncedAt": "2026-12-12T14:46:56.491Z",
+      "sourceGeneratedAt": "2026-12-12T13:05:48+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "45cec033b79d5d974857ac9b477c6b9c7832f297a8b8d88a05704f49836c6a91",
+      "afterSha256": "cd984ecf33b6dcb6b2c83cd51699179616c08fe089dde8b2442243bb72f57697",
+      "productCount": 490,
+      "releaseCount": 9539,
+      "changes": {
+        "total": 89,
+        "releaseAdded": 18,
+        "releaseRemoved": 0,
+        "eolChanged": 17,
+        "supportChanged": 6,
+        "latestChanged": 29,
+        "releaseMetadataChanged": 19,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "amazon-cdk",
+          "label": "Amazon CDK"
+        },
+        {
+          "slug": "amazon-linux",
+          "label": "Amazon Linux"
+        },
+        {
+          "slug": "apache-airflow",
+          "label": "Apache Airflow"
+        },
+        {
+          "slug": "api-platform",
+          "label": "API Platform"
+        },
+        {
+          "slug": "azure-devops-server",
+          "label": "Azure DevOps Server"
+        },
+        {
+          "slug": "bigbluebutton",
+          "label": "BigBlueButton"
+        },
+        {
+          "slug": "bitbucket",
+          "label": "Bitbucket"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "coder",
+          "label": "Coder"
+        },
+        {
+          "slug": "contao",
+          "label": "Contao"
+        },
+        {
+          "slug": "emberjs",
+          "label": "Ember"
+        },
+        {
+          "slug": "eslint",
+          "label": "ESLint"
+        },
+        {
+          "slug": "gatekeeper",
+          "label": "Gatekeeper"
+        },
+        {
+          "slug": "git",
+          "label": "Git"
+        },
+        {
+          "slug": "godot",
+          "label": "Godot"
+        },
+        {
+          "slug": "grafana",
+          "label": "Grafana"
+        },
+        {
+          "slug": "greenlight",
+          "label": "Greenlight"
+        },
+        {
+          "slug": "gstreamer",
+          "label": "GStreamer"
+        },
+        {
+          "slug": "ibm-aix",
+          "label": "IBM AIX"
+        },
+        {
+          "slug": "intel-processors",
+          "label": "Intel Processors"
+        },
+        {
+          "slug": "jira-software",
+          "label": "Jira Software"
+        },
+        {
+          "slug": "kde-plasma",
+          "label": "KDE Plasma"
+        },
+        {
+          "slug": "ldap-account-manager",
+          "label": "LDAP Account Manager"
+        },
+        {
+          "slug": "metabase",
+          "label": "Metabase"
+        },
+        {
+          "slug": "micronaut",
+          "label": "Micronaut Framework"
+        },
+        {
+          "slug": "msexchange",
+          "label": "Microsoft Exchange"
+        },
+        {
+          "slug": "surface",
+          "label": "Microsoft Surface"
+        },
+        {
+          "slug": "visual-studio",
+          "label": "Microsoft Visual Studio"
+        },
+        {
+          "slug": "neo4j",
+          "label": "Neo4j"
+        },
+        {
+          "slug": "nexus",
+          "label": "Nexus Repository"
+        },
+        {
+          "slug": "openai-api-models",
+          "label": "OpenAI API Models"
+        },
+        {
+          "slug": "panos",
+          "label": "Palo Alto Networks PAN-OS"
+        },
+        {
+          "slug": "react-native",
+          "label": "React Native"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "rtpengine",
+          "label": "rtpengine"
+        },
+        {
+          "slug": "samsung-mobile",
+          "label": "Samsung Mobile"
+        },
+        {
+          "slug": "statamic",
+          "label": "Statamic"
+        },
+        {
+          "slug": "teleport",
+          "label": "Teleport"
+        },
+        {
+          "slug": "truenas",
+          "label": "TrueNAS"
+        },
+        {
+          "slug": "ubuntu",
+          "label": "Ubuntu"
+        },
+        {
+          "slug": "umbraco",
+          "label": "Umbraco CMS"
+        },
+        {
+          "slug": "unity",
+          "label": "Unity"
         }
       ]
     }

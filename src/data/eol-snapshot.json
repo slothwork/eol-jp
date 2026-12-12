@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2.1",
-  "generatedAt": "2026-12-11T00:07:48+00:00",
+  "generatedAt": "2026-12-12T13:05:48+00:00",
   "sourceUrl": "https://endoflife.date/api/v1/products/full",
   "products": [
     {
@@ -1617,9 +1617,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "2.278.0",
-            "date": "2026-11-20",
-            "link": "https://github.com/aws/aws-cdk/releases/tag/v2.278.0"
+            "name": "2.279.0",
+            "date": "2026-12-11",
+            "link": "https://github.com/aws/aws-cdk/releases/tag/v2.279.0"
           }
         }
       ]
@@ -2925,8 +2925,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "2023.12.20261204.0",
-            "date": "2026-12-09",
+            "name": "2023.12.20261209.0",
+            "date": "2026-12-12",
             "link": "https://aws.amazon.com/about-aws/whats-new/2023/03/amazon-linux-2023/"
           }
         },
@@ -2942,8 +2942,8 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": "2.0.20261208.0",
-            "date": "2026-12-09",
+            "name": "2.0.20261209.0",
+            "date": "2026-12-12",
             "link": "https://aws.amazon.com/about-aws/whats-new/2018/06/announcing-amazon-linux-2-with-long-term-support/"
           }
         },
@@ -8127,9 +8127,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "3.4.0",
-            "date": "2026-11-06",
-            "link": "https://airflow.apache.org/docs/apache-airflow/stable/release_notes.html#airflow-3-4-0-2026-11-06"
+            "name": "3.4.1",
+            "date": "2026-12-11",
+            "link": "https://airflow.apache.org/docs/apache-airflow/stable/release_notes.html#airflow-3-4-1-2026-12-11"
           }
         },
         {
@@ -14533,9 +14533,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "5.0.13",
-            "date": "2026-12-08",
-            "link": "https://github.com/api-platform/core/releases/tag/v5.0.13"
+            "name": "5.0.14",
+            "date": "2026-12-11",
+            "link": "https://github.com/api-platform/core/releases/tag/v5.0.14"
           }
         },
         {
@@ -14567,9 +14567,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "4.3.21",
-            "date": "2026-09-29",
-            "link": "https://github.com/api-platform/core/releases/tag/v4.3.21"
+            "name": "4.3.23",
+            "date": "2026-12-11",
+            "link": "https://github.com/api-platform/core/releases/tag/v4.3.23"
           }
         },
         {
@@ -18604,9 +18604,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "Patch 9",
-            "date": "2026-10-13",
-            "link": "https://learn.microsoft.com/azure/devops/server/release-notes/azuredevopsserver#azure-devops-server-patch-9-release-date-october-13-2026"
+            "name": "Patch 10",
+            "date": "2026-12-08",
+            "link": "https://learn.microsoft.com/azure/devops/server/release-notes/azuredevopsserver#azure-devops-server-patch-10-release-date-december-8-2026"
           }
         },
         {
@@ -21853,7 +21853,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
+          "eolFrom": "2027-03-15",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -22005,6 +22005,23 @@
         "releasePolicy": "https://confluence.atlassian.com/enterprise/atlassian-enterprise-releases-948227420.html"
       },
       "releases": [
+        {
+          "name": "11.0",
+          "label": "11.0",
+          "codename": null,
+          "releaseDate": "2026-12-08",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2028-12-08",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "11.0.0",
+            "date": "2026-12-08",
+            "link": "https://confluence.atlassian.com/display/BitbucketServer/Bitbucket+Data+Center+11.0+release+notes"
+          }
+        },
         {
           "name": "10.5",
           "label": "10.5",
@@ -32033,8 +32050,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.11.16.15",
-            "date": "2026-12-10",
+            "name": "26.11.17.11",
+            "date": "2026-12-11",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32050,8 +32067,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.10.27.16",
-            "date": "2026-12-10",
+            "name": "26.10.28.11",
+            "date": "2026-12-11",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32067,8 +32084,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.9.52.10",
-            "date": "2026-12-10",
+            "name": "26.9.53.10",
+            "date": "2026-12-11",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32084,8 +32101,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.8.61.11",
-            "date": "2026-12-10",
+            "name": "26.8.62.8",
+            "date": "2026-12-11",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -33073,6 +33090,23 @@
       },
       "releases": [
         {
+          "name": "2.40",
+          "label": "2.40 (ESR)",
+          "codename": null,
+          "releaseDate": "2026-12-01",
+          "isLts": true,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "2.40.1",
+            "date": "2026-12-08",
+            "link": "https://github.com/coder/coder/releases/tag/v2.40.1"
+          }
+        },
+        {
           "name": "2.39",
           "label": "2.39",
           "codename": null,
@@ -33096,7 +33130,7 @@
           "releaseDate": "2026-10-06",
           "isLts": false,
           "ltsFrom": null,
-          "eoasFrom": null,
+          "eoasFrom": "2026-12-01",
           "eolFrom": null,
           "isEol": false,
           "isMaintained": true,
@@ -33114,9 +33148,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": "2026-11-03",
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-12-01",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "2.37.15",
             "date": "2026-11-25",
@@ -36359,9 +36393,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "6.0.7",
-            "date": "2026-12-01",
-            "link": "https://github.com/contao/contao/blob/6.0.7/CHANGELOG.md"
+            "name": "6.0.8",
+            "date": "2026-12-11",
+            "link": "https://github.com/contao/contao/blob/6.0.8/CHANGELOG.md"
           }
         },
         {
@@ -36376,9 +36410,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "5.7.17",
-            "date": "2026-11-11",
-            "link": "https://github.com/contao/contao/blob/5.7.17/CHANGELOG.md"
+            "name": "5.7.18",
+            "date": "2026-12-11",
+            "link": "https://github.com/contao/contao/blob/5.7.18/CHANGELOG.md"
           }
         },
         {
@@ -36444,9 +36478,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "5.3.54",
-            "date": "2026-11-11",
-            "link": "https://github.com/contao/contao/blob/5.3.54/CHANGELOG.md"
+            "name": "5.3.55",
+            "date": "2026-12-11",
+            "link": "https://github.com/contao/contao/blob/5.3.55/CHANGELOG.md"
           }
         },
         {
@@ -43331,16 +43365,33 @@
       },
       "releases": [
         {
+          "name": "7.4",
+          "label": "7.4 (Upcoming LTS)",
+          "codename": null,
+          "releaseDate": "2026-12-06",
+          "isLts": false,
+          "ltsFrom": "2027-01-17",
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "7.4.2",
+            "date": "2026-12-01",
+            "link": "https://blog.emberjs.com/ember-released-7-4/"
+          }
+        },
+        {
           "name": "7.3",
           "label": "7.3",
           "codename": null,
           "releaseDate": "2026-10-05",
           "isLts": false,
           "ltsFrom": null,
-          "eoasFrom": null,
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eoasFrom": "2026-12-06",
+          "eolFrom": "2026-12-06",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "7.3.1",
             "date": "2026-10-14",
@@ -45061,9 +45112,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "10.16.0",
-            "date": "2026-11-27",
-            "link": "https://github.com/eslint/eslint/releases/tag/v10.16.0"
+            "name": "10.17.0",
+            "date": "2026-12-11",
+            "link": "https://github.com/eslint/eslint/releases/tag/v10.17.0"
           }
         },
         {
@@ -53297,6 +53348,23 @@
       },
       "releases": [
         {
+          "name": "3.24",
+          "label": "3.24",
+          "codename": null,
+          "releaseDate": "2026-12-09",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "3.24.0",
+            "date": "2026-12-09",
+            "link": "https://github.com/open-policy-agent/gatekeeper/releases/tag/v3.24.0"
+          }
+        },
+        {
           "name": "3.23",
           "label": "3.23",
           "codename": null,
@@ -53321,9 +53389,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-12-09",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "3.22.2",
             "date": "2026-04-27",
@@ -54491,9 +54559,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": "2025-06-16",
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-11-10",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "2.49.1",
             "date": "2025-06-13",
@@ -54508,9 +54576,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": "2025-03-14",
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-11-10",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "2.48.2",
             "date": "2025-06-13",
@@ -57033,6 +57101,23 @@
       },
       "releases": [
         {
+          "name": "4.8",
+          "label": "4.8",
+          "codename": null,
+          "releaseDate": "2026-12-10",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "4.8",
+            "date": "2026-12-10",
+            "link": "https://godotengine.org/releases/4.8/"
+          }
+        },
+        {
           "name": "4.7",
           "label": "4.7",
           "codename": null,
@@ -57056,7 +57141,7 @@
           "releaseDate": "2026-01-26",
           "isLts": false,
           "ltsFrom": null,
-          "eoasFrom": null,
+          "eoasFrom": "2026-12-10",
           "eolFrom": null,
           "isEol": false,
           "isMaintained": true,
@@ -57074,9 +57159,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": "2026-03-19",
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-12-10",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "4.5.2",
             "date": "2026-03-18",
@@ -58681,13 +58766,30 @@
       },
       "releases": [
         {
+          "name": "13.4",
+          "label": "13.4",
+          "codename": null,
+          "releaseDate": "2026-12-08",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2028-03-08",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "13.4.0",
+            "date": "2026-12-08",
+            "link": "https://github.com/grafana/grafana/releases/tag/v13.4.0"
+          }
+        },
+        {
           "name": "13.3",
           "label": "13.3",
           "codename": null,
           "releaseDate": "2026-10-20",
           "isLts": false,
           "ltsFrom": null,
-          "eoasFrom": null,
+          "eoasFrom": "2026-12-08",
           "eolFrom": "2027-07-20",
           "isEol": false,
           "isMaintained": true,
@@ -59850,9 +59952,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "3.9.2.1",
-            "date": "2026-11-19",
-            "link": "https://github.com/bigbluebutton/greenlight/releases/tag/release-3.9.2.1"
+            "name": "3.9.3",
+            "date": "2026-12-11",
+            "link": "https://github.com/bigbluebutton/greenlight/releases/tag/release-3.9.3"
           }
         },
         {
@@ -60090,8 +60192,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "1.28.9",
-            "date": "2026-11-06",
+            "name": "1.28.10",
+            "date": "2026-12-10",
             "link": "https://gstreamer.freedesktop.org/releases/1.28/"
           }
         },
@@ -62357,6 +62459,23 @@
         "releasePolicy": "https://www.ibm.com/support/pages/aix-support-lifecycle-information"
       },
       "releases": [
+        {
+          "name": "7.3.5",
+          "label": "7.3 TL5",
+          "codename": null,
+          "releaseDate": "2026-12-04",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2029-12-31",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "7.3.5",
+            "date": "2026-12-04",
+            "link": "https://www.ibm.com/docs/aix/7.3?topic=notes-aix-735-release"
+          }
+        },
         {
           "name": "7.3.4",
           "label": "7.3 TL4",
@@ -64853,7 +64972,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
+          "eolFrom": "2027-06-30",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -70772,6 +70891,23 @@
       },
       "releases": [
         {
+          "name": "12.0",
+          "label": "12.0",
+          "codename": null,
+          "releaseDate": "2026-12-09",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "12.0.0",
+            "date": "2026-12-09",
+            "link": "https://confluence.atlassian.com/display/JIRASOFTWARE/JIRA+Software+12.0.x+release+notes"
+          }
+        },
+        {
           "name": "11.3",
           "label": "11.3 (LTS)",
           "codename": null,
@@ -73493,7 +73629,7 @@
           "isLts": true,
           "ltsFrom": null,
           "eoasFrom": "2026-06-16",
-          "eolFrom": "2029-08-31",
+          "eolFrom": "2029-02-17",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -79152,6 +79288,23 @@
       },
       "releases": [
         {
+          "name": "9.8",
+          "label": "9.8",
+          "codename": null,
+          "releaseDate": "2026-12-09",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "9.8",
+            "date": "2026-12-09",
+            "link": "https://github.com/LDAPAccountManager/lam/releases/tag/9.8"
+          }
+        },
+        {
           "name": "9.7",
           "label": "9.7",
           "codename": null,
@@ -79159,9 +79312,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-12-09",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "9.7",
             "date": "2026-10-02",
@@ -88558,9 +88711,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "0.65.9.3",
-            "date": "2026-12-10",
-            "link": "https://github.com/metabase/metabase/releases/tag/v0.65.9.3"
+            "name": "0.65.9.4",
+            "date": "2026-12-11",
+            "link": "https://github.com/metabase/metabase/releases/tag/v0.65.9.4"
           }
         },
         {
@@ -88575,9 +88728,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "0.64.11.1",
-            "date": "2026-12-07",
-            "link": "https://github.com/metabase/metabase/releases/tag/v0.64.11.1"
+            "name": "0.64.11.2",
+            "date": "2026-12-11",
+            "link": "https://github.com/metabase/metabase/releases/tag/v0.64.11.2"
           }
         },
         {
@@ -89619,9 +89772,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "5.3.0",
-            "date": "2026-12-03",
-            "link": "https://github.com/micronaut-projects/micronaut-core/releases/tag/v5.3.0"
+            "name": "5.3.1",
+            "date": "2026-12-11",
+            "link": "https://github.com/micronaut-projects/micronaut-core/releases/tag/v5.3.1"
           }
         },
         {
@@ -89653,9 +89806,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "3.10.19",
-            "date": "2026-11-11",
-            "link": "https://github.com/micronaut-projects/micronaut-core/releases/tag/v3.10.19"
+            "name": "3.11.0",
+            "date": "2026-12-11",
+            "link": "https://github.com/micronaut-projects/micronaut-core/releases/tag/v3.11.0"
           }
         },
         {
@@ -93273,7 +93426,7 @@
       "releases": [
         {
           "name": "subscription",
-          "label": "Subscription Edition SU13",
+          "label": "Subscription Edition CU1 SU2",
           "codename": null,
           "releaseDate": "2025-07-01",
           "isLts": false,
@@ -93283,9 +93436,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "15.2.2562.58",
-            "date": "2026-12-08",
-            "link": "https://support.microsoft.com/help/5133455"
+            "name": "15.02.2956.6",
+            "date": "2026-12-10",
+            "link": "https://support.microsoft.com/help/5133456"
           }
         },
         {
@@ -94964,6 +95117,23 @@
       },
       "releases": [
         {
+          "name": "2026.11",
+          "label": "2026.11",
+          "codename": null,
+          "releaseDate": "2026-12-10",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "2026.11.0",
+            "date": "2026-12-08",
+            "link": "https://neo4j.com/release-notes/database/neo4j-2026-11/"
+          }
+        },
+        {
           "name": "2026.10",
           "label": "2026.10",
           "codename": null,
@@ -94971,9 +95141,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-12-10",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "2026.10.2",
             "date": "2026-11-02",
@@ -97898,6 +98068,23 @@
         "releasePolicy": "https://help.sonatype.com/en/sonatype-sunsetting-information.html"
       },
       "releases": [
+        {
+          "name": "3.99",
+          "label": "3.99",
+          "codename": null,
+          "releaseDate": "2026-12-01",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": "2027-12-01",
+          "eolFrom": "2028-06-01",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "3.99.2-01",
+            "date": "2026-12-10",
+            "link": "https://help.sonatype.com/en/sonatype-nexus-repository-3-99-0-release-notes.html"
+          }
+        },
         {
           "name": "3.98",
           "label": "3.98",
@@ -108954,8 +109141,8 @@
           "ltsFrom": null,
           "eoasFrom": "2026-06-11",
           "eolFrom": "2026-12-11",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -108988,8 +109175,8 @@
           "ltsFrom": null,
           "eoasFrom": "2026-06-11",
           "eolFrom": "2026-12-11",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -109005,8 +109192,8 @@
           "ltsFrom": null,
           "eoasFrom": "2026-06-11",
           "eolFrom": "2026-12-11",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -109022,8 +109209,8 @@
           "ltsFrom": null,
           "eoasFrom": "2026-06-11",
           "eolFrom": "2026-12-11",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -109090,8 +109277,8 @@
           "ltsFrom": null,
           "eoasFrom": "2026-06-11",
           "eolFrom": "2026-12-11",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -109107,8 +109294,8 @@
           "ltsFrom": null,
           "eoasFrom": "2026-06-11",
           "eolFrom": "2026-12-11",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -115375,9 +115562,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "11.1.16-h8",
-            "date": "2026-12-07",
-            "link": "https://docs.paloaltonetworks.com/pan-os/11-1/pan-os-release-notes/pan-os-11-1-16-known-and-addressed-issues/pan-os-11-1-16-h8-addressed-issues"
+            "name": "11.1.16-h9",
+            "date": "2026-12-10",
+            "link": "https://docs.paloaltonetworks.com/pan-os/11-1/pan-os-release-notes/pan-os-11-1-16-known-and-addressed-issues/pan-os-11-1-16-h9-addressed-issues"
           }
         },
         {
@@ -125537,6 +125724,23 @@
       },
       "releases": [
         {
+          "name": "0.89",
+          "label": "0.89",
+          "codename": null,
+          "releaseDate": "2026-12-09",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "0.89.0",
+            "date": "2026-12-09",
+            "link": "https://github.com/react/react-native/releases/tag/v0.89.0"
+          }
+        },
+        {
           "name": "0.88",
           "label": "0.88",
           "codename": null,
@@ -125560,7 +125764,7 @@
           "releaseDate": "2026-08-11",
           "isLts": false,
           "ltsFrom": null,
-          "eoasFrom": null,
+          "eoasFrom": "2026-12-09",
           "eolFrom": null,
           "isEol": false,
           "isMaintained": true,
@@ -125578,9 +125782,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": "2026-10-12",
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-12-09",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "0.86.3",
             "date": "2026-08-24",
@@ -127645,9 +127849,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "45.28.4",
-            "date": "2026-12-10",
-            "link": "https://github.com/renovatebot/renovate/releases/tag/45.28.4"
+            "name": "45.30.3",
+            "date": "2026-12-12",
+            "link": "https://github.com/renovatebot/renovate/releases/tag/45.30.3"
           }
         },
         {
@@ -131493,8 +131697,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.3.1.5",
-            "date": "2026-11-26",
+            "name": "26.3.1.6",
+            "date": "2026-12-11",
             "link": "https://www.sipwise.com/releases/2026/mr26.3"
           }
         },
@@ -136218,6 +136422,40 @@
         "releasePolicy": "https://security.samsungmobile.com/workScope.smsb"
       },
       "releases": [
+        {
+          "name": "w27",
+          "label": "W27",
+          "codename": null,
+          "releaseDate": "2026-10-29",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
+        {
+          "name": "galaxy-f70-5g",
+          "label": "Galaxy F70 5G",
+          "codename": null,
+          "releaseDate": "2026-10-18",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": "2030-10-18",
+          "eolFrom": "2031-10-18",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
         {
           "name": "galaxy-s26-fe",
           "label": "Galaxy S26 FE",
@@ -149766,9 +150004,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "6.44.2",
-            "date": "2026-12-02",
-            "link": "https://github.com/statamic/cms/blob/v6.44.2/CHANGELOG.md"
+            "name": "6.44.3",
+            "date": "2026-12-11",
+            "link": "https://github.com/statamic/cms/blob/v6.44.3/CHANGELOG.md"
           }
         },
         {
@@ -149783,9 +150021,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "5.74.7",
-            "date": "2026-10-22",
-            "link": "https://github.com/statamic/cms/blob/v5.74.7/CHANGELOG.md"
+            "name": "5.74.8",
+            "date": "2026-12-11",
+            "link": "https://github.com/statamic/cms/blob/v5.74.8/CHANGELOG.md"
           }
         },
         {
@@ -150240,7 +150478,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2030-09-10",
+          "eolFrom": "2031-06-30",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -150257,7 +150495,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2030-09-10",
+          "eolFrom": "2031-06-30",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -153884,13 +154122,30 @@
       },
       "releases": [
         {
+          "name": "19",
+          "label": "19",
+          "codename": null,
+          "releaseDate": "2026-11-24",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2028-11-30",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "19.0.2",
+            "date": "2026-11-30",
+            "link": "https://github.com/gravitational/teleport/releases/tag/v19.0.2"
+          }
+        },
+        {
           "name": "18",
           "label": "18",
           "codename": null,
           "releaseDate": "2025-07-04",
           "isLts": false,
           "ltsFrom": null,
-          "eoasFrom": null,
+          "eoasFrom": "2026-11-24",
           "eolFrom": "2027-11-30",
           "isEol": false,
           "isMaintained": true,
@@ -155119,9 +155374,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2025-10-30",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "25.04.2.6",
             "date": "2025-10-30",
@@ -155432,7 +155687,7 @@
           "isMaintained": true,
           "latest": {
             "name": "26.04.1",
-            "date": "2026-08-31",
+            "date": "2026-08-27",
             "link": "https://wiki.ubuntu.com/ResoluteRaccoon/ReleaseNotes/"
           }
         },
@@ -155500,7 +155755,7 @@
           "isMaintained": true,
           "latest": {
             "name": "24.04.5",
-            "date": "2026-09-30",
+            "date": "2026-09-10",
             "link": "https://wiki.ubuntu.com/NobleNumbat/ReleaseNotes/"
           }
         },
@@ -156180,6 +156435,23 @@
       },
       "releases": [
         {
+          "name": "19",
+          "label": "19",
+          "codename": null,
+          "releaseDate": "2026-12-10",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": "2027-09-10",
+          "eolFrom": "2027-12-10",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "19.0.0",
+            "date": "2026-12-10",
+            "link": "https://github.com/umbraco/Umbraco-CMS/releases/tag/release-19.0.0"
+          }
+        },
+        {
           "name": "18",
           "label": "18",
           "codename": null,
@@ -156413,6 +156685,23 @@
       },
       "releases": [
         {
+          "name": "6000.7",
+          "label": "6.7 (LTS)",
+          "codename": null,
+          "releaseDate": "2026-12-09",
+          "isLts": true,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2028-12-09",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "6000.7.0f1",
+            "date": "2026-12-09",
+            "link": "https://unity.com/releases/editor/whats-new/6000.7.0#release-notes"
+          }
+        },
+        {
           "name": "6000.6",
           "label": "6.6",
           "codename": null,
@@ -156420,9 +156709,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-12-09",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "6000.6.12f1",
             "date": "2026-12-03",
@@ -158364,6 +158653,23 @@
       },
       "releases": [
         {
+          "name": "18.13",
+          "label": "2026 - 18.13",
+          "codename": "2026",
+          "releaseDate": "2026-12-08",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "18.13.0",
+            "date": "2026-12-08",
+            "link": "https://learn.microsoft.com/visualstudio/releases/2026/release-notes#18.13.0"
+          }
+        },
+        {
           "name": "18.12",
           "label": "2026 - 18.12",
           "codename": "2026",
@@ -158371,9 +158677,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-12-08",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "18.12.2",
             "date": "2026-12-08",
