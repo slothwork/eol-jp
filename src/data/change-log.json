@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-11T00:07:48+00:00",
+  "updatedAt": "2026-12-12T13:05:48+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -14665,6 +14665,357 @@
       "release": "18",
       "from": "2027-08-31",
       "to": "2027-11-30"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "eol-changed",
+      "product": "bigbluebutton",
+      "label": "BigBlueButton",
+      "release": "3.0",
+      "from": null,
+      "to": "2027-03-15"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "release-added",
+      "product": "bitbucket",
+      "label": "Bitbucket",
+      "release": "11.0",
+      "eolFrom": "2028-12-08"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "release-added",
+      "product": "coder",
+      "label": "Coder",
+      "release": "2.40",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "support-changed",
+      "product": "coder",
+      "label": "Coder",
+      "release": "2.38",
+      "from": null,
+      "to": "2026-12-01"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "eol-changed",
+      "product": "coder",
+      "label": "Coder",
+      "release": "2.37",
+      "from": null,
+      "to": "2026-12-01"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "release-added",
+      "product": "emberjs",
+      "label": "Ember",
+      "release": "7.4",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "eol-changed",
+      "product": "emberjs",
+      "label": "Ember",
+      "release": "7.3",
+      "from": null,
+      "to": "2026-12-06"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "support-changed",
+      "product": "emberjs",
+      "label": "Ember",
+      "release": "7.3",
+      "from": null,
+      "to": "2026-12-06"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "release-added",
+      "product": "gatekeeper",
+      "label": "Gatekeeper",
+      "release": "3.24",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "eol-changed",
+      "product": "gatekeeper",
+      "label": "Gatekeeper",
+      "release": "3.22",
+      "from": null,
+      "to": "2026-12-09"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "eol-changed",
+      "product": "git",
+      "label": "Git",
+      "release": "2.49",
+      "from": null,
+      "to": "2026-11-10"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "eol-changed",
+      "product": "git",
+      "label": "Git",
+      "release": "2.48",
+      "from": null,
+      "to": "2026-11-10"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "release-added",
+      "product": "godot",
+      "label": "Godot",
+      "release": "4.8",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "support-changed",
+      "product": "godot",
+      "label": "Godot",
+      "release": "4.6",
+      "from": null,
+      "to": "2026-12-10"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "eol-changed",
+      "product": "godot",
+      "label": "Godot",
+      "release": "4.5",
+      "from": null,
+      "to": "2026-12-10"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "release-added",
+      "product": "grafana",
+      "label": "Grafana",
+      "release": "13.4",
+      "eolFrom": "2028-03-08"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "support-changed",
+      "product": "grafana",
+      "label": "Grafana",
+      "release": "13.3",
+      "from": null,
+      "to": "2026-12-08"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "release-added",
+      "product": "ibm-aix",
+      "label": "IBM AIX",
+      "release": "7.3.5",
+      "eolFrom": "2029-12-31"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "eol-changed",
+      "product": "intel-processors",
+      "label": "Intel Processors",
+      "release": "comet-lake",
+      "from": null,
+      "to": "2027-06-30"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "release-added",
+      "product": "jira-software",
+      "label": "Jira Software",
+      "release": "12.0",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "eol-changed",
+      "product": "kde-plasma",
+      "label": "KDE Plasma",
+      "release": "6.6",
+      "from": "2029-08-31",
+      "to": "2029-02-17"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "release-added",
+      "product": "ldap-account-manager",
+      "label": "LDAP Account Manager",
+      "release": "9.8",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "eol-changed",
+      "product": "ldap-account-manager",
+      "label": "LDAP Account Manager",
+      "release": "9.7",
+      "from": null,
+      "to": "2026-12-09"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "release-added",
+      "product": "neo4j",
+      "label": "Neo4j",
+      "release": "2026.11",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "eol-changed",
+      "product": "neo4j",
+      "label": "Neo4j",
+      "release": "2026.10",
+      "from": null,
+      "to": "2026-12-10"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "release-added",
+      "product": "nexus",
+      "label": "Nexus Repository",
+      "release": "3.99",
+      "eolFrom": "2028-06-01"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "release-added",
+      "product": "react-native",
+      "label": "React Native",
+      "release": "0.89",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "support-changed",
+      "product": "react-native",
+      "label": "React Native",
+      "release": "0.87",
+      "from": null,
+      "to": "2026-12-09"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "eol-changed",
+      "product": "react-native",
+      "label": "React Native",
+      "release": "0.86",
+      "from": null,
+      "to": "2026-12-09"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "release-added",
+      "product": "samsung-mobile",
+      "label": "Samsung Mobile",
+      "release": "w27",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "release-added",
+      "product": "samsung-mobile",
+      "label": "Samsung Mobile",
+      "release": "galaxy-f70-5g",
+      "eolFrom": "2031-10-18"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "eol-changed",
+      "product": "surface",
+      "label": "Microsoft Surface",
+      "release": "pro-11th-edition-snapdragon",
+      "from": "2030-09-10",
+      "to": "2031-06-30"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "eol-changed",
+      "product": "surface",
+      "label": "Microsoft Surface",
+      "release": "laptop-7th-edition-snapdragon",
+      "from": "2030-09-10",
+      "to": "2031-06-30"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "release-added",
+      "product": "teleport",
+      "label": "Teleport",
+      "release": "19",
+      "eolFrom": "2028-11-30"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "support-changed",
+      "product": "teleport",
+      "label": "Teleport",
+      "release": "18",
+      "from": null,
+      "to": "2026-11-24"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "eol-changed",
+      "product": "truenas",
+      "label": "TrueNAS",
+      "release": "25.04",
+      "from": null,
+      "to": "2025-10-30"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "release-added",
+      "product": "umbraco",
+      "label": "Umbraco CMS",
+      "release": "19",
+      "eolFrom": "2027-12-10"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "release-added",
+      "product": "unity",
+      "label": "Unity",
+      "release": "6000.7",
+      "eolFrom": "2028-12-09"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "eol-changed",
+      "product": "unity",
+      "label": "Unity",
+      "release": "6000.6",
+      "from": null,
+      "to": "2026-12-09"
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "release-added",
+      "product": "visual-studio",
+      "label": "Microsoft Visual Studio",
+      "release": "18.13",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-12T13:05:48+00:00",
+      "type": "eol-changed",
+      "product": "visual-studio",
+      "label": "Microsoft Visual Studio",
+      "release": "18.12",
+      "from": null,
+      "to": "2026-12-08"
     }
   ]
 }
