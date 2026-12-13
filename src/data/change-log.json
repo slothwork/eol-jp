@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-12T13:05:48+00:00",
+  "updatedAt": "2026-12-13T11:54:59+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -15016,6 +15016,336 @@
       "release": "18.12",
       "from": null,
       "to": "2026-12-08"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "akeneo-pim",
+      "label": "Akeneo PIM",
+      "release": "2026.2",
+      "eolFrom": "2026-03-30"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "eol-changed",
+      "product": "android",
+      "label": "Android OS",
+      "release": "13",
+      "from": "2026-03-02",
+      "to": "2026-02-02"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "eol-changed",
+      "product": "antix",
+      "label": "antiX Linux",
+      "release": "26",
+      "from": "2030-07-30",
+      "to": "2030-06-30"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "authentik",
+      "label": "authentik",
+      "release": "2026.11",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "eol-changed",
+      "product": "authentik",
+      "label": "authentik",
+      "release": "2026.5",
+      "from": null,
+      "to": "2026-12-03"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "aws-lambda",
+      "label": "AWS Lambda",
+      "release": "nodejs26.x",
+      "eolFrom": "2029-07-01"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "aws-lambda",
+      "label": "AWS Lambda",
+      "release": "python3.15",
+      "eolFrom": "2029-08-31"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "confluence",
+      "label": "Confluence",
+      "release": "11.1",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "eol-changed",
+      "product": "devuan",
+      "label": "Devuan",
+      "release": "5",
+      "from": "2028-06-10",
+      "to": "2028-06-30"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "eol-changed",
+      "product": "devuan",
+      "label": "Devuan",
+      "release": "4",
+      "from": "2026-08-15",
+      "to": "2026-08-31"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "eol-changed",
+      "product": "devuan",
+      "label": "Devuan",
+      "release": "3",
+      "from": "2024-06-01",
+      "to": "2024-06-30"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "kiali",
+      "label": "Kiali",
+      "release": "2.35",
+      "eolFrom": "2027-06-30"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "kiali",
+      "label": "Kiali",
+      "release": "2.34",
+      "eolFrom": "2027-06-30"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "kiali",
+      "label": "Kiali",
+      "release": "2.33",
+      "eolFrom": "2027-03-31"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "kiali",
+      "label": "Kiali",
+      "release": "2.32",
+      "eolFrom": "2027-03-31"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "eol-changed",
+      "product": "kiali",
+      "label": "Kiali",
+      "release": "2.31",
+      "from": "2026-12-31",
+      "to": "2027-03-31"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "eol-changed",
+      "product": "mageia",
+      "label": "Mageia",
+      "release": "9",
+      "from": "2026-09-29",
+      "to": "2026-09-30"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "eol-changed",
+      "product": "nutanix-aos",
+      "label": "Nutanix AOS",
+      "release": "7.5",
+      "from": "2027-12-31",
+      "to": "2028-06-30"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "support-changed",
+      "product": "nutanix-aos",
+      "label": "Nutanix AOS",
+      "release": "7.5",
+      "from": "2027-03-31",
+      "to": "2027-09-30"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "eol-changed",
+      "product": "nutanix-prism",
+      "label": "Nutanix Prism Central",
+      "release": "pc.7.5",
+      "from": "2027-11-30",
+      "to": "2028-06-30"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "support-changed",
+      "product": "nutanix-prism",
+      "label": "Nutanix Prism Central",
+      "release": "pc.7.5",
+      "from": "2027-02-28",
+      "to": "2027-09-30"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "opensuse",
+      "label": "openSUSE",
+      "release": "16.1",
+      "eolFrom": "2028-11-30"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "eol-changed",
+      "product": "routeros",
+      "label": "RouterOS",
+      "release": "7.24",
+      "from": "2026-10-23",
+      "to": null
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "eol-changed",
+      "product": "routeros",
+      "label": "RouterOS",
+      "release": "7.23",
+      "from": null,
+      "to": "2026-08-17"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "samsung-galaxy-tab",
+      "label": "Samsung Galaxy Tab",
+      "release": "galaxy-tab-s12-ultra",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "samsung-galaxy-tab",
+      "label": "Samsung Galaxy Tab",
+      "release": "galaxy-tab-s12+",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "samsung-mobile",
+      "label": "Samsung Mobile",
+      "release": "galaxy-m08",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "samsung-mobile",
+      "label": "Samsung Mobile",
+      "release": "galaxy-f08",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "samsung-mobile",
+      "label": "Samsung Mobile",
+      "release": "galaxy-a08",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "samsung-mobile",
+      "label": "Samsung Mobile",
+      "release": "galaxy-a07s",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "samsung-mobile",
+      "label": "Samsung Mobile",
+      "release": "galaxy-a18",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "eol-changed",
+      "product": "ubuntu",
+      "label": "Ubuntu",
+      "release": "25.10",
+      "from": "2026-07-01",
+      "to": "2026-07-09"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "support-changed",
+      "product": "ubuntu",
+      "label": "Ubuntu",
+      "release": "25.10",
+      "from": "2026-07-01",
+      "to": "2026-07-09"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "eol-changed",
+      "product": "ubuntu",
+      "label": "Ubuntu",
+      "release": "25.04",
+      "from": "2026-01-17",
+      "to": "2026-01-15"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "support-changed",
+      "product": "ubuntu",
+      "label": "Ubuntu",
+      "release": "25.04",
+      "from": "2026-01-17",
+      "to": "2026-01-15"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "visual-cobol",
+      "label": "Visual COBOL",
+      "release": "12.0",
+      "eolFrom": "2030-10-31"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "visual-cobol",
+      "label": "Visual COBOL",
+      "release": "11.0",
+      "eolFrom": "2029-09-30"
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "vmware-harbor-registry",
+      "label": "VMware Harbor Registry",
+      "release": "2.15",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-13T11:54:59+00:00",
+      "type": "release-added",
+      "product": "vmware-harbor-registry",
+      "label": "VMware Harbor Registry",
+      "release": "2.14",
+      "eolFrom": null
     }
   ]
 }
