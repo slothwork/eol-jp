@@ -1,5 +1,11 @@
 # 意思決定ログ
 
+## 2026-12-13 — 改訂版project-planning-templateを通常開発へ段階継承する
+
+本変更がHumanのマージ承認を経て正式採用された後、新規開始する通常作業に [共通テンプレートPR #21](https://github.com/slothwright/project-planning-template/pull/21) と [PR #22](https://github.com/slothwright/project-planning-template/pull/22) の正式採用基準 `ed5327a9656db8901ea4e05db29f727a1b1fad22` を適用する。具体的な作業規約は既存 `AGENTS.md` に差分反映し、共通文書を一括複製しない。
+
+目的はHuman・AI協調開発（HC-01〜10）、リポジトリ・PR正本化（RM-01〜10）、任意の独立レビューと原文直接取得、重複確認・転記の削減。従来の6文書参照手順、品質基準、承認境界、EOLデータ3ファイルの検証付き自動公開、Growth gate（Issue #134）、進行中PR #140・#150の既存条件を維持する。旧研究・試験の保留や未判定を解除せず、過去の判定を成功に変更しない。通常PRはHumanの明示承認なしにマージしない。新規CI・台帳・追加費用は導入しない。削減効果は実運用で判断する。
+
 この文書には、後から理由を失うと困る長期的な判断だけを記録する。細かな実装判断はPull Requestやコードへ残し、ここには増やしすぎない。
 
 ## 2026-11-21 — endoflife.date由来の定期データだけを検証付き自動公開する
