@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-12T14:46:56.491Z",
+  "updatedAt": "2026-12-13T13:27:00.659Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -10498,6 +10498,144 @@
         {
           "slug": "unity",
           "label": "Unity"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13T13:27:00.659Z-d21509f3a5d7",
+      "syncedAt": "2026-12-13T13:27:00.659Z",
+      "sourceGeneratedAt": "2026-12-13T11:54:59+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "cd984ecf33b6dcb6b2c83cd51699179616c08fe089dde8b2442243bb72f57697",
+      "afterSha256": "d21509f3a5d7d3d1a21b707f3d298cf6eac39a48eacc6a7f466474492f838a86",
+      "productCount": 490,
+      "releaseCount": 9560,
+      "changes": {
+        "total": 72,
+        "releaseAdded": 21,
+        "releaseRemoved": 0,
+        "eolChanged": 14,
+        "supportChanged": 4,
+        "latestChanged": 26,
+        "releaseMetadataChanged": 5,
+        "productMetadataChanged": 2
+      },
+      "affectedProducts": [
+        {
+          "slug": "akeneo-pim",
+          "label": "Akeneo PIM"
+        },
+        {
+          "slug": "android",
+          "label": "Android OS"
+        },
+        {
+          "slug": "antix",
+          "label": "antiX Linux"
+        },
+        {
+          "slug": "apache-http-server",
+          "label": "Apache HTTP Server"
+        },
+        {
+          "slug": "authentik",
+          "label": "authentik"
+        },
+        {
+          "slug": "aws-lambda",
+          "label": "AWS Lambda"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "confluence",
+          "label": "Confluence"
+        },
+        {
+          "slug": "couchbase-server",
+          "label": "Couchbase Server"
+        },
+        {
+          "slug": "debian",
+          "label": "Debian"
+        },
+        {
+          "slug": "devuan",
+          "label": "Devuan"
+        },
+        {
+          "slug": "kiali",
+          "label": "Kiali"
+        },
+        {
+          "slug": "mageia",
+          "label": "Mageia"
+        },
+        {
+          "slug": "memcached",
+          "label": "Memcached"
+        },
+        {
+          "slug": "netbsd",
+          "label": "NetBSD"
+        },
+        {
+          "slug": "nutanix-aos",
+          "label": "Nutanix AOS"
+        },
+        {
+          "slug": "nutanix-prism",
+          "label": "Nutanix Prism Central"
+        },
+        {
+          "slug": "opensuse",
+          "label": "openSUSE"
+        },
+        {
+          "slug": "red-hat-openshift",
+          "label": "Red Hat OpenShift"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "routeros",
+          "label": "RouterOS"
+        },
+        {
+          "slug": "samsung-galaxy-tab",
+          "label": "Samsung Galaxy Tab"
+        },
+        {
+          "slug": "samsung-mobile",
+          "label": "Samsung Mobile"
+        },
+        {
+          "slug": "svelte",
+          "label": "Svelte"
+        },
+        {
+          "slug": "truenas",
+          "label": "TrueNAS"
+        },
+        {
+          "slug": "ubuntu",
+          "label": "Ubuntu"
+        },
+        {
+          "slug": "visual-cobol",
+          "label": "Visual COBOL"
+        },
+        {
+          "slug": "vmware-harbor-registry",
+          "label": "VMware Harbor Registry"
+        },
+        {
+          "slug": "yocto",
+          "label": "Yocto Project"
         }
       ]
     }
