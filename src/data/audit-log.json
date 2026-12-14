@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-13T13:27:00.659Z",
+  "updatedAt": "2026-12-14T14:02:06.483Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -10636,6 +10636,140 @@
         {
           "slug": "yocto",
           "label": "Yocto Project"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14T14:02:06.483Z-130f75a5a411",
+      "syncedAt": "2026-12-14T14:02:06.483Z",
+      "sourceGeneratedAt": "2026-12-14T13:02:31+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "d21509f3a5d7d3d1a21b707f3d298cf6eac39a48eacc6a7f466474492f838a86",
+      "afterSha256": "130f75a5a411c0c4680f0b10b1ef6ba1ba36eb56f586b4b5a0c412060cc94ac2",
+      "productCount": 490,
+      "releaseCount": 9566,
+      "changes": {
+        "total": 53,
+        "releaseAdded": 6,
+        "releaseRemoved": 0,
+        "eolChanged": 24,
+        "supportChanged": 1,
+        "latestChanged": 19,
+        "releaseMetadataChanged": 2,
+        "productMetadataChanged": 1
+      },
+      "affectedProducts": [
+        {
+          "slug": "apache-activemq",
+          "label": "Apache ActiveMQ Classic"
+        },
+        {
+          "slug": "apache-spark",
+          "label": "Apache Spark"
+        },
+        {
+          "slug": "ipados",
+          "label": "Apple iPadOS"
+        },
+        {
+          "slug": "azul-zulu",
+          "label": "Azul Zulu"
+        },
+        {
+          "slug": "bellsoft-liberica",
+          "label": "Bellsoft Liberica JDK"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "cockroachdb",
+          "label": "CockroachDB"
+        },
+        {
+          "slug": "drupal",
+          "label": "Drupal"
+        },
+        {
+          "slug": "eclipse-temurin",
+          "label": "Eclipse Temurin"
+        },
+        {
+          "slug": "fairphone",
+          "label": "Fairphone"
+        },
+        {
+          "slug": "ibm-semeru-runtime",
+          "label": "IBM Semeru Runtime"
+        },
+        {
+          "slug": "nix",
+          "label": "nix"
+        },
+        {
+          "slug": "nutanix-aos",
+          "label": "Nutanix AOS"
+        },
+        {
+          "slug": "nutanix-files",
+          "label": "Nutanix Files"
+        },
+        {
+          "slug": "nvm",
+          "label": "nvm"
+        },
+        {
+          "slug": "horizon",
+          "label": "Omnissa Horizon"
+        },
+        {
+          "slug": "openjdk-builds-from-oracle",
+          "label": "OpenJDK builds from Oracle"
+        },
+        {
+          "slug": "oracle-graalvm",
+          "label": "Oracle GraalVM"
+        },
+        {
+          "slug": "panos",
+          "label": "Palo Alto Networks PAN-OS"
+        },
+        {
+          "slug": "plesk",
+          "label": "Plesk"
+        },
+        {
+          "slug": "prometheus",
+          "label": "Prometheus"
+        },
+        {
+          "slug": "rancher",
+          "label": "Rancher"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "ruby",
+          "label": "Ruby"
+        },
+        {
+          "slug": "samsung-galaxy-tab",
+          "label": "Samsung Galaxy Tab"
+        },
+        {
+          "slug": "samsung-mobile",
+          "label": "Samsung Mobile"
+        },
+        {
+          "slug": "visual-cobol",
+          "label": "Visual COBOL"
+        },
+        {
+          "slug": "weechat",
+          "label": "WeeChat"
         }
       ]
     }
