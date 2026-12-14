@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-13T11:54:59+00:00",
+  "updatedAt": "2026-12-14T13:02:31+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -15346,6 +15346,279 @@
       "label": "VMware Harbor Registry",
       "release": "2.14",
       "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "apache-activemq",
+      "label": "Apache ActiveMQ Classic",
+      "release": "6.2",
+      "from": null,
+      "to": "2026-08-10"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "apache-spark",
+      "label": "Apache Spark",
+      "release": "4.3",
+      "from": "2028-04-30",
+      "to": "2027-04-30"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "apache-spark",
+      "label": "Apache Spark",
+      "release": "4.2",
+      "from": "2028-01-11",
+      "to": "2028-01-14"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "bellsoft-liberica",
+      "label": "Bellsoft Liberica JDK",
+      "release": "27",
+      "from": "2027-03-23",
+      "to": "2027-03-09"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "release-added",
+      "product": "drupal",
+      "label": "Drupal",
+      "release": "12.0",
+      "eolFrom": "2027-08-18"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "release-added",
+      "product": "drupal",
+      "label": "Drupal",
+      "release": "11.5",
+      "eolFrom": "2027-08-18"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "drupal",
+      "label": "Drupal",
+      "release": "11.3",
+      "from": "2026-12-09",
+      "to": "2026-12-11"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "drupal",
+      "label": "Drupal",
+      "release": "10.6",
+      "from": "2026-12-09",
+      "to": "2026-12-11"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "eclipse-temurin",
+      "label": "Eclipse Temurin",
+      "release": "27",
+      "from": "2027-03-23",
+      "to": "2027-03-09"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "fairphone",
+      "label": "Fairphone",
+      "release": "3+",
+      "from": "2026-09-30",
+      "to": "2026-08-05"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "fairphone",
+      "label": "Fairphone",
+      "release": "3",
+      "from": "2026-09-30",
+      "to": "2026-08-05"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "ipados",
+      "label": "Apple iPadOS",
+      "release": "12",
+      "from": "2019-09-24",
+      "to": "2026-01-26"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "support-changed",
+      "product": "nutanix-aos",
+      "label": "Nutanix AOS",
+      "release": "5.19",
+      "from": "2021-05-31",
+      "to": "2021-05-30"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "nutanix-aos",
+      "label": "Nutanix AOS",
+      "release": "5.6",
+      "from": "2018-10-31",
+      "to": "2018-10-30"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "nutanix-files",
+      "label": "Nutanix Files",
+      "release": "5.2",
+      "from": "2027-01-31",
+      "to": "2027-01-30"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "release-added",
+      "product": "nvm",
+      "label": "nvm",
+      "release": "0.42",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "nvm",
+      "label": "nvm",
+      "release": "0.41",
+      "from": null,
+      "to": "2026-12-12"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "horizon",
+      "label": "Omnissa Horizon",
+      "release": "8.2312",
+      "from": "2027-01-23",
+      "to": "2027-04-23"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "openjdk-builds-from-oracle",
+      "label": "OpenJDK builds from Oracle",
+      "release": "27",
+      "from": "2027-03-23",
+      "to": "2027-03-09"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "release-added",
+      "product": "plesk",
+      "label": "Plesk",
+      "release": "18.0.83",
+      "eolFrom": "2027-03-02"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "release-added",
+      "product": "prometheus",
+      "label": "Prometheus",
+      "release": "3.17",
+      "eolFrom": "2027-01-22"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "release-added",
+      "product": "rancher",
+      "label": "Rancher",
+      "release": "2.16",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "ruby",
+      "label": "Ruby",
+      "release": "3.2",
+      "from": "2026-03-31",
+      "to": "2026-04-01"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "samsung-galaxy-tab",
+      "label": "Samsung Galaxy Tab",
+      "release": "galaxy-tab-s12-ultra",
+      "from": null,
+      "to": "2033-09-30"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "samsung-galaxy-tab",
+      "label": "Samsung Galaxy Tab",
+      "release": "galaxy-tab-s12+",
+      "from": null,
+      "to": "2033-09-30"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "samsung-mobile",
+      "label": "Samsung Mobile",
+      "release": "galaxy-m08",
+      "from": null,
+      "to": "2032-09-30"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "samsung-mobile",
+      "label": "Samsung Mobile",
+      "release": "galaxy-f08",
+      "from": null,
+      "to": "2032-09-30"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "samsung-mobile",
+      "label": "Samsung Mobile",
+      "release": "galaxy-a08",
+      "from": null,
+      "to": "2032-09-30"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "samsung-mobile",
+      "label": "Samsung Mobile",
+      "release": "galaxy-a07s",
+      "from": null,
+      "to": "2032-08-31"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "samsung-mobile",
+      "label": "Samsung Mobile",
+      "release": "galaxy-a18",
+      "from": null,
+      "to": "2032-10-31"
+    },
+    {
+      "detectedAt": "2026-12-14T13:02:31+00:00",
+      "type": "eol-changed",
+      "product": "visual-cobol",
+      "label": "Visual COBOL",
+      "release": "9.0",
+      "from": "2027-07-31",
+      "to": "2027-06-30"
     }
   ]
 }
