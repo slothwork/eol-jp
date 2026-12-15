@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-14T13:02:31+00:00",
+  "updatedAt": "2026-12-15T11:08:22+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -15619,6 +15619,30 @@
       "release": "9.0",
       "from": "2027-07-31",
       "to": "2027-06-30"
+    },
+    {
+      "detectedAt": "2026-12-15T11:08:22+00:00",
+      "type": "release-added",
+      "product": "gitlab-runner",
+      "label": "GitLab Runner",
+      "release": "19.7",
+      "eolFrom": "2027-03-18"
+    },
+    {
+      "detectedAt": "2026-12-15T11:08:22+00:00",
+      "type": "release-added",
+      "product": "gitlab",
+      "label": "GitLab",
+      "release": "19.7",
+      "eolFrom": "2027-03-18"
+    },
+    {
+      "detectedAt": "2026-12-15T11:08:22+00:00",
+      "type": "release-added",
+      "product": "kiali",
+      "label": "Kiali",
+      "release": "2.36",
+      "eolFrom": "2027-06-30"
     }
   ]
 }

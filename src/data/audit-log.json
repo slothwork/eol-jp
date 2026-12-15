@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-14T14:02:06.483Z",
+  "updatedAt": "2026-12-15T19:31:31.836Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -10770,6 +10770,84 @@
         {
           "slug": "weechat",
           "label": "WeeChat"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15T19:31:31.836Z-9be3a85232c7",
+      "syncedAt": "2026-12-15T19:31:31.836Z",
+      "sourceGeneratedAt": "2026-12-15T11:08:22+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "130f75a5a411c0c4680f0b10b1ef6ba1ba36eb56f586b4b5a0c412060cc94ac2",
+      "afterSha256": "9be3a85232c74387741b0f540d599b967803d31476e35562e67bbb1f52f85b13",
+      "productCount": 490,
+      "releaseCount": 9569,
+      "changes": {
+        "total": 25,
+        "releaseAdded": 3,
+        "releaseRemoved": 0,
+        "eolChanged": 0,
+        "supportChanged": 0,
+        "latestChanged": 21,
+        "releaseMetadataChanged": 1,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "api-platform",
+          "label": "API Platform"
+        },
+        {
+          "slug": "checkmk",
+          "label": "Checkmk"
+        },
+        {
+          "slug": "ckeditor",
+          "label": "CKEditor"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "gitlab",
+          "label": "GitLab"
+        },
+        {
+          "slug": "gitlab-runner",
+          "label": "GitLab Runner"
+        },
+        {
+          "slug": "kiali",
+          "label": "Kiali"
+        },
+        {
+          "slug": "linux",
+          "label": "Linux Kernel"
+        },
+        {
+          "slug": "phoenix-framework",
+          "label": "Phoenix Framework"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "rtpengine",
+          "label": "rtpengine"
+        },
+        {
+          "slug": "ubuntu",
+          "label": "Ubuntu"
+        },
+        {
+          "slug": "umbraco",
+          "label": "Umbraco CMS"
+        },
+        {
+          "slug": "virtualbox",
+          "label": "VirtualBox"
         }
       ]
     }
