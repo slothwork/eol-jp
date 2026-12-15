@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2.1",
-  "generatedAt": "2026-12-14T13:02:31+00:00",
+  "generatedAt": "2026-12-15T11:08:22+00:00",
   "sourceUrl": "https://endoflife.date/api/v1/products/full",
   "products": [
     {
@@ -14567,9 +14567,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "4.4.11",
-            "date": "2026-12-04",
-            "link": "https://github.com/api-platform/core/releases/tag/v4.4.11"
+            "name": "4.4.12",
+            "date": "2026-12-14",
+            "link": "https://github.com/api-platform/core/releases/tag/v4.4.12"
           }
         },
         {
@@ -27360,8 +27360,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "2.5.0p22",
-            "date": "2026-11-30",
+            "name": "2.5.0p24",
+            "date": "2026-12-14",
             "link": "https://docs.checkmk.com/2.5.0/en/release_notes.html"
           }
         },
@@ -27377,8 +27377,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "2.4.0p42",
-            "date": "2026-11-24",
+            "name": "2.4.0p44",
+            "date": "2026-12-14",
             "link": "https://checkmk.com/company/newsroom/checkmk-24-integrates-opentelemetry-and-synthetic-testing"
           }
         },
@@ -31810,9 +31810,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "49.1.0",
-            "date": "2026-11-04",
-            "link": "https://github.com/ckeditor/ckeditor5/releases/tag/v49.1.0"
+            "name": "49.3.0",
+            "date": "2026-12-15",
+            "link": "https://github.com/ckeditor/ckeditor5/releases/tag/v49.3.0"
           }
         },
         {
@@ -32118,8 +32118,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.11.19.9",
-            "date": "2026-12-13",
+            "name": "26.11.20.21",
+            "date": "2026-12-14",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32135,8 +32135,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.10.30.10",
-            "date": "2026-12-13",
+            "name": "26.10.31.19",
+            "date": "2026-12-14",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -55188,6 +55188,23 @@
       },
       "releases": [
         {
+          "name": "19.7",
+          "label": "19.7",
+          "codename": null,
+          "releaseDate": "2026-12-17",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": "2027-01-21",
+          "eolFrom": "2027-03-18",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "19.7.0",
+            "date": "2026-12-17",
+            "link": "https://gitlab.com/gitlab-org/gitlab-runner/-/releases/v19.7.0"
+          }
+        },
+        {
           "name": "19.6",
           "label": "19.6",
           "codename": null,
@@ -55523,6 +55540,23 @@
       },
       "releases": [
         {
+          "name": "19.7",
+          "label": "19.7",
+          "codename": null,
+          "releaseDate": "2026-12-17",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": "2027-01-21",
+          "eolFrom": "2027-03-18",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "19.7.0",
+            "date": "2026-12-17",
+            "link": "https://docs.gitlab.com/releases/19/gitlab-19-7-released/"
+          }
+        },
+        {
           "name": "19.6",
           "label": "19.6",
           "codename": null,
@@ -55534,8 +55568,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "19.6.3",
-            "date": "2026-12-08",
+            "name": "19.6.4",
+            "date": "2026-12-14",
             "link": "https://docs.gitlab.com/releases/19/gitlab-19-6-released/"
           }
         },
@@ -55551,8 +55585,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "19.5.10",
-            "date": "2026-12-08",
+            "name": "19.5.11",
+            "date": "2026-12-14",
             "link": "https://docs.gitlab.com/releases/19/gitlab-19-5-released/"
           }
         },
@@ -55568,8 +55602,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "19.4.12",
-            "date": "2026-12-08",
+            "name": "19.4.13",
+            "date": "2026-12-14",
             "link": "https://docs.gitlab.com/releases/19/gitlab-19-4-released/"
           }
         },
@@ -74865,6 +74899,23 @@
       },
       "releases": [
         {
+          "name": "2.36",
+          "label": "2.36",
+          "codename": null,
+          "releaseDate": "2026-12-07",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2027-06-30",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "2.36.1",
+            "date": "2026-12-14",
+            "link": "https://github.com/kiali/kiali/releases/tag/v2.36.1"
+          }
+        },
+        {
           "name": "2.35",
           "label": "2.35",
           "codename": null,
@@ -80542,8 +80593,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "7.3.8",
-            "date": "2026-12-06",
+            "name": "7.3.9",
+            "date": "2026-12-14",
             "link": "https://kernelnewbies.org/Linux_7.3"
           }
         },
@@ -80627,8 +80678,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "6.18.67",
-            "date": "2026-12-06",
+            "name": "6.18.68",
+            "date": "2026-12-14",
             "link": "https://kernelnewbies.org/Linux_6.18"
           }
         },
@@ -80729,8 +80780,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "6.12.121",
-            "date": "2026-12-06",
+            "name": "6.12.122",
+            "date": "2026-12-14",
             "link": "https://kernelnewbies.org/Linux_6.12"
           }
         },
@@ -80831,8 +80882,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "6.6.164",
-            "date": "2026-12-06",
+            "name": "6.6.165",
+            "date": "2026-12-14",
             "link": "https://kernelnewbies.org/Linux_6.6"
           }
         },
@@ -80916,8 +80967,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "6.1.194",
-            "date": "2026-12-06",
+            "name": "6.1.195",
+            "date": "2026-12-14",
             "link": "https://kernelnewbies.org/Linux_6.1"
           }
         },
@@ -116783,9 +116834,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "1.8.18",
-            "date": "2026-12-10",
-            "link": "https://github.com/phoenixframework/phoenix/releases/tag/v1.8.18"
+            "name": "1.8.19",
+            "date": "2026-12-14",
+            "link": "https://github.com/phoenixframework/phoenix/releases/tag/v1.8.19"
           }
         },
         {
@@ -128121,9 +128172,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "45.32.3",
-            "date": "2026-12-13",
-            "link": "https://github.com/renovatebot/renovate/releases/tag/45.32.3"
+            "name": "45.34.3",
+            "date": "2026-12-14",
+            "link": "https://github.com/renovatebot/renovate/releases/tag/45.34.3"
           }
         },
         {
@@ -132020,8 +132071,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.0.1.30",
-            "date": "2026-11-26",
+            "name": "26.0.1.31",
+            "date": "2026-12-14",
             "link": "https://www.sipwise.com/releases/2026/mr26.0"
           }
         },
@@ -132071,8 +132122,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "13.5.1.33",
-            "date": "2026-11-26",
+            "name": "13.5.1.34",
+            "date": "2026-12-14",
             "link": "https://www.sipwise.com/releases/2025/mr13.5"
           }
         },
@@ -156078,7 +156129,7 @@
           "isMaintained": true,
           "latest": {
             "name": "26.04.1",
-            "date": "2026-08-27",
+            "date": "2026-08-31",
             "link": "https://wiki.ubuntu.com/ResoluteRaccoon/ReleaseNotes/"
           }
         },
@@ -156146,7 +156197,7 @@
           "isMaintained": true,
           "latest": {
             "name": "24.04.5",
-            "date": "2026-09-10",
+            "date": "2026-09-30",
             "link": "https://wiki.ubuntu.com/NobleNumbat/ReleaseNotes/"
           }
         },
@@ -156936,8 +156987,8 @@
           "ltsFrom": null,
           "eoasFrom": "2025-12-14",
           "eolFrom": "2026-12-14",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "13.16.6",
             "date": "2026-12-08",
@@ -158544,7 +158595,7 @@
           "isMaintained": true,
           "latest": {
             "name": "7.2.22",
-            "date": "2026-10-20",
+            "date": "2026-12-13",
             "link": "https://www.virtualbox.org/wiki/Changelog-7.2"
           }
         },
