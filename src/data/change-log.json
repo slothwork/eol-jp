@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-15T11:08:22+00:00",
+  "updatedAt": "2026-12-16T11:02:57+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -15643,6 +15643,22 @@
       "label": "Kiali",
       "release": "2.36",
       "eolFrom": "2027-06-30"
+    },
+    {
+      "detectedAt": "2026-12-16T11:02:57+00:00",
+      "type": "release-added",
+      "product": "freebsd",
+      "label": "FreeBSD",
+      "release": "15.2",
+      "eolFrom": "2027-09-30"
+    },
+    {
+      "detectedAt": "2026-12-16T11:02:57+00:00",
+      "type": "release-added",
+      "product": "sonarqube-server",
+      "label": "SonarQube Server",
+      "release": "2026.6",
+      "eolFrom": "2027-03-31"
     }
   ]
 }
