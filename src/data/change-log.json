@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-16T11:02:57+00:00",
+  "updatedAt": "2026-12-17T00:08:18+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -15659,6 +15659,15 @@
       "label": "SonarQube Server",
       "release": "2026.6",
       "eolFrom": "2027-03-31"
+    },
+    {
+      "detectedAt": "2026-12-17T00:08:18+00:00",
+      "type": "eol-changed",
+      "product": "amazon-mq-rabbitmq",
+      "label": "Amazon MQ for RabbitMQ",
+      "release": "3.13",
+      "from": null,
+      "to": "2027-06-15"
     }
   ]
 }
