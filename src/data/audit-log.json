@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-16T11:44:05.227Z",
+  "updatedAt": "2026-12-17T05:50:52.501Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -11134,6 +11134,120 @@
         {
           "slug": "vuetify",
           "label": "Vuetify"
+        },
+        {
+          "slug": "youtrack",
+          "label": "YouTrack"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17T05:50:52.501Z-65c34e2ab62a",
+      "syncedAt": "2026-12-17T05:50:52.501Z",
+      "sourceGeneratedAt": "2026-12-17T00:08:18+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "4c252bd0dced0c7e5fb6509f19fc4b8cfc2455d5167233698b5690e348d6937d",
+      "afterSha256": "65c34e2ab62a57ffedf98036c5a27bde12578ff67791626d1f9d293f9c4573de",
+      "productCount": 490,
+      "releaseCount": 9571,
+      "changes": {
+        "total": 41,
+        "releaseAdded": 0,
+        "releaseRemoved": 0,
+        "eolChanged": 1,
+        "supportChanged": 0,
+        "latestChanged": 37,
+        "releaseMetadataChanged": 3,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "amazon-mq-rabbitmq",
+          "label": "Amazon MQ for RabbitMQ"
+        },
+        {
+          "slug": "amazon-rds-mariadb",
+          "label": "Amazon RDS for MariaDB"
+        },
+        {
+          "slug": "citrix-vad",
+          "label": "Citrix Virtual Apps and Desktops"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "cockroachdb",
+          "label": "CockroachDB"
+        },
+        {
+          "slug": "drupal",
+          "label": "Drupal"
+        },
+        {
+          "slug": "electron",
+          "label": "Electron"
+        },
+        {
+          "slug": "ionic",
+          "label": "Ionic Framework"
+        },
+        {
+          "slug": "istio",
+          "label": "Istio"
+        },
+        {
+          "slug": "keda",
+          "label": "KEDA"
+        },
+        {
+          "slug": "laravel",
+          "label": "Laravel"
+        },
+        {
+          "slug": "metabase",
+          "label": "Metabase"
+        },
+        {
+          "slug": "visual-studio",
+          "label": "Microsoft Visual Studio"
+        },
+        {
+          "slug": "nestjs",
+          "label": "NestJS"
+        },
+        {
+          "slug": "openvpn",
+          "label": "OpenVPN"
+        },
+        {
+          "slug": "prometheus",
+          "label": "Prometheus"
+        },
+        {
+          "slug": "quarkus-framework",
+          "label": "Quarkus"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "splunk",
+          "label": "Splunk"
+        },
+        {
+          "slug": "strapi",
+          "label": "Strapi"
+        },
+        {
+          "slug": "ubuntu",
+          "label": "Ubuntu"
+        },
+        {
+          "slug": "wireshark",
+          "label": "Wireshark"
         },
         {
           "slug": "youtrack",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2.1",
-  "generatedAt": "2026-12-16T11:02:57+00:00",
+  "generatedAt": "2026-12-17T00:08:18+00:00",
   "sourceUrl": "https://endoflife.date/api/v1/products/full",
   "products": [
     {
@@ -3370,7 +3370,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
+          "eolFrom": "2027-06-15",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -4748,8 +4748,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "12.3.3",
-            "date": "2026-09-04",
+            "name": "12.3.4",
+            "date": "2026-12-16",
             "link": null
           }
         },
@@ -4765,8 +4765,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "11.8.9",
-            "date": "2026-09-04",
+            "name": "11.8.10",
+            "date": "2026-12-16",
             "link": null
           }
         },
@@ -4782,8 +4782,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "11.4.13",
-            "date": "2026-09-04",
+            "name": "11.4.14",
+            "date": "2026-12-16",
             "link": null
           }
         },
@@ -4799,8 +4799,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "10.11.19",
-            "date": "2026-09-04",
+            "name": "10.11.20",
+            "date": "2026-12-16",
             "link": null
           }
         },
@@ -31356,8 +31356,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "2607",
-            "date": "2026-08-18",
+            "name": "2607 CU1",
+            "date": "2026-12-16",
             "link": "https://docs.citrix.com/en-us/citrix-virtual-apps-desktops/2607-ltsr/whats-new/whats-new-node"
           }
         },
@@ -32118,8 +32118,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.11.21.36",
-            "date": "2026-12-15",
+            "name": "26.11.22.26",
+            "date": "2026-12-16",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32135,8 +32135,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.10.32.31",
-            "date": "2026-12-15",
+            "name": "26.10.33.35",
+            "date": "2026-12-16",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32152,8 +32152,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.9.57.25",
-            "date": "2026-12-15",
+            "name": "26.9.58.18",
+            "date": "2026-12-16",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32169,8 +32169,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.8.66.20",
-            "date": "2026-12-15",
+            "name": "26.8.67.13",
+            "date": "2026-12-16",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32766,8 +32766,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.2.14",
-            "date": "2026-12-05",
+            "name": "26.2.15",
+            "date": "2026-12-10",
             "link": "https://docs.cockroachlabs.com/docs/releases/v26.2"
           }
         },
@@ -32800,8 +32800,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "25.4.23",
-            "date": "2026-12-04",
+            "name": "25.4.24",
+            "date": "2026-12-15",
             "link": "https://docs.cockroachlabs.com/docs/releases/v25.4"
           }
         },
@@ -32834,8 +32834,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "25.2.31",
-            "date": "2026-12-04",
+            "name": "25.2.32",
+            "date": "2026-12-15",
             "link": "https://docs.cockroachlabs.com/docs/releases/v25.2"
           }
         },
@@ -32868,8 +32868,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "24.3.38",
-            "date": "2026-12-02",
+            "name": "24.3.39",
+            "date": "2026-12-11",
             "link": "https://docs.cockroachlabs.com/docs/releases/v24.3"
           }
         },
@@ -41053,9 +41053,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "12.0.0",
-            "date": "2026-12-11",
-            "link": "https://www.drupal.org/project/drupal/releases/12.0.0"
+            "name": "12.0.1",
+            "date": "2026-12-16",
+            "link": "https://www.drupal.org/project/drupal/releases/12.0.1"
           }
         },
         {
@@ -41070,9 +41070,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "11.5.0",
-            "date": "2026-12-11",
-            "link": "https://www.drupal.org/project/drupal/releases/11.5.0"
+            "name": "11.5.1",
+            "date": "2026-12-16",
+            "link": "https://www.drupal.org/project/drupal/releases/11.5.1"
           }
         },
         {
@@ -41087,9 +41087,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "11.4.14",
-            "date": "2026-11-25",
-            "link": "https://www.drupal.org/project/drupal/releases/11.4.14"
+            "name": "11.4.15",
+            "date": "2026-12-16",
+            "link": "https://www.drupal.org/project/drupal/releases/11.4.15"
           }
         },
         {
@@ -41121,9 +41121,9 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": "10.6.23",
-            "date": "2026-11-25",
-            "link": "https://www.drupal.org/project/drupal/releases/10.6.23"
+            "name": "10.6.24",
+            "date": "2026-12-16",
+            "link": "https://www.drupal.org/project/drupal/releases/10.6.24"
           }
         },
         {
@@ -42434,9 +42434,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "45.7.0",
-            "date": "2026-12-09",
-            "link": "https://releases.electronjs.org/release/v45.7.0"
+            "name": "45.8.0",
+            "date": "2026-12-16",
+            "link": "https://releases.electronjs.org/release/v45.8.0"
           }
         },
         {
@@ -42451,9 +42451,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "44.12.2",
-            "date": "2026-12-08",
-            "link": "https://releases.electronjs.org/release/v44.12.2"
+            "name": "44.13.1",
+            "date": "2026-12-16",
+            "link": "https://releases.electronjs.org/release/v44.13.1"
           }
         },
         {
@@ -42468,9 +42468,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "43.9.2",
-            "date": "2026-12-08",
-            "link": "https://releases.electronjs.org/release/v43.9.2"
+            "name": "43.10.0",
+            "date": "2026-12-16",
+            "link": "https://releases.electronjs.org/release/v43.10.0"
           }
         },
         {
@@ -65697,9 +65697,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "9.1.0",
-            "date": "2026-12-09",
-            "link": "https://github.com/ionic-team/ionic-framework/releases/tag/v9.1.0"
+            "name": "9.1.1",
+            "date": "2026-12-16",
+            "link": "https://github.com/ionic-team/ionic-framework/releases/tag/v9.1.1"
           }
         },
         {
@@ -68146,8 +68146,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-16",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "1.30.9",
             "date": "2026-12-02",
@@ -74036,9 +74036,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "2.21.1",
-            "date": "2026-11-16",
-            "link": "https://github.com/kedacore/keda/releases/tag/v2.21.1"
+            "name": "2.21.2",
+            "date": "2026-12-16",
+            "link": "https://github.com/kedacore/keda/releases/tag/v2.21.2"
           }
         },
         {
@@ -79372,8 +79372,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "13.47.0",
-            "date": "2026-12-15",
+            "name": "13.48.0",
+            "date": "2026-12-16",
             "link": "https://laravel.com/framework/docs/13.x/releases"
           }
         },
@@ -88966,9 +88966,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "0.65.10.1",
-            "date": "2026-12-15",
-            "link": "https://github.com/metabase/metabase/releases/tag/v0.65.10.1"
+            "name": "0.65.10.2",
+            "date": "2026-12-16",
+            "link": "https://github.com/metabase/metabase/releases/tag/v0.65.10.2"
           }
         },
         {
@@ -96818,9 +96818,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "12.7.1",
+            "name": "12.7.2",
             "date": "2026-12-16",
-            "link": "https://github.com/nestjs/nest/releases/tag/v12.7.1"
+            "link": "https://github.com/nestjs/nest/releases/tag/v12.7.2"
           }
         },
         {
@@ -112538,8 +112538,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "2.6.23",
-            "date": "2026-09-23",
+            "name": "2.6.24",
+            "date": "2026-12-15",
             "link": "https://github.com/OpenVPN/openvpn/blob/release/2.6/ChangeLog"
           }
         },
@@ -121858,8 +121858,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-16",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "3.16.0",
             "date": "2026-11-05",
@@ -123907,8 +123907,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "4.0.2",
-            "date": "2026-12-09",
+            "name": "4.0.2.1",
+            "date": "2026-12-16",
             "link": "https://quarkus.io/blog/quarkus-4-0-released/"
           }
         },
@@ -128189,9 +128189,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "45.38.0",
-            "date": "2026-12-15",
-            "link": "https://github.com/renovatebot/renovate/releases/tag/45.38.0"
+            "name": "45.39.1",
+            "date": "2026-12-16",
+            "link": "https://github.com/renovatebot/renovate/releases/tag/45.39.1"
           }
         },
         {
@@ -148948,8 +148948,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-16",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "9.4.18",
             "date": "2026-11-24",
@@ -150640,9 +150640,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "5.66.0",
-            "date": "2026-12-09",
-            "link": "https://github.com/strapi/strapi/releases/tag/v5.66.0"
+            "name": "5.67.0",
+            "date": "2026-12-16",
+            "link": "https://github.com/strapi/strapi/releases/tag/v5.67.0"
           }
         },
         {
@@ -156163,7 +156163,7 @@
           "isMaintained": true,
           "latest": {
             "name": "26.04.1",
-            "date": "2026-08-31",
+            "date": "2026-08-27",
             "link": "https://wiki.ubuntu.com/ResoluteRaccoon/ReleaseNotes/"
           }
         },
@@ -156231,7 +156231,7 @@
           "isMaintained": true,
           "latest": {
             "name": "24.04.5",
-            "date": "2026-09-30",
+            "date": "2026-09-10",
             "link": "https://wiki.ubuntu.com/NobleNumbat/ReleaseNotes/"
           }
         },
@@ -159174,9 +159174,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "18.13.1",
-            "date": "2026-12-14",
-            "link": "https://learn.microsoft.com/visualstudio/releases/2026/release-notes#18.13.1"
+            "name": "18.13.2",
+            "date": "2026-12-16",
+            "link": "https://learn.microsoft.com/visualstudio/releases/2026/release-notes#18.13.2"
           }
         },
         {
@@ -165500,9 +165500,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "5.0.0",
-            "date": "2026-12-02",
-            "link": "https://www.wireshark.org/docs/relnotes/wireshark-5.0.0.html"
+            "name": "5.0.1",
+            "date": "2026-12-16",
+            "link": "https://www.wireshark.org/docs/relnotes/wireshark-5.0.1.html"
           }
         },
         {
@@ -165517,9 +165517,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "4.6.10",
-            "date": "2026-11-18",
-            "link": "https://www.wireshark.org/docs/relnotes/wireshark-4.6.10.html"
+            "name": "4.6.11",
+            "date": "2026-12-16",
+            "link": "https://www.wireshark.org/docs/relnotes/wireshark-4.6.11.html"
           }
         },
         {
@@ -167328,8 +167328,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "2026.3.22141",
-            "date": "2026-12-14",
+            "name": "2026.3.22329",
+            "date": "2026-12-16",
             "link": "https://www.jetbrains.com/youtrack/whatsnew/2026-3/"
           }
         },
@@ -167345,8 +167345,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "2026.2.19912",
-            "date": "2026-12-09",
+            "name": "2026.2.19931",
+            "date": "2026-12-16",
             "link": "https://www.jetbrains.com/youtrack/whatsnew/2026-2/"
           }
         },
@@ -167362,8 +167362,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "2026.1.14196",
-            "date": "2026-12-09",
+            "name": "2026.1.14202",
+            "date": "2026-12-16",
             "link": "https://www.jetbrains.com/youtrack/whatsnew/2026-1/"
           }
         },
