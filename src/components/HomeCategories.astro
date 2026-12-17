@@ -1,4 +1,5 @@
 ---
+import { eolPath } from '@/lib/site-path';
 import { featuredProducts, getCategoryLabel, products } from '@/lib/eol';
 
 const descriptions: Record<string, string> = {
@@ -22,11 +23,11 @@ const categories = Object.entries(descriptions).flatMap(([category, description]
   <div class="grid">
     {categories.map(({ category, description, count, examples }) => (
       <article class="panel">
-        <h4><a href={`/category/${category}/`}>{getCategoryLabel(category)}</a></h4>
+        <h4><a href={eolPath(`/category/${category}/`)}>{getCategoryLabel(category)}</a></h4>
         <p>{description}</p>
         <p class="muted">{examples.map((product) => product.label).join(' / ')} など・{count}製品</p>
       </article>
     ))}
   </div>
-  <p><a href="/eol/">すべてのカテゴリ・製品を見る →</a></p>
+  <p><a href={eolPath('/eol/')}>すべてのカテゴリ・製品を見る →</a></p>
 </nav>

@@ -1,3 +1,4 @@
+import { eolPath } from '@/lib/site-path';
 import {
   EXTERNAL_NOTIFICATION_STORAGE_KEY,
   MAX_EXTERNAL_NOTIFICATION_ITEMS,
@@ -136,7 +137,7 @@ const ensureTurnstile = async () => {
 const authorizedFetch = (method: string, body?: unknown) => {
   const subscription = externalState.subscription;
   if (!subscription) throw new Error('subscription_missing');
-  return fetch(`/api/notifications/subscriptions/${encodeURIComponent(subscription.id)}`, {
+  return fetch(eolPath(`/api/notifications/subscriptions/${encodeURIComponent(subscription.id)}`), {
     method,
     headers: {
       Authorization: `Bearer ${subscription.token}`,
@@ -189,7 +190,7 @@ form?.addEventListener('submit', async (event) => {
   registerButton.textContent = 'テスト送信中…';
   try {
     const channel = channelSelect.value as ExternalNotificationChannel;
-    const response = await fetch('/api/notifications/subscriptions', {
+    const response = await fetch(eolPath('/api/notifications/subscriptions'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ channel, webhookUrl, turnstileToken, ...payload })
@@ -269,7 +270,7 @@ deleteButton?.addEventListener('click', async () => {
 const initialize = async () => {
   try {
     externalState = parseExternalNotificationState(localStorage.getItem(EXTERNAL_NOTIFICATION_STORAGE_KEY));
-    const response = await fetch('/api/notifications/config', { headers: { Accept: 'application/json' } });
+    const response = await fetch(eolPath('/api/notifications/config'), { headers: { Accept: 'application/json' } });
     const config = await response.json() as { enabled?: boolean; turnstileSiteKey?: string | null };
     externalEnabled = Boolean(response.ok && config.enabled && config.turnstileSiteKey);
     turnstileSiteKey = config.turnstileSiteKey ?? '';
