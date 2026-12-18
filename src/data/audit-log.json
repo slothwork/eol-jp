@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-17T05:50:52.501Z",
+  "updatedAt": "2026-12-18T05:21:21.052Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -11252,6 +11252,224 @@
         {
           "slug": "youtrack",
           "label": "YouTrack"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18T05:21:21.052Z-eee28b3ba009",
+      "syncedAt": "2026-12-18T05:21:21.052Z",
+      "sourceGeneratedAt": "2026-12-18T00:08:03+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "65c34e2ab62a57ffedf98036c5a27bde12578ff67791626d1f9d293f9c4573de",
+      "afterSha256": "eee28b3ba009b7401c344abbca8d7855d55de7f21713025980b91c4520a20678",
+      "productCount": 490,
+      "releaseCount": 9573,
+      "changes": {
+        "total": 107,
+        "releaseAdded": 2,
+        "releaseRemoved": 0,
+        "eolChanged": 0,
+        "supportChanged": 0,
+        "latestChanged": 101,
+        "releaseMetadataChanged": 4,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "angular",
+          "label": "Angular"
+        },
+        {
+          "slug": "grails",
+          "label": "Apache Grails Framework"
+        },
+        {
+          "slug": "authentik",
+          "label": "authentik"
+        },
+        {
+          "slug": "centreon",
+          "label": "Centreon"
+        },
+        {
+          "slug": "ceph",
+          "label": "Ceph"
+        },
+        {
+          "slug": "cert-manager",
+          "label": "cert-manager"
+        },
+        {
+          "slug": "cilium",
+          "label": "Cilium"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "electron",
+          "label": "Electron"
+        },
+        {
+          "slug": "forgejo",
+          "label": "Forgejo"
+        },
+        {
+          "slug": "gitlab",
+          "label": "GitLab"
+        },
+        {
+          "slug": "gitlab-runner",
+          "label": "GitLab Runner"
+        },
+        {
+          "slug": "google-kubernetes-engine",
+          "label": "Google Kubernetes Engine"
+        },
+        {
+          "slug": "guzzle",
+          "label": "Guzzle"
+        },
+        {
+          "slug": "haproxy",
+          "label": "HAProxy"
+        },
+        {
+          "slug": "ibm-semeru-runtime",
+          "label": "IBM Semeru Runtime"
+        },
+        {
+          "slug": "influxdb",
+          "label": "InfluxDB"
+        },
+        {
+          "slug": "istio",
+          "label": "Istio"
+        },
+        {
+          "slug": "kirby",
+          "label": "Kirby"
+        },
+        {
+          "slug": "mastodon",
+          "label": "Mastodon"
+        },
+        {
+          "slug": "mattermost",
+          "label": "Mattermost"
+        },
+        {
+          "slug": "meilisearch",
+          "label": "Meilisearch"
+        },
+        {
+          "slug": "metabase",
+          "label": "Metabase"
+        },
+        {
+          "slug": "nextjs",
+          "label": "Next.js"
+        },
+        {
+          "slug": "nodejs",
+          "label": "Node.js"
+        },
+        {
+          "slug": "nutanix-files",
+          "label": "Nutanix Files"
+        },
+        {
+          "slug": "openbao",
+          "label": "OpenBao"
+        },
+        {
+          "slug": "opensearch",
+          "label": "OpenSearch"
+        },
+        {
+          "slug": "opentofu",
+          "label": "OpenTofu"
+        },
+        {
+          "slug": "panos",
+          "label": "Palo Alto Networks PAN-OS"
+        },
+        {
+          "slug": "plesk",
+          "label": "Plesk"
+        },
+        {
+          "slug": "pnpm",
+          "label": "pnpm"
+        },
+        {
+          "slug": "proftpd",
+          "label": "ProFTPD"
+        },
+        {
+          "slug": "rancher",
+          "label": "Rancher"
+        },
+        {
+          "slug": "red-hat-openshift",
+          "label": "Red Hat OpenShift"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "samba",
+          "label": "Samba"
+        },
+        {
+          "slug": "sonarqube-server",
+          "label": "SonarQube Server"
+        },
+        {
+          "slug": "spring-boot",
+          "label": "Spring Boot"
+        },
+        {
+          "slug": "spring-cloud",
+          "label": "Spring Cloud"
+        },
+        {
+          "slug": "spring-framework",
+          "label": "Spring Framework"
+        },
+        {
+          "slug": "spring-security",
+          "label": "Spring Security"
+        },
+        {
+          "slug": "sylius",
+          "label": "Sylius"
+        },
+        {
+          "slug": "traefik",
+          "label": "Traefik"
+        },
+        {
+          "slug": "unity",
+          "label": "Unity"
+        },
+        {
+          "slug": "veeam-backup-for-microsoft-365",
+          "label": "Veeam Backup for Microsoft 365"
+        },
+        {
+          "slug": "esxi",
+          "label": "VMware ESXi"
+        },
+        {
+          "slug": "vcenter",
+          "label": "VMware vCenter Server"
+        },
+        {
+          "slug": "yocto",
+          "label": "Yocto Project"
         }
       ]
     }

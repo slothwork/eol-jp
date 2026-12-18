@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-17T00:08:18+00:00",
+  "updatedAt": "2026-12-18T00:08:03+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -15668,6 +15668,22 @@
       "release": "3.13",
       "from": null,
       "to": "2027-06-15"
+    },
+    {
+      "detectedAt": "2026-12-18T00:08:03+00:00",
+      "type": "release-added",
+      "product": "mattermost",
+      "label": "Mattermost",
+      "release": "12.2",
+      "eolFrom": "2027-03-15"
+    },
+    {
+      "detectedAt": "2026-12-18T00:08:03+00:00",
+      "type": "release-added",
+      "product": "metabase",
+      "label": "Metabase",
+      "release": "0.66",
+      "eolFrom": "2027-02-01"
     }
   ]
 }
