@@ -1,4 +1,5 @@
 ---
+import { eolPath } from '@/lib/site-path';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 ---
 <BaseLayout
@@ -15,13 +16,14 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
       <div class="notice" data-unsubscribe-status>解除内容を確認してください。</div>
       <div class="hero-actions">
         <button class="button primary" type="button" data-unsubscribe-button>メール通知を解除する</button>
-        <a class="button" href="/my-eol/">マイEOLへ戻る</a>
+        <a class="button" href={eolPath('/my-eol/')}>マイEOLへ戻る</a>
       </div>
     </div>
   </section>
 </BaseLayout>
 
 <script>
+  import { eolPath } from '@/lib/site-path';
   const status = document.querySelector<HTMLElement>('[data-unsubscribe-status]');
   const button = document.querySelector<HTMLButtonElement>('[data-unsubscribe-button]');
   const params = new URLSearchParams(window.location.search);
@@ -37,7 +39,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
     button.disabled = true;
     if (status) status.textContent = 'メール通知を解除しています。';
     try {
-      const response = await fetch('/api/notifications/email/unsubscribe', {
+      const response = await fetch(eolPath('/api/notifications/email/unsubscribe'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ id, token })
@@ -47,7 +49,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
         button.disabled = false;
         return;
       }
-      history.replaceState({}, '', '/email-unsubscribe/');
+      history.replaceState({}, '', eolPath('/email-unsubscribe/'));
       if (status) status.textContent = 'メール通知を解除しました。';
       button.hidden = true;
     } catch {

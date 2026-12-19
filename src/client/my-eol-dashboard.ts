@@ -1,3 +1,4 @@
+import { eolPath } from '@/lib/site-path';
 import { daysUntil, formatJaDate, relativeEol } from '@/lib/date';
 import { statusForRelease, type DecisionStatus } from '@/lib/eol-decision';
 import {
@@ -168,7 +169,7 @@ const renderReminders = (entries: DashboardEntry[]) => {
 
     const title = document.createElement('h2');
     const link = document.createElement('a');
-    link.href = `/eol/${encodeURIComponent(entry.slug)}/`;
+    link.href = eolPath(`/eol/${encodeURIComponent(entry.slug)}/`);
     link.textContent = `${entry.label} ${entry.version}`;
     title.append(link);
 
@@ -187,7 +188,7 @@ const renderReminders = (entries: DashboardEntry[]) => {
 
     const details = document.createElement('a');
     details.className = 'button';
-    details.href = `/eol/${encodeURIComponent(entry.slug)}/`;
+    details.href = eolPath(`/eol/${encodeURIComponent(entry.slug)}/`);
     details.textContent = '詳細を見る';
 
     const acknowledge = document.createElement('button');
@@ -231,7 +232,7 @@ const render = () => {
     const product = document.createElement('td');
     product.className = 'my-eol-table-product';
     const productLink = document.createElement('a');
-    productLink.href = `/eol/${encodeURIComponent(entry.slug)}/`;
+    productLink.href = eolPath(`/eol/${encodeURIComponent(entry.slug)}/`);
     productLink.textContent = entry.label;
     product.append(productLink);
 
@@ -278,7 +279,7 @@ const render = () => {
 
     const details = document.createElement('a');
     details.className = 'table-action';
-    details.href = `/eol/${encodeURIComponent(entry.slug)}/`;
+    details.href = eolPath(`/eol/${encodeURIComponent(entry.slug)}/`);
     details.textContent = '詳細';
 
     const remove = document.createElement('button');
@@ -328,7 +329,7 @@ const initialize = async () => {
   }
 
   try {
-    const response = await fetch('/my-eol-data.json');
+    const response = await fetch(eolPath('/my-eol-data.json'));
     if (!response.ok) throw new Error('catalog fetch failed');
     const data = await response.json() as { products?: CatalogProduct[] };
     catalog = new Map((data.products ?? []).map((product) => [product.slug, product]));

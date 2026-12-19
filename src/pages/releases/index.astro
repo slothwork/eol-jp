@@ -1,4 +1,5 @@
 ---
+import { eolPath } from '@/lib/site-path';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { formatJaDate } from '@/lib/date';
 import { generatedAt, getCategoryLabel, products } from '@/lib/eol';
@@ -117,7 +118,7 @@ function externalLatestLink(value: string | null): string | null {
                       <time datetime={entry.latestDate}>{formatJaDate(entry.latestDate)}</time>
                       <span class="muted">{entry.ageDays === 0 ? '本日' : `${entry.ageDays.toLocaleString('ja-JP')}日前`}</span>
                     </td>
-                    <td class="release-table-product"><a href={`/eol/${entry.productSlug}/`}>{entry.productLabel}</a></td>
+                    <td class="release-table-product"><a href={eolPath(`/eol/${entry.productSlug}/`)}>{entry.productLabel}</a></td>
                     <td class="release-table-version">
                       {latestLink
                         ? <a href={latestLink} rel="external">{entry.latestName}</a>
@@ -160,6 +161,7 @@ function externalLatestLink(value: string | null): string | null {
   </section>
 
   <script>
+    import { eolPath } from '@/lib/site-path';
     type ReleaseEntry = {
       productSlug: string;
       productLabel: string;
@@ -298,7 +300,7 @@ function externalLatestLink(value: string | null): string | null {
       const product = document.createElement('td');
       product.className = 'release-table-product';
       const productLink = document.createElement('a');
-      productLink.href = `/eol/${encodeURIComponent(entry.productSlug)}/`;
+      productLink.href = eolPath(`/eol/${encodeURIComponent(entry.productSlug)}/`);
       productLink.textContent = entry.productLabel;
       product.append(productLink);
 
@@ -368,7 +370,7 @@ function externalLatestLink(value: string | null): string | null {
 
       const heading = document.createElement('h2');
       const productLink = document.createElement('a');
-      productLink.href = `/eol/${encodeURIComponent(entry.productSlug)}/`;
+      productLink.href = eolPath(`/eol/${encodeURIComponent(entry.productSlug)}/`);
       productLink.textContent = entry.productLabel;
       const latest = document.createElement('span');
       latest.textContent = entry.latestName;
@@ -386,7 +388,7 @@ function externalLatestLink(value: string | null): string | null {
       const links = document.createElement('div');
       links.className = 'release-item-links';
       const eolLink = document.createElement('a');
-      eolLink.href = `/eol/${encodeURIComponent(entry.productSlug)}/`;
+      eolLink.href = eolPath(`/eol/${encodeURIComponent(entry.productSlug)}/`);
       eolLink.textContent = 'EOL・サポート状況を見る →';
       links.append(eolLink);
       if (entry.latestLink) {
@@ -446,7 +448,7 @@ function externalLatestLink(value: string | null): string | null {
       if (allEntries) return allEntries;
       if (!dataLoadPromise) {
         if (loadStatus) loadStatus.textContent = '最新リリース一覧を読み込んでいます…';
-        dataLoadPromise = fetch('/releases/data.json', { headers: { Accept: 'application/json' } })
+        dataLoadPromise = fetch(eolPath('/releases/data.json'), { headers: { Accept: 'application/json' } })
           .then(async (response) => {
             if (!response.ok) throw new Error(`release data returned ${response.status}`);
             const data = await response.json() as { schemaVersion?: number; entries?: ReleaseEntry[] };

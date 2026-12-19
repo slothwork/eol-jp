@@ -1,3 +1,4 @@
+import { eolPath } from '@/lib/site-path';
 import {
   analyzePublicGitHubRepository,
   resolveImportCandidates,
@@ -64,7 +65,7 @@ const warningText = (code: string) => ({
 
 function loadCatalog(): Promise<ImportCatalogProduct[]> {
   if (!catalogPromise) {
-    catalogPromise = fetch('/my-eol-data.json')
+    catalogPromise = fetch(eolPath('/my-eol-data.json'))
       .then((response) => {
         if (!response.ok) throw new Error('catalog_fetch_failed');
         return response.json() as Promise<{ products?: ImportCatalogProduct[] }>;

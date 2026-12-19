@@ -1,3 +1,4 @@
+import { eolPath } from '@/lib/site-path';
 import {
     VIEW_HISTORY_STORAGE_KEY,
     clearViewHistory,
@@ -81,7 +82,7 @@ import {
         const content = document.createElement('div');
         const heading = document.createElement('h3');
         const link = document.createElement('a');
-        link.href = `/eol/${encodeURIComponent(item.slug)}/`;
+        link.href = eolPath(`/eol/${encodeURIComponent(item.slug)}/`);
         link.textContent = item.label;
         heading.append(link);
 

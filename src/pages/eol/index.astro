@@ -1,4 +1,5 @@
 ---
+import { eolPath } from '@/lib/site-path';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import ProductTable from '@/components/ProductTable.astro';
 import { getCategoryLabel, products, statusFor, statusLabel } from '@/lib/eol';
@@ -57,7 +58,7 @@ const productDataJson = JSON.stringify(productData).replace(/</g, '\\u003c');
     <h2 id="categories">カテゴリから探す</h2>
     <p class="section-lead">製品種別ごとのEOL一覧から探せます。</p>
     <div class="filter-tabs">
-      {categories.map((category) => <a class="filter-tab" href={`/category/${category}/`}>{getCategoryLabel(category)}</a>)}
+      {categories.map((category) => <a class="filter-tab" href={eolPath(`/category/${category}/`)}>{getCategoryLabel(category)}</a>)}
     </div>
   </div></section>
 
@@ -93,7 +94,7 @@ const productDataJson = JSON.stringify(productData).replace(/</g, '\\u003c');
             <summary>{group}（{items.length}件）</summary>
             <ul class="product-directory-links">
               {items.map((product) => (
-                <li><a href={`/eol/${product.slug}/`}>{product.label}</a></li>
+                <li><a href={eolPath(`/eol/${product.slug}/`)}>{product.label}</a></li>
               ))}
             </ul>
           </details>
@@ -104,6 +105,7 @@ const productDataJson = JSON.stringify(productData).replace(/</g, '\\u003c');
 
   <script id="product-data" type="application/json" is:inline set:html={productDataJson}></script>
   <script>
+    import { eolPath } from '@/lib/site-path';
     type ProductView = {
       slug: string;
       label: string;
@@ -141,7 +143,7 @@ const productDataJson = JSON.stringify(productData).replace(/</g, '\\u003c');
       product.className = 'product-table-product';
       const strong = document.createElement('strong');
       const link = document.createElement('a');
-      link.href = `/eol/${encodeURIComponent(item.slug)}/`;
+      link.href = eolPath(`/eol/${encodeURIComponent(item.slug)}/`);
       link.textContent = item.label;
       strong.append(link);
       product.append(strong);
