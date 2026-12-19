@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-18T05:21:21.052Z",
+  "updatedAt": "2026-12-19T05:10:52.821Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -11470,6 +11470,112 @@
         {
           "slug": "yocto",
           "label": "Yocto Project"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19T05:10:52.821Z-4b5d3a520479",
+      "syncedAt": "2026-12-19T05:10:52.821Z",
+      "sourceGeneratedAt": "2026-12-19T00:07:21+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "eee28b3ba009b7401c344abbca8d7855d55de7f21713025980b91c4520a20678",
+      "afterSha256": "4b5d3a520479c671b76af5b194b86fd94f4247ac3b4136e3081325024a76374c",
+      "productCount": 490,
+      "releaseCount": 9574,
+      "changes": {
+        "total": 42,
+        "releaseAdded": 1,
+        "releaseRemoved": 0,
+        "eolChanged": 2,
+        "supportChanged": 0,
+        "latestChanged": 39,
+        "releaseMetadataChanged": 0,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "amazon-linux",
+          "label": "Amazon Linux"
+        },
+        {
+          "slug": "api-platform",
+          "label": "API Platform"
+        },
+        {
+          "slug": "argo-workflows",
+          "label": "Argo Workflows"
+        },
+        {
+          "slug": "bazel",
+          "label": "Bazel"
+        },
+        {
+          "slug": "bun",
+          "label": "Bun"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "electron",
+          "label": "Electron"
+        },
+        {
+          "slug": "kiali",
+          "label": "Kiali"
+        },
+        {
+          "slug": "linuxmint",
+          "label": "Linux Mint"
+        },
+        {
+          "slug": "mastodon",
+          "label": "Mastodon"
+        },
+        {
+          "slug": "metabase",
+          "label": "Metabase"
+        },
+        {
+          "slug": "nestjs",
+          "label": "NestJS"
+        },
+        {
+          "slug": "pangp",
+          "label": "Palo Alto Networks GlobalProtect App"
+        },
+        {
+          "slug": "redhat-satellite",
+          "label": "Red Hat Satellite"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "rtpengine",
+          "label": "rtpengine"
+        },
+        {
+          "slug": "spring-security",
+          "label": "Spring Security"
+        },
+        {
+          "slug": "statamic",
+          "label": "Statamic"
+        },
+        {
+          "slug": "ubuntu",
+          "label": "Ubuntu"
+        },
+        {
+          "slug": "vue",
+          "label": "Vue"
+        },
+        {
+          "slug": "youtrack",
+          "label": "YouTrack"
         }
       ]
     }
