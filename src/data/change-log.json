@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-18T00:08:03+00:00",
+  "updatedAt": "2026-12-19T00:07:21+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -15684,6 +15684,32 @@
       "label": "Metabase",
       "release": "0.66",
       "eolFrom": "2027-02-01"
+    },
+    {
+      "detectedAt": "2026-12-19T00:07:21+00:00",
+      "type": "release-added",
+      "product": "linuxmint",
+      "label": "Linux Mint",
+      "release": "27",
+      "eolFrom": "2031-04-30"
+    },
+    {
+      "detectedAt": "2026-12-19T00:07:21+00:00",
+      "type": "eol-changed",
+      "product": "metabase",
+      "label": "Metabase",
+      "release": "0.66",
+      "from": "2027-02-01",
+      "to": "2027-03-01"
+    },
+    {
+      "detectedAt": "2026-12-19T00:07:21+00:00",
+      "type": "eol-changed",
+      "product": "metabase",
+      "label": "Metabase",
+      "release": "0.65",
+      "from": "2027-01-01",
+      "to": "2027-02-01"
     }
   ]
 }
