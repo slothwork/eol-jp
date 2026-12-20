@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-19T05:10:52.821Z",
+  "updatedAt": "2026-12-20T04:58:35.734Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -11576,6 +11576,152 @@
         {
           "slug": "youtrack",
           "label": "YouTrack"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20T04:58:35.734Z-bf5d4e13dfe7",
+      "syncedAt": "2026-12-20T04:58:35.734Z",
+      "sourceGeneratedAt": "2026-12-20T00:43:22+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "4b5d3a520479c671b76af5b194b86fd94f4247ac3b4136e3081325024a76374c",
+      "afterSha256": "bf5d4e13dfe76305f616ac3793fea78a1ccb86a408eaf9df4966119a6fc64d62",
+      "productCount": 490,
+      "releaseCount": 9584,
+      "changes": {
+        "total": 81,
+        "releaseAdded": 10,
+        "releaseRemoved": 0,
+        "eolChanged": 10,
+        "supportChanged": 0,
+        "latestChanged": 51,
+        "releaseMetadataChanged": 8,
+        "productMetadataChanged": 2
+      },
+      "affectedProducts": [
+        {
+          "slug": "coldfusion",
+          "label": "Adobe ColdFusion"
+        },
+        {
+          "slug": "amazon-glue",
+          "label": "Amazon Glue"
+        },
+        {
+          "slug": "apache-groovy",
+          "label": "Apache Groovy"
+        },
+        {
+          "slug": "arangodb",
+          "label": "ArangoDB"
+        },
+        {
+          "slug": "cert-manager",
+          "label": "cert-manager"
+        },
+        {
+          "slug": "chef-workstation",
+          "label": "Chef Workstation"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "commvault",
+          "label": "Commvault"
+        },
+        {
+          "slug": "dbt-core",
+          "label": "dbt Core"
+        },
+        {
+          "slug": "cos",
+          "label": "Google Container-Optimized OS (COS)"
+        },
+        {
+          "slug": "hashicorp-vault",
+          "label": "Hashicorp Vault"
+        },
+        {
+          "slug": "jruby",
+          "label": "JRuby"
+        },
+        {
+          "slug": "kong-gateway",
+          "label": "Kong Gateway"
+        },
+        {
+          "slug": "kubernetes",
+          "label": "Kubernetes"
+        },
+        {
+          "slug": "linux",
+          "label": "Linux Kernel"
+        },
+        {
+          "slug": "surface",
+          "label": "Microsoft Surface"
+        },
+        {
+          "slug": "nura",
+          "label": "Nura"
+        },
+        {
+          "slug": "nutanix-aos",
+          "label": "Nutanix AOS"
+        },
+        {
+          "slug": "horizon",
+          "label": "Omnissa Horizon"
+        },
+        {
+          "slug": "openai-api-models",
+          "label": "OpenAI API Models"
+        },
+        {
+          "slug": "openwrt",
+          "label": "OpenWrt"
+        },
+        {
+          "slug": "oracle-jdk",
+          "label": "Oracle JDK"
+        },
+        {
+          "slug": "php",
+          "label": "PHP"
+        },
+        {
+          "slug": "proxmox-datacenter-manager",
+          "label": "Proxmox Datacenter Manager"
+        },
+        {
+          "slug": "red-hat-openshift",
+          "label": "Red Hat OpenShift"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "rocket-chat",
+          "label": "Rocket.Chat"
+        },
+        {
+          "slug": "svelte",
+          "label": "Svelte"
+        },
+        {
+          "slug": "telegraf",
+          "label": "Telegraf"
+        },
+        {
+          "slug": "twig",
+          "label": "Twig"
+        },
+        {
+          "slug": "ubuntu",
+          "label": "Ubuntu"
         }
       ]
     }
