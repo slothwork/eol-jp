@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-19T00:07:21+00:00",
+  "updatedAt": "2026-12-20T00:43:22+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -15710,6 +15710,176 @@
       "release": "0.65",
       "from": "2027-01-01",
       "to": "2027-02-01"
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "release-added",
+      "product": "amazon-glue",
+      "label": "Amazon Glue",
+      "release": "6.1",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "release-added",
+      "product": "arangodb",
+      "label": "ArangoDB",
+      "release": "4.0",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "release-added",
+      "product": "cert-manager",
+      "label": "cert-manager",
+      "release": "1.22",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "eol-changed",
+      "product": "cert-manager",
+      "label": "cert-manager",
+      "release": "1.20",
+      "from": null,
+      "to": "2026-12-17"
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "eol-changed",
+      "product": "jruby",
+      "label": "JRuby",
+      "release": "9.4",
+      "from": null,
+      "to": "2026-04-21"
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "eol-changed",
+      "product": "kong-gateway",
+      "label": "Kong Gateway",
+      "release": "3.4",
+      "from": null,
+      "to": "2023-11-08"
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "release-added",
+      "product": "kubernetes",
+      "label": "Kubernetes",
+      "release": "1.38",
+      "eolFrom": "2028-02-28"
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "eol-changed",
+      "product": "kubernetes",
+      "label": "Kubernetes",
+      "release": "1.28",
+      "from": "2024-10-28",
+      "to": "2024-10-22"
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "eol-changed",
+      "product": "kubernetes",
+      "label": "Kubernetes",
+      "release": "1.27",
+      "from": "2024-06-28",
+      "to": "2024-07-16"
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "eol-changed",
+      "product": "kubernetes",
+      "label": "Kubernetes",
+      "release": "1.25",
+      "from": "2023-10-27",
+      "to": "2023-10-28"
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "eol-changed",
+      "product": "kubernetes",
+      "label": "Kubernetes",
+      "release": "1.22",
+      "from": "2022-10-28",
+      "to": "2022-12-08"
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "eol-changed",
+      "product": "kubernetes",
+      "label": "Kubernetes",
+      "release": "1.17",
+      "from": "2020-12-25",
+      "to": "2021-01-13"
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "eol-changed",
+      "product": "kubernetes",
+      "label": "Kubernetes",
+      "release": "1.16",
+      "from": "2020-08-04",
+      "to": "2020-09-02"
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "release-added",
+      "product": "nura",
+      "label": "Nura",
+      "release": "26.12",
+      "eolFrom": "2027-07-31"
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "release-added",
+      "product": "nutanix-aos",
+      "label": "Nutanix AOS",
+      "release": "5.12",
+      "eolFrom": "2020-04-30"
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "release-added",
+      "product": "openai-api-models",
+      "label": "OpenAI API Models",
+      "release": "gpt-live-1.2",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "release-added",
+      "product": "openai-api-models",
+      "label": "OpenAI API Models",
+      "release": "gpt-6.3-astra",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "release-added",
+      "product": "surface",
+      "label": "Microsoft Surface",
+      "release": "rtx-spark-dev-box",
+      "eolFrom": "2032-11-24"
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "release-added",
+      "product": "telegraf",
+      "label": "Telegraf",
+      "release": "1.41",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-20T00:43:22+00:00",
+      "type": "eol-changed",
+      "product": "telegraf",
+      "label": "Telegraf",
+      "release": "1.39",
+      "from": null,
+      "to": "2026-12-14"
     }
   ]
 }
