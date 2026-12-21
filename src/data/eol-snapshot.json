@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2.1",
-  "generatedAt": "2026-12-20T00:43:22+00:00",
+  "generatedAt": "2026-12-21T00:16:51+00:00",
   "sourceUrl": "https://endoflife.date/api/v1/products/full",
   "products": [
     {
@@ -411,6 +411,57 @@
         "releasePolicy": "https://www.alibabacloud.com/help/en/ack/ack-managed-and-ack-dedicated/user-guide/support-for-kubernetes-versions"
       },
       "releases": [
+        {
+          "name": "1.37",
+          "label": "1.37",
+          "codename": null,
+          "releaseDate": "2026-10-31",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2027-10-31",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
+        {
+          "name": "1.36",
+          "label": "1.36",
+          "codename": null,
+          "releaseDate": "2026-05-31",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2027-05-30",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
+        {
+          "name": "1.35",
+          "label": "1.35",
+          "codename": null,
+          "releaseDate": "2026-02-28",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2027-02-28",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
         {
           "name": "1.34",
           "label": "1.34",
@@ -3273,7 +3324,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
+          "eolFrom": "2027-03-15",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -4452,6 +4503,23 @@
         "releasePolicy": "https://docs.aws.amazon.com/opensearch-service/latest/developerguide/what-is.html#choosing-version"
       },
       "releases": [
+        {
+          "name": "3.9",
+          "label": "3.9",
+          "codename": null,
+          "releaseDate": "2026-11-23",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
         {
           "name": "3.7",
           "label": "3.7",
@@ -7724,9 +7792,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "6.4.0",
-            "date": "2026-10-22",
-            "link": "https://github.com/apache/activemq/releases/tag/activemq-6.4.0"
+            "name": "6.4.1",
+            "date": "2026-12-20",
+            "link": "https://github.com/apache/activemq/releases/tag/activemq-6.4.1"
           }
         },
         {
@@ -7775,9 +7843,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "5.19.12",
-            "date": "2026-10-22",
-            "link": "https://github.com/apache/activemq/releases/tag/activemq-5.19.12"
+            "name": "5.19.13",
+            "date": "2026-12-20",
+            "link": "https://github.com/apache/activemq/releases/tag/activemq-5.19.13"
           }
         },
         {
@@ -12274,8 +12342,8 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
-          "isEol": false,
+          "eolFrom": "2026-10-26",
+          "isEol": true,
           "isMaintained": true,
           "latest": {
             "name": "4.1.2",
@@ -14556,13 +14624,30 @@
       },
       "releases": [
         {
+          "name": "5.1",
+          "label": "5.1",
+          "codename": null,
+          "releaseDate": "2026-12-19",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "5.1.0",
+            "date": "2026-12-19",
+            "link": "https://github.com/api-platform/core/releases/tag/v5.1.0"
+          }
+        },
+        {
           "name": "5.0",
           "label": "5.0",
           "codename": null,
           "releaseDate": "2026-09-16",
           "isLts": false,
           "ltsFrom": null,
-          "eoasFrom": null,
+          "eoasFrom": "2026-12-19",
           "eolFrom": null,
           "isEol": false,
           "isMaintained": true,
@@ -19504,8 +19589,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-20",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "10.2.28",
             "date": "2026-12-01",
@@ -32169,8 +32254,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.11.25.11",
-            "date": "2026-12-19",
+            "name": "26.11.26.6",
+            "date": "2026-12-20",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32220,8 +32305,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.8.70.13",
-            "date": "2026-12-19",
+            "name": "26.8.71.3",
+            "date": "2026-12-20",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32305,8 +32390,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.3.80.13",
-            "date": "2026-12-19",
+            "name": "26.3.81.11",
+            "date": "2026-12-20",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -33929,6 +34014,23 @@
         "releasePolicy": "https://documentation.commvault.com/v11/software/commvault_software_releases_release_types_and_release_tracks.html"
       },
       "releases": [
+        {
+          "name": "11.45",
+          "label": "11.45",
+          "codename": null,
+          "releaseDate": "2026-12-15",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2027-12-15",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "11.45.13",
+            "date": "2026-12-15",
+            "link": "https://documentation.commvault.com/11.45/software/maintenance_releases_in_11_45.html"
+          }
+        },
         {
           "name": "11.46",
           "label": "11.46",
@@ -54398,9 +54500,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "9.12.4",
-            "date": "2026-03-27",
-            "link": "https://downloads.haskell.org/ghc/9.12.4/docs/users_guide/9.12.4-notes.html"
+            "name": "9.12.5",
+            "date": "2026-12-13",
+            "link": "https://downloads.haskell.org/ghc/9.12.5/docs/users_guide/9.12.5-notes.html"
           }
         },
         {
@@ -57734,7 +57836,7 @@
           "eoasFrom": "2026-06-30",
           "eolFrom": "2026-08-12",
           "isEol": true,
-          "isMaintained": false,
+          "isMaintained": true,
           "latest": {
             "name": "1.33.13-gke.2792000",
             "date": "2026-12-16",
@@ -57751,7 +57853,7 @@
           "eoasFrom": "2026-02-28",
           "eolFrom": "2026-04-27",
           "isEol": true,
-          "isMaintained": false,
+          "isMaintained": true,
           "latest": {
             "name": "1.32.13-gke.3519000",
             "date": "2026-12-16",
@@ -77626,6 +77728,159 @@
             "date": "2024-06-24",
             "link": "https://github.com/Kong/kong/releases/tag/2.8.5"
           }
+        },
+        {
+          "name": "2.7",
+          "label": "2.7",
+          "codename": null,
+          "releaseDate": "2021-12-15",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2022-04-06",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "2.7.2",
+            "date": "2022-04-05",
+            "link": "https://github.com/Kong/kong/releases/tag/2.7.2"
+          }
+        },
+        {
+          "name": "2.6",
+          "label": "2.6",
+          "codename": null,
+          "releaseDate": "2021-09-27",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2022-04-06",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "2.6.1",
+            "date": "2022-04-05",
+            "link": "https://github.com/Kong/kong/releases/tag/2.6.1"
+          }
+        },
+        {
+          "name": "2.5",
+          "label": "2.5",
+          "codename": null,
+          "releaseDate": "2021-07-13",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2022-04-25",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "2.5.2",
+            "date": "2022-04-25",
+            "link": "https://github.com/Kong/kong/releases/tag/2.5.2"
+          }
+        },
+        {
+          "name": "2.4",
+          "label": "2.4",
+          "codename": null,
+          "releaseDate": "2021-04-13",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2022-05-23",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "2.4.2",
+            "date": "2022-05-23",
+            "link": "https://github.com/Kong/kong/releases/tag/2.4.2"
+          }
+        },
+        {
+          "name": "2.3",
+          "label": "2.3",
+          "codename": null,
+          "releaseDate": "2021-01-12",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2022-05-23",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "2.3.4",
+            "date": "2022-05-23",
+            "link": "https://github.com/Kong/kong/releases/tag/2.3.4"
+          }
+        },
+        {
+          "name": "2.2",
+          "label": "2.2",
+          "codename": null,
+          "releaseDate": "2020-10-29",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2021-03-05",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "2.2.2",
+            "date": "2021-03-01",
+            "link": "https://github.com/Kong/kong/releases/tag/2.2.2"
+          }
+        },
+        {
+          "name": "2.1",
+          "label": "2.1",
+          "codename": null,
+          "releaseDate": "2020-07-16",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2020-10-29",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "2.1.4",
+            "date": "2020-09-18",
+            "link": "https://github.com/Kong/kong/releases/tag/2.1.4"
+          }
+        },
+        {
+          "name": "1.5",
+          "label": "1.5",
+          "codename": null,
+          "releaseDate": "2020-01-20",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2020-03-20",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "1.5.1",
+            "date": "2020-02-19",
+            "link": "https://github.com/Kong/kong/releases/tag/1.5.1"
+          }
+        },
+        {
+          "name": "1.3",
+          "label": "1.3",
+          "codename": null,
+          "releaseDate": "2019-08-21",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2020-01-20",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "1.3.1",
+            "date": "2020-01-09",
+            "link": "https://github.com/Kong/kong/releases/tag/1.3.1"
+          }
         }
       ]
     },
@@ -78778,6 +79033,244 @@
             "name": "1.16.15",
             "date": "2020-09-02",
             "link": "https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.16.md"
+          }
+        },
+        {
+          "name": "1.15",
+          "label": "1.15",
+          "codename": null,
+          "releaseDate": "2019-06-19",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2020-05-06",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "1.15.12",
+            "date": "2020-05-06",
+            "link": "https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.15.md"
+          }
+        },
+        {
+          "name": "1.14",
+          "label": "1.14",
+          "codename": null,
+          "releaseDate": "2019-03-25",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2019-12-11",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "1.14.10",
+            "date": "2019-12-11",
+            "link": "https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.14.md"
+          }
+        },
+        {
+          "name": "1.13",
+          "label": "1.13",
+          "codename": null,
+          "releaseDate": "2018-12-03",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2019-10-15",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "1.13.12",
+            "date": "2019-10-15",
+            "link": "https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.13.md"
+          }
+        },
+        {
+          "name": "1.12",
+          "label": "1.12",
+          "codename": null,
+          "releaseDate": "2018-09-27",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2019-07-08",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "1.12.10",
+            "date": "2019-07-08",
+            "link": "https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.12.md"
+          }
+        },
+        {
+          "name": "1.11",
+          "label": "1.11",
+          "codename": null,
+          "releaseDate": "2018-06-27",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2019-05-01",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "1.11.10",
+            "date": "2019-05-01",
+            "link": "https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.11.md"
+          }
+        },
+        {
+          "name": "1.10",
+          "label": "1.10",
+          "codename": null,
+          "releaseDate": "2018-03-26",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2019-02-13",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "1.10.13",
+            "date": "2019-02-13",
+            "link": "https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.10.md"
+          }
+        },
+        {
+          "name": "1.9",
+          "label": "1.9",
+          "codename": null,
+          "releaseDate": "2017-12-15",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2018-09-29",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "1.9.11",
+            "date": "2018-09-28",
+            "link": "https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.9.md"
+          }
+        },
+        {
+          "name": "1.8",
+          "label": "1.8",
+          "codename": null,
+          "releaseDate": "2017-09-29",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2018-07-12",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "1.8.15",
+            "date": "2018-07-11",
+            "link": "https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.8.md"
+          }
+        },
+        {
+          "name": "1.7",
+          "label": "1.7",
+          "codename": null,
+          "releaseDate": "2017-06-30",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2018-04-04",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "1.7.16",
+            "date": "2018-04-04",
+            "link": "https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.7.md"
+          }
+        },
+        {
+          "name": "1.6",
+          "label": "1.6",
+          "codename": null,
+          "releaseDate": "2017-03-28",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2017-11-23",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "1.6.13",
+            "date": "2017-11-22",
+            "link": "https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.6.md"
+          }
+        },
+        {
+          "name": "1.5",
+          "label": "1.5",
+          "codename": null,
+          "releaseDate": "2016-12-13",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2017-10-01",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "1.5.8",
+            "date": "2017-09-30",
+            "link": "https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.5.md"
+          }
+        },
+        {
+          "name": "1.4",
+          "label": "1.4",
+          "codename": null,
+          "releaseDate": "2016-09-26",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2017-04-21",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "1.4.12",
+            "date": "2017-04-20",
+            "link": "https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.4.md"
+          }
+        },
+        {
+          "name": "1.3",
+          "label": "1.3",
+          "codename": null,
+          "releaseDate": "2016-07-01",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2016-11-01",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "1.3.10",
+            "date": "2016-10-31",
+            "link": "https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.3.md"
+          }
+        },
+        {
+          "name": "1.2",
+          "label": "1.2",
+          "codename": null,
+          "releaseDate": "2016-03-16",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2016-10-23",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "1.2.7",
+            "date": "2016-10-22",
+            "link": "https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.2.md"
           }
         }
       ]
@@ -102925,7 +103418,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
+          "eolFrom": "2028-04-30",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -113805,9 +114298,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": null,
-            "date": null,
-            "link": null
+            "name": "23.26.4",
+            "date": "2026-10-20",
+            "link": "https://docs.oracle.com/en/database/oracle/oracle-database/26/nfcoa/ru23_26_4.html"
           }
         },
         {
@@ -113822,9 +114315,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": null,
-            "date": null,
-            "link": null
+            "name": "21.24",
+            "date": "2026-10-20",
+            "link": "https://docs.oracle.com/en/database/oracle/oracle-database/21/newft/new-features-21c-release-updates.html"
           }
         },
         {
@@ -113839,9 +114332,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": null,
-            "date": null,
-            "link": null
+            "name": "19.33",
+            "date": "2026-10-20",
+            "link": "https://docs.oracle.com/en/database/oracle/oracle-database/19/newft/ru-19-33.html"
           }
         },
         {
@@ -113856,9 +114349,9 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": null,
-            "date": null,
-            "link": null
+            "name": "18.14",
+            "date": "2021-04-20",
+            "link": "https://docs.oracle.com/en/database/oracle/oracle-database/18/whats-new.html"
           }
         },
         {
@@ -113873,9 +114366,9 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": null,
-            "date": null,
-            "link": null
+            "name": "12.2.0.1",
+            "date": "2017-03-01",
+            "link": "https://docs.oracle.com/en/database/oracle/oracle-database/12.2/whats-new.html"
           }
         },
         {
@@ -113890,9 +114383,9 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": null,
-            "date": null,
-            "link": null
+            "name": "12.1.0.2",
+            "date": "2014-07-22",
+            "link": "https://docs.oracle.com/database/121/index.htm"
           }
         },
         {
@@ -113907,9 +114400,9 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": null,
-            "date": null,
-            "link": null
+            "name": "11.2.0.4",
+            "date": "2013-08-27",
+            "link": "https://docs.oracle.com/cd/E11882_01/index.htm"
           }
         },
         {
@@ -113924,9 +114417,9 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": null,
-            "date": null,
-            "link": null
+            "name": "11.1.0.7",
+            "date": "2008-09-18",
+            "link": "https://docs.oracle.com/cd/B28359_01/index.htm"
           }
         },
         {
@@ -113941,9 +114434,9 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": null,
-            "date": null,
-            "link": null
+            "name": "10.2.0.5",
+            "date": "2010-04-29",
+            "link": "https://docs.oracle.com/cd/B19306_01/nav/portal_1.htm"
           }
         },
         {
@@ -113958,9 +114451,9 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": null,
-            "date": null,
-            "link": null
+            "name": "10.1.0.5",
+            "date": "2006-02-24",
+            "link": "https://www.oracle.com/database/technologies/database10g-doc.html"
           }
         },
         {
@@ -113975,9 +114468,9 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": null,
-            "date": null,
-            "link": null
+            "name": "9.2.0.8",
+            "date": "2006-08-22",
+            "link": "https://web.archive.org/web/20230921152724/https://www.oracle.com/database/technologies/oracle9i.html"
           }
         },
         {
@@ -113992,8 +114485,8 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": null,
-            "date": null,
+            "name": "9.0.1.4",
+            "date": "2002-11-01",
             "link": null
           }
         }
@@ -126961,8 +127454,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "25",
-            "date": "2025-11-13",
+            "name": "25.0.5.1.2-1.1",
+            "date": "2026-11-19",
             "link": "https://access.redhat.com/documentation/en-us/red_hat_build_of_openjdk/25"
           }
         },
@@ -126978,8 +127471,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "21.0.9.0.10-1",
-            "date": "2025-10-17",
+            "name": "21.0.13.1.2-1.2",
+            "date": "2026-11-19",
             "link": "https://access.redhat.com/documentation/en-us/red_hat_build_of_openjdk/21"
           }
         },
@@ -126995,8 +127488,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "17.0.17.0.10-1",
-            "date": "2025-10-16",
+            "name": "17.0.21.1.2-2.2",
+            "date": "2026-11-19",
             "link": "https://access.redhat.com/documentation/en-us/red_hat_build_of_openjdk/17"
           }
         },
@@ -127010,10 +127503,10 @@
           "eoasFrom": null,
           "eolFrom": "2024-10-31",
           "isEol": true,
-          "isMaintained": false,
+          "isMaintained": true,
           "latest": {
-            "name": "11.0.25.0.9-3",
-            "date": "2025-01-14",
+            "name": "11.0.33.1.1-1",
+            "date": "2026-11-19",
             "link": "https://access.redhat.com/documentation/en-us/red_hat_build_of_openjdk/11"
           }
         },
@@ -127027,10 +127520,10 @@
           "eoasFrom": null,
           "eolFrom": "2026-11-30",
           "isEol": true,
-          "isMaintained": false,
+          "isMaintained": true,
           "latest": {
-            "name": "1.8.0.472.b08-1",
-            "date": "2025-10-16",
+            "name": "1.8.0.514.b01-1.2",
+            "date": "2026-11-19",
             "link": "https://access.redhat.com/documentation/en-us/red_hat_build_of_openjdk/8"
           }
         },
@@ -127044,10 +127537,10 @@
           "eoasFrom": null,
           "eolFrom": "2020-06-30",
           "isEol": true,
-          "isMaintained": false,
+          "isMaintained": true,
           "latest": {
             "name": "1.7.0.261-2.6.22.2",
-            "date": "2020-04-15",
+            "date": "2020-04-21",
             "link": null
           }
         },
@@ -127061,10 +127554,10 @@
           "eoasFrom": null,
           "eolFrom": "2016-12-31",
           "isEol": true,
-          "isMaintained": false,
+          "isMaintained": true,
           "latest": {
             "name": "1.6.0.41-1.13.13.1",
-            "date": "2017-01-04",
+            "date": "2017-01-13",
             "link": null
           }
         }
@@ -128376,9 +128869,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "45.44.0",
-            "date": "2026-12-19",
-            "link": "https://github.com/renovatebot/renovate/releases/tag/45.44.0"
+            "name": "45.44.5",
+            "date": "2026-12-20",
+            "link": "https://github.com/renovatebot/renovate/releases/tag/45.44.5"
           }
         },
         {
@@ -132690,7 +133183,7 @@
           "releaseDate": "2025-10-22",
           "isLts": false,
           "ltsFrom": null,
-          "eoasFrom": "2026-10-10",
+          "eoasFrom": "2027-07-01",
           "eolFrom": "2027-10-10",
           "isEol": false,
           "isMaintained": true,
@@ -132707,10 +133200,10 @@
           "releaseDate": "2024-11-07",
           "isLts": false,
           "ltsFrom": null,
-          "eoasFrom": "2026-05-07",
-          "eolFrom": "2026-11-07",
-          "isEol": true,
-          "isMaintained": false,
+          "eoasFrom": "2027-01-31",
+          "eolFrom": "2027-01-31",
+          "isEol": false,
+          "isMaintained": true,
           "latest": {
             "name": "8.0.5.2",
             "date": "2026-11-03",
@@ -146668,6 +147161,23 @@
       },
       "releases": [
         {
+          "name": "5.1",
+          "label": "5.1",
+          "codename": null,
+          "releaseDate": "2026-08-13",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
+        {
           "name": "5.0",
           "label": "5.0",
           "codename": null,
@@ -149058,6 +149568,23 @@
         "releasePolicy": "https://www.splunk.com/en_us/legal/splunk-software-support-policy.html"
       },
       "releases": [
+        {
+          "name": "10.9",
+          "label": "10.9",
+          "codename": null,
+          "releaseDate": "2026-12-18",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2028-12-18",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "10.9.0",
+            "date": "2026-12-18",
+            "link": "https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.9/"
+          }
+        },
         {
           "name": "10.6",
           "label": "10.6",
@@ -152155,8 +152682,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "5.2.1",
-            "date": "2026-10-08",
+            "name": "5.2.2",
+            "date": "2026-11-25",
             "link": "https://www.suse.com/releasenotes/x86_64/multi-linux-manager/5.2"
           }
         },
@@ -152172,8 +152699,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "5.1.5",
-            "date": "2026-08-24",
+            "name": "5.1.6",
+            "date": "2026-11-25",
             "link": "https://www.suse.com/releasenotes/x86_64/multi-linux-manager/5.1"
           }
         },
@@ -152371,9 +152898,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "5.62.0",
-            "date": "2026-12-19",
-            "link": "https://github.com/sveltejs/svelte/releases/tag/svelte%405.62.0"
+            "name": "5.63.0",
+            "date": "2026-12-20",
+            "link": "https://github.com/sveltejs/svelte/releases/tag/svelte%405.63.0"
           }
         },
         {
@@ -156340,6 +156867,40 @@
             "name": "7.6.58",
             "date": "2022-09-12",
             "link": "https://get.typo3.org/release-notes/7.6.58"
+          }
+        },
+        {
+          "name": "6",
+          "label": "6",
+          "codename": null,
+          "releaseDate": "2012-11-27",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2013-04-30",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "6.2.57",
+            "date": "2021-03-16",
+            "link": "https://get.typo3.org/release-notes/6.2.57"
+          }
+        },
+        {
+          "name": "4",
+          "label": "4",
+          "codename": null,
+          "releaseDate": "2006-04-07",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2009-07-03",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": "4.7.20",
+            "date": "2014-10-22",
+            "link": "https://get.typo3.org/release-notes/4.7.20"
           }
         }
       ]
@@ -161013,6 +161574,23 @@
       },
       "releases": [
         {
+          "name": "2.16",
+          "label": "2.16",
+          "codename": null,
+          "releaseDate": "2026-12-15",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "2.16.0",
+            "date": "2026-12-15",
+            "link": "https://techdocs.broadcom.com/us/en/vmware-tanzu/platform/harbor-registry/services/harbor/release-notes.html#v2.16.0"
+          }
+        },
+        {
           "name": "2.15",
           "label": "2.15",
           "codename": null,
@@ -161024,9 +161602,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "2.15.7",
-            "date": "2026-11-18",
-            "link": "https://techdocs.broadcom.com/us/en/vmware-tanzu/platform/harbor-registry/services/harbor/release-notes.html#v2.15.7"
+            "name": "2.15.8",
+            "date": "2026-12-15",
+            "link": "https://techdocs.broadcom.com/us/en/vmware-tanzu/platform/harbor-registry/services/harbor/release-notes.html#v2.15.8"
           }
         },
         {
