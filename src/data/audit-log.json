@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-20T04:58:35.734Z",
+  "updatedAt": "2026-12-21T05:39:08.382Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -11722,6 +11722,124 @@
         {
           "slug": "ubuntu",
           "label": "Ubuntu"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21T05:39:08.382Z-cb18b9705228",
+      "syncedAt": "2026-12-21T05:39:08.382Z",
+      "sourceGeneratedAt": "2026-12-21T00:16:51+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "bf5d4e13dfe76305f616ac3793fea78a1ccb86a408eaf9df4966119a6fc64d62",
+      "afterSha256": "cb18b9705228dc55da77b6bc544bacb4f0599998b9a4d516d35518cb151f75bd",
+      "productCount": 490,
+      "releaseCount": 9618,
+      "changes": {
+        "total": 80,
+        "releaseAdded": 34,
+        "releaseRemoved": 0,
+        "eolChanged": 4,
+        "supportChanged": 3,
+        "latestChanged": 30,
+        "releaseMetadataChanged": 9,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "alibaba-ack",
+          "label": "Alibaba ACK"
+        },
+        {
+          "slug": "amazon-mq-activemq",
+          "label": "Amazon MQ for ActiveMQ"
+        },
+        {
+          "slug": "amazon-opensearch",
+          "label": "Amazon OpenSearch"
+        },
+        {
+          "slug": "apache-activemq",
+          "label": "Apache ActiveMQ Classic"
+        },
+        {
+          "slug": "apache-kafka",
+          "label": "Apache Kafka"
+        },
+        {
+          "slug": "api-platform",
+          "label": "API Platform"
+        },
+        {
+          "slug": "bamboo",
+          "label": "Bamboo"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "commvault",
+          "label": "Commvault"
+        },
+        {
+          "slug": "ghc",
+          "label": "Glasgow Haskell Compiler (GHC)"
+        },
+        {
+          "slug": "google-kubernetes-engine",
+          "label": "Google Kubernetes Engine"
+        },
+        {
+          "slug": "kong-gateway",
+          "label": "Kong Gateway"
+        },
+        {
+          "slug": "kubernetes",
+          "label": "Kubernetes"
+        },
+        {
+          "slug": "nomad",
+          "label": "Nomad"
+        },
+        {
+          "slug": "oracle-database",
+          "label": "Oracle Database"
+        },
+        {
+          "slug": "redhat-build-of-openjdk",
+          "label": "Red Hat build of OpenJDK"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "rails",
+          "label": "Ruby on Rails"
+        },
+        {
+          "slug": "splunk",
+          "label": "Splunk"
+        },
+        {
+          "slug": "sns-firmware",
+          "label": "Stormshield Firmware"
+        },
+        {
+          "slug": "suse-manager",
+          "label": "SUSE Multi-Linux Manager"
+        },
+        {
+          "slug": "svelte",
+          "label": "Svelte"
+        },
+        {
+          "slug": "typo3",
+          "label": "TYPO3"
+        },
+        {
+          "slug": "vmware-harbor-registry",
+          "label": "VMware Harbor Registry"
         }
       ]
     }
