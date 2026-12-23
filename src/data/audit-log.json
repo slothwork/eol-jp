@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-22T06:42:55.616Z",
+  "updatedAt": "2026-12-23T05:59:29.537Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -11926,6 +11926,188 @@
         {
           "slug": "twig",
           "label": "Twig"
+        },
+        {
+          "slug": "zabbix",
+          "label": "Zabbix"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23T05:59:29.537Z-06a4f18b0c97",
+      "syncedAt": "2026-12-23T05:59:29.537Z",
+      "sourceGeneratedAt": "2026-12-23T02:20:17+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "698acadba4e59c9c9a5404dba2600c47f47b5a8090875c003d6c78aa9f6a703e",
+      "afterSha256": "06a4f18b0c978b5664c7b1b74e1b844925c9a009d2a998aed2a8d1c581661ad7",
+      "productCount": 490,
+      "releaseCount": 9619,
+      "changes": {
+        "total": 98,
+        "releaseAdded": 1,
+        "releaseRemoved": 0,
+        "eolChanged": 1,
+        "supportChanged": 0,
+        "latestChanged": 92,
+        "releaseMetadataChanged": 4,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "apache-pulsar",
+          "label": "Apache Pulsar"
+        },
+        {
+          "slug": "ios",
+          "label": "Apple iOS"
+        },
+        {
+          "slug": "ipados",
+          "label": "Apple iPadOS"
+        },
+        {
+          "slug": "macos",
+          "label": "Apple macOS"
+        },
+        {
+          "slug": "tvos",
+          "label": "Apple tvOS"
+        },
+        {
+          "slug": "visionos",
+          "label": "Apple visionOS"
+        },
+        {
+          "slug": "watchos",
+          "label": "Apple watchOS"
+        },
+        {
+          "slug": "ceph",
+          "label": "Ceph"
+        },
+        {
+          "slug": "chef-infra-server",
+          "label": "Chef Infra Server"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "cloud-sql-auth-proxy",
+          "label": "Cloud SQL Auth Proxy"
+        },
+        {
+          "slug": "cnspec",
+          "label": "cnspec"
+        },
+        {
+          "slug": "coder",
+          "label": "Coder"
+        },
+        {
+          "slug": "containerd",
+          "label": "containerd"
+        },
+        {
+          "slug": "contao",
+          "label": "Contao"
+        },
+        {
+          "slug": "craft-cms",
+          "label": "Craft CMS"
+        },
+        {
+          "slug": "deno",
+          "label": "Deno"
+        },
+        {
+          "slug": "discourse",
+          "label": "Discourse"
+        },
+        {
+          "slug": "beats",
+          "label": "Elastic Beats"
+        },
+        {
+          "slug": "elasticsearch",
+          "label": "Elasticsearch"
+        },
+        {
+          "slug": "google-kubernetes-engine",
+          "label": "Google Kubernetes Engine"
+        },
+        {
+          "slug": "grafana",
+          "label": "Grafana"
+        },
+        {
+          "slug": "hashicorp-vault",
+          "label": "Hashicorp Vault"
+        },
+        {
+          "slug": "jenkins",
+          "label": "Jenkins"
+        },
+        {
+          "slug": "kibana",
+          "label": "Kibana"
+        },
+        {
+          "slug": "kirby",
+          "label": "Kirby"
+        },
+        {
+          "slug": "laravel",
+          "label": "Laravel"
+        },
+        {
+          "slug": "logstash",
+          "label": "Logstash"
+        },
+        {
+          "slug": "metabase",
+          "label": "Metabase"
+        },
+        {
+          "slug": "nestjs",
+          "label": "NestJS"
+        },
+        {
+          "slug": "nvidia",
+          "label": "NVIDIA Driver"
+        },
+        {
+          "slug": "opentofu",
+          "label": "OpenTofu"
+        },
+        {
+          "slug": "plesk",
+          "label": "Plesk"
+        },
+        {
+          "slug": "quasar",
+          "label": "Quasar"
+        },
+        {
+          "slug": "red-hat-openshift",
+          "label": "Red Hat OpenShift"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "rocket-chat",
+          "label": "Rocket.Chat"
+        },
+        {
+          "slug": "salt",
+          "label": "Salt"
+        },
+        {
+          "slug": "truenas",
+          "label": "TrueNAS"
         },
         {
           "slug": "zabbix",
