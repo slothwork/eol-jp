@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-21T00:16:51+00:00",
+  "updatedAt": "2026-12-23T02:20:17+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -16215,6 +16215,23 @@
       "label": "VMware Harbor Registry",
       "release": "2.16",
       "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-23T02:20:17+00:00",
+      "type": "release-added",
+      "product": "clickhouse",
+      "label": "ClickHouse",
+      "release": "26.12",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-23T02:20:17+00:00",
+      "type": "eol-changed",
+      "product": "clickhouse",
+      "label": "ClickHouse",
+      "release": "26.9",
+      "from": null,
+      "to": "2026-12-19"
     }
   ]
 }
