@@ -1,4 +1,5 @@
 ---
+import { eolPath } from '@/lib/site-path';
 import VersionCheckGuide from '@/components/VersionCheckGuide.astro';
 import { versionCheckGuides } from '@/data/version-check-guides';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -46,7 +47,7 @@ const releaseHighlights = getProductReleaseHighlights(product);
 const supported = releases.filter((release) => statusFor(release) !== 'ended');
 const ended = releases.filter((release) => statusFor(release) === 'ended');
 const siteBase = Astro.site ?? Astro.url.origin;
-const pageUrl = new URL(canonicalPath, siteBase).toString();
+const pageUrl = new URL(eolPath(canonicalPath), siteBase).toString();
 const faq = [
   {
     q: `${product.label} のEOLはいつですか？`,
@@ -84,8 +85,8 @@ const structured = {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'ホーム', item: new URL('/', siteBase).toString() },
-        { '@type': 'ListItem', position: 2, name: '製品一覧', item: new URL('/eol/', siteBase).toString() },
+        { '@type': 'ListItem', position: 1, name: 'ホーム', item: new URL(eolPath('/'), siteBase).toString() },
+        { '@type': 'ListItem', position: 2, name: '製品一覧', item: new URL(eolPath('/eol/'), siteBase).toString() },
         { '@type': 'ListItem', position: 3, name: product.label, item: pageUrl }
       ]
     }
@@ -96,7 +97,7 @@ const structured = {
   <script is:inline type="application/ld+json" set:html={JSON.stringify(structured)}></script>
   <section class="page-head"><div class="container">
     <nav class="breadcrumb" aria-label="パンくずリスト">
-      <a href="/">ホーム</a><span>/</span><a href="/eol/">製品一覧</a><span>/</span><span aria-current="page">{product.label}</span>
+      <a href={eolPath('/')}>ホーム</a><span>/</span><a href={eolPath('/eol/')}>製品一覧</a><span>/</span><span aria-current="page">{product.label}</span>
     </nav>
     <span class="eyebrow">{categoryLabel}</span>
     <h1>{product.label} のEOL・サポート期限</h1>
@@ -186,7 +187,7 @@ const structured = {
       <ul>
         {product.links.releasePolicy && <li><a href={product.links.releasePolicy} rel="external">公式リリース / サポート方針</a></li>}
         {product.links.html && <li><a href={product.links.html} rel="external">endoflife.date の {product.label} ページ</a></li>}
-        <li><a href={`/changes/?product=${product.slug}`}>{product.label} の変更履歴</a></li>
+        <li><a href={eolPath(`/changes/?product=${product.slug}`)}>{product.label} の変更履歴</a></li>
       </ul>
     </aside>
 
@@ -273,7 +274,7 @@ const structured = {
           )}
 
           <p class="muted">「一部のみ一致確認済み」は、公式情報の粒度、エディション、サポートフェーズ、TBDなどにより全系列を完全一致と判断していない状態です。「一律比較対象外」は固定EOL日一覧がない、またはベンダーごとに期限が異なる製品です。</p>
-          <p><a href="/trust/official-sources/">主要20製品の公式ソース照合状況を見る →</a></p>
+          <p><a href={eolPath('/trust/official-sources/')}>主要20製品の公式ソース照合状況を見る →</a></p>
         </section>
       )}
     </div>

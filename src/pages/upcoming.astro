@@ -1,4 +1,5 @@
 ---
+import { eolPath } from '@/lib/site-path';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import DeadlineTable from '@/components/DeadlineTable.astro';
 import { statusFor, upcomingReleases } from '@/lib/eol';
@@ -23,9 +24,9 @@ const supportedItemsJson = JSON.stringify(supportedItems).replace(/</g, '\\u003c
     <h1>今後1年のEOL予定</h1>
     <p>初期表示では180日以内にEOLを迎えるものを期限順に表示します。181日〜1年以内の「サポート中」は必要なときだけ表示できます。</p>
     <div class="hero-actions">
-      <a class="button" href="/upcoming/30-days/">30日以内</a>
-      <a class="button" href="/upcoming/90-days/">90日以内</a>
-      <a class="button" href="/upcoming/180-days/">180日以内</a>
+      <a class="button" href={eolPath('/upcoming/30-days/')}>30日以内</a>
+      <a class="button" href={eolPath('/upcoming/90-days/')}>90日以内</a>
+      <a class="button" href={eolPath('/upcoming/180-days/')}>180日以内</a>
       {supportedItems.length > 0 && (
         <button id="toggle-supported" class="button" type="button" data-count={supportedItems.length} aria-expanded="false" aria-controls="supported-eol-list">
           サポート中も表示（{supportedItems.length}件）
@@ -45,6 +46,7 @@ const supportedItemsJson = JSON.stringify(supportedItems).replace(/</g, '\\u003c
   </div></section>
   <script id="supported-eol-data" type="application/json" is:inline set:html={supportedItemsJson}></script>
   <script>
+    import { eolPath } from '@/lib/site-path';
     const toggle = document.querySelector<HTMLButtonElement>('#toggle-supported');
     const table = document.querySelector<HTMLElement>('#supported-eol-list');
     const body = document.querySelector<HTMLTableSectionElement>('#supported-eol-body');
@@ -71,7 +73,7 @@ const supportedItemsJson = JSON.stringify(supportedItems).replace(/</g, '\\u003c
         product.className = 'deadline-table-product';
         const strong = document.createElement('strong');
         const link = document.createElement('a');
-        link.href = `/eol/${encodeURIComponent(item.productSlug)}/`;
+        link.href = eolPath(`/eol/${encodeURIComponent(item.productSlug)}/`);
         link.textContent = item.productLabel;
         strong.append(link);
         product.append(strong);
