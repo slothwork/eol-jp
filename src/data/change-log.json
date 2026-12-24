@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-23T02:20:17+00:00",
+  "updatedAt": "2026-12-24T00:08:06+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -16232,6 +16232,75 @@
       "release": "26.9",
       "from": null,
       "to": "2026-12-19"
+    },
+    {
+      "detectedAt": "2026-12-24T00:08:06+00:00",
+      "type": "eol-changed",
+      "product": "api-platform",
+      "label": "API Platform",
+      "release": "4.3",
+      "from": null,
+      "to": "2026-12-19"
+    },
+    {
+      "detectedAt": "2026-12-24T00:08:06+00:00",
+      "type": "release-added",
+      "product": "git",
+      "label": "Git",
+      "release": "2.98",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-24T00:08:06+00:00",
+      "type": "support-changed",
+      "product": "git",
+      "label": "Git",
+      "release": "2.56",
+      "from": null,
+      "to": "2026-12-21"
+    },
+    {
+      "detectedAt": "2026-12-24T00:08:06+00:00",
+      "type": "release-added",
+      "product": "linux",
+      "label": "Linux Kernel",
+      "release": "7.4",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-24T00:08:06+00:00",
+      "type": "eol-changed",
+      "product": "linux",
+      "label": "Linux Kernel",
+      "release": "7.3",
+      "from": null,
+      "to": "2028-10-31"
+    },
+    {
+      "detectedAt": "2026-12-24T00:08:06+00:00",
+      "type": "release-added",
+      "product": "nixos",
+      "label": "NixOS",
+      "release": "26.11",
+      "eolFrom": "2027-06-30"
+    },
+    {
+      "detectedAt": "2026-12-24T00:08:06+00:00",
+      "type": "eol-changed",
+      "product": "scala",
+      "label": "Scala",
+      "release": "2.11",
+      "from": null,
+      "to": "2017-11-09"
+    },
+    {
+      "detectedAt": "2026-12-24T00:08:06+00:00",
+      "type": "eol-changed",
+      "product": "scala",
+      "label": "Scala",
+      "release": "2.10",
+      "from": null,
+      "to": "2017-11-09"
     }
   ]
 }

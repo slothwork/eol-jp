@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-23T05:59:29.537Z",
+  "updatedAt": "2026-12-24T06:02:56.813Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -12112,6 +12112,124 @@
         {
           "slug": "zabbix",
           "label": "Zabbix"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24T06:02:56.813Z-cce68c6ea922",
+      "syncedAt": "2026-12-24T06:02:56.813Z",
+      "sourceGeneratedAt": "2026-12-24T00:08:06+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "06a4f18b0c978b5664c7b1b74e1b844925c9a009d2a998aed2a8d1c581661ad7",
+      "afterSha256": "cce68c6ea92224c00824e55418fae0d9e401821a8219578e5523f04d71256cb0",
+      "productCount": 490,
+      "releaseCount": 9622,
+      "changes": {
+        "total": 60,
+        "releaseAdded": 3,
+        "releaseRemoved": 0,
+        "eolChanged": 4,
+        "supportChanged": 1,
+        "latestChanged": 48,
+        "releaseMetadataChanged": 4,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "amazon-aurora-postgresql",
+          "label": "Amazon Aurora PostgreSQL"
+        },
+        {
+          "slug": "api-platform",
+          "label": "API Platform"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "coder",
+          "label": "Coder"
+        },
+        {
+          "slug": "contao",
+          "label": "Contao"
+        },
+        {
+          "slug": "couchbase-server",
+          "label": "Couchbase Server"
+        },
+        {
+          "slug": "dropwizard",
+          "label": "Dropwizard"
+        },
+        {
+          "slug": "git",
+          "label": "Git"
+        },
+        {
+          "slug": "greenlight",
+          "label": "Greenlight"
+        },
+        {
+          "slug": "haproxy",
+          "label": "HAProxy"
+        },
+        {
+          "slug": "ionic",
+          "label": "Ionic Framework"
+        },
+        {
+          "slug": "linux",
+          "label": "Linux Kernel"
+        },
+        {
+          "slug": "mediawiki",
+          "label": "MediaWiki"
+        },
+        {
+          "slug": "metabase",
+          "label": "Metabase"
+        },
+        {
+          "slug": "nixos",
+          "label": "NixOS"
+        },
+        {
+          "slug": "openzfs",
+          "label": "OpenZFS"
+        },
+        {
+          "slug": "panos",
+          "label": "Palo Alto Networks PAN-OS"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "scala",
+          "label": "Scala"
+        },
+        {
+          "slug": "splunk",
+          "label": "Splunk"
+        },
+        {
+          "slug": "strapi",
+          "label": "Strapi"
+        },
+        {
+          "slug": "tarantool",
+          "label": "Tarantool"
+        },
+        {
+          "slug": "vuetify",
+          "label": "Vuetify"
+        },
+        {
+          "slug": "youtrack",
+          "label": "YouTrack"
         }
       ]
     }
