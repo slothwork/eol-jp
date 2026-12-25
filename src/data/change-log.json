@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-24T00:08:06+00:00",
+  "updatedAt": "2026-12-25T00:07:40+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -16301,6 +16301,80 @@
       "release": "2.10",
       "from": null,
       "to": "2017-11-09"
+    },
+    {
+      "detectedAt": "2026-12-25T00:07:40+00:00",
+      "type": "release-added",
+      "product": "claude",
+      "label": "Anthropic Claude",
+      "release": "claude-opus-5-6",
+      "eolFrom": "2027-12-21"
+    },
+    {
+      "detectedAt": "2026-12-25T00:07:40+00:00",
+      "type": "release-added",
+      "product": "claude",
+      "label": "Anthropic Claude",
+      "release": "claude-sonnet-5-6",
+      "eolFrom": "2027-12-21"
+    },
+    {
+      "detectedAt": "2026-12-25T00:07:40+00:00",
+      "type": "release-added",
+      "product": "apache-artemis",
+      "label": "Apache Artemis",
+      "release": "2.58",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-25T00:07:40+00:00",
+      "type": "eol-changed",
+      "product": "apache-artemis",
+      "label": "Apache Artemis",
+      "release": "2.57",
+      "from": null,
+      "to": "2026-12-22"
+    },
+    {
+      "detectedAt": "2026-12-25T00:07:40+00:00",
+      "type": "release-added",
+      "product": "apache-flink",
+      "label": "Apache Flink",
+      "release": "2.4",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-25T00:07:40+00:00",
+      "type": "release-added",
+      "product": "contour",
+      "label": "Contour",
+      "release": "1.34",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-25T00:07:40+00:00",
+      "type": "eol-changed",
+      "product": "contour",
+      "label": "Contour",
+      "release": "1.33",
+      "from": null,
+      "to": "2026-12-20"
+    },
+    {
+      "detectedAt": "2026-12-25T00:07:40+00:00",
+      "type": "release-added",
+      "product": "discourse",
+      "label": "Discourse",
+      "release": "2026.12",
+      "eolFrom": "2027-02-23"
+    },
+    {
+      "detectedAt": "2026-12-25T00:07:40+00:00",
+      "type": "release-added",
+      "product": "grails",
+      "label": "Apache Grails Framework",
+      "release": "8.1",
+      "eolFrom": null
     }
   ]
 }
