@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-24T06:02:56.813Z",
+  "updatedAt": "2026-12-25T05:58:30.800Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -12230,6 +12230,84 @@
         {
           "slug": "youtrack",
           "label": "YouTrack"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25T05:58:30.800Z-8ac2fa2e65dc",
+      "syncedAt": "2026-12-25T05:58:30.800Z",
+      "sourceGeneratedAt": "2026-12-25T00:07:40+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "cce68c6ea92224c00824e55418fae0d9e401821a8219578e5523f04d71256cb0",
+      "afterSha256": "8ac2fa2e65dc7c1d08a55f0b72fc3ca592c8bb2c816ed8e6ac2763df51312f16",
+      "productCount": 490,
+      "releaseCount": 9629,
+      "changes": {
+        "total": 25,
+        "releaseAdded": 7,
+        "releaseRemoved": 0,
+        "eolChanged": 2,
+        "supportChanged": 0,
+        "latestChanged": 14,
+        "releaseMetadataChanged": 2,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "claude",
+          "label": "Anthropic Claude"
+        },
+        {
+          "slug": "apache-artemis",
+          "label": "Apache Artemis"
+        },
+        {
+          "slug": "apache-flink",
+          "label": "Apache Flink"
+        },
+        {
+          "slug": "grails",
+          "label": "Apache Grails Framework"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "contour",
+          "label": "Contour"
+        },
+        {
+          "slug": "discourse",
+          "label": "Discourse"
+        },
+        {
+          "slug": "forgejo",
+          "label": "Forgejo"
+        },
+        {
+          "slug": "mattermost",
+          "label": "Mattermost"
+        },
+        {
+          "slug": "metabase",
+          "label": "Metabase"
+        },
+        {
+          "slug": "mxlinux",
+          "label": "MX Linux"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "sourcegraph",
+          "label": "Sourcegraph"
+        },
+        {
+          "slug": "splunk",
+          "label": "Splunk"
         }
       ]
     }

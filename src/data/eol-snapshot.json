@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2.1",
-  "generatedAt": "2026-12-24T00:08:06+00:00",
+  "generatedAt": "2026-12-25T00:07:40+00:00",
   "sourceUrl": "https://endoflife.date/api/v1/products/full",
   "products": [
     {
@@ -7009,6 +7009,40 @@
       },
       "releases": [
         {
+          "name": "claude-opus-5-6",
+          "label": "Claude Opus 5.6",
+          "codename": null,
+          "releaseDate": "2026-12-21",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2027-12-21",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
+        {
+          "name": "claude-sonnet-5-6",
+          "label": "Claude Sonnet 5.6",
+          "codename": null,
+          "releaseDate": "2026-12-21",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2027-12-21",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
+        {
           "name": "claude-mythos-5-2",
           "label": "Claude Mythos 5.2",
           "codename": null,
@@ -8951,6 +8985,23 @@
       },
       "releases": [
         {
+          "name": "2.58",
+          "label": "2.58",
+          "codename": null,
+          "releaseDate": "2026-12-22",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "2.58.0",
+            "date": "2026-12-15",
+            "link": "https://artemis.apache.org/components/artemis/documentation/latest/versions.html#2-58-0"
+          }
+        },
+        {
           "name": "2.57",
           "label": "2.57",
           "codename": null,
@@ -8958,9 +9009,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-12-22",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "2.57.0",
             "date": "2026-09-09",
@@ -11186,6 +11237,23 @@
         "releasePolicy": null
       },
       "releases": [
+        {
+          "name": "2.4",
+          "label": "2.4",
+          "codename": null,
+          "releaseDate": "2026-12-20",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "2.4.0",
+            "date": "2026-12-20",
+            "link": "https://nightlies.apache.org/flink/flink-docs-release-2.4/release-notes/flink-2.4/"
+          }
+        },
         {
           "name": "2.3",
           "label": "2.3",
@@ -32254,8 +32322,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.12.5.12",
-            "date": "2026-12-23",
+            "name": "26.12.6.9",
+            "date": "2026-12-24",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32271,8 +32339,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.11.29.11",
-            "date": "2026-12-23",
+            "name": "26.11.30.7",
+            "date": "2026-12-24",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32288,8 +32356,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.10.39.10",
-            "date": "2026-12-23",
+            "name": "26.10.40.7",
+            "date": "2026-12-24",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32322,8 +32390,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.8.74.6",
-            "date": "2026-12-23",
+            "name": "26.8.75.5",
+            "date": "2026-12-24",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32407,8 +32475,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.3.84.3",
-            "date": "2026-12-23",
+            "name": "26.3.85.2",
+            "date": "2026-12-24",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -36921,6 +36989,23 @@
       },
       "releases": [
         {
+          "name": "1.34",
+          "label": "1.34",
+          "codename": null,
+          "releaseDate": "2026-12-20",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "1.34.0",
+            "date": "2026-12-20",
+            "link": "https://github.com/projectcontour/contour/releases/tag/v1.34.0"
+          }
+        },
+        {
           "name": "1.33",
           "label": "1.33",
           "codename": null,
@@ -36928,9 +37013,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-12-20",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "1.33.8",
             "date": "2026-10-31",
@@ -39342,6 +39427,23 @@
         "releasePolicy": "https://releases.discourse.org/"
       },
       "releases": [
+        {
+          "name": "2026.12",
+          "label": "2026.12",
+          "codename": null,
+          "releaseDate": "2026-12-22",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2027-02-23",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "2026.12.0",
+            "date": "2026-12-22",
+            "link": "https://releases.discourse.org/changelog/v2026.12.0"
+          }
+        },
         {
           "name": "2026.11",
           "label": "2026.11",
@@ -51582,9 +51684,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "17.0.4",
-            "date": "2026-12-17",
-            "link": "https://codeberg.org/forgejo/forgejo/releases/tag/v17.0.4"
+            "name": "17.0.5",
+            "date": "2026-12-23",
+            "link": "https://codeberg.org/forgejo/forgejo/releases/tag/v17.0.5"
           }
         },
         {
@@ -51616,9 +51718,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "15.0.14",
-            "date": "2026-12-17",
-            "link": "https://codeberg.org/forgejo/forgejo/releases/tag/v15.0.14"
+            "name": "15.0.15",
+            "date": "2026-12-23",
+            "link": "https://codeberg.org/forgejo/forgejo/releases/tag/v15.0.15"
           }
         },
         {
@@ -59661,6 +59763,23 @@
         "releasePolicy": "https://grails.apache.org/support.html"
       },
       "releases": [
+        {
+          "name": "8.1",
+          "label": "8.1",
+          "codename": null,
+          "releaseDate": "2026-12-13",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "8.1.1",
+            "date": "2026-12-17",
+            "link": "https://github.com/apache/grails-core/releases/tag/v8.1.1"
+          }
+        },
         {
           "name": "8.0",
           "label": "8.0",
@@ -86951,8 +87070,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "11.7.17",
-            "date": "2026-12-17",
+            "name": "11.7.18",
+            "date": "2026-12-24",
             "link": "https://docs.mattermost.com/upgrade/version-archive"
           }
         },
@@ -89612,9 +89731,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "0.66.3.2",
-            "date": "2026-12-23",
-            "link": "https://github.com/metabase/metabase/releases/tag/v0.66.3.2"
+            "name": "0.66.3.3",
+            "date": "2026-12-24",
+            "link": "https://github.com/metabase/metabase/releases/tag/v0.66.3.3"
           }
         },
         {
@@ -89629,9 +89748,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "0.65.12.2",
+            "name": "0.65.12.3",
             "date": "2026-12-23",
-            "link": "https://github.com/metabase/metabase/releases/tag/v0.65.12.2"
+            "link": "https://github.com/metabase/metabase/releases/tag/v0.65.12.3"
           }
         },
         {
@@ -95478,8 +95597,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "25.3",
-            "date": "2026-09-20",
+            "name": "25.4",
+            "date": "2026-12-24",
             "link": "https://mxlinux.org/blog/mx-25-infinity-isos-now-available/"
           }
         },
@@ -128937,9 +129056,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "45.49.13",
-            "date": "2026-12-23",
-            "link": "https://github.com/renovatebot/renovate/releases/tag/45.49.13"
+            "name": "45.51.1",
+            "date": "2026-12-24",
+            "link": "https://github.com/renovatebot/renovate/releases/tag/45.51.1"
           }
         },
         {
@@ -149551,9 +149670,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "8.3.0",
-            "date": "2026-12-10",
-            "link": "https://sourcegraph.com/changelog/releases/8.3.0"
+            "name": "8.3.2510",
+            "date": "2026-12-24",
+            "link": "https://sourcegraph.com/changelog/releases/8.3.2510"
           }
         },
         {
@@ -149665,8 +149784,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "10.6.2",
-            "date": "2026-11-19",
+            "name": "10.6.3",
+            "date": "2026-12-23",
             "link": "https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.6/"
           }
         },
