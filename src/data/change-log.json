@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-25T00:07:40+00:00",
+  "updatedAt": "2026-12-26T03:54:24+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -16374,6 +16374,39 @@
       "product": "grails",
       "label": "Apache Grails Framework",
       "release": "8.1",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-26T03:54:24+00:00",
+      "type": "release-added",
+      "product": "karpenter",
+      "label": "Karpenter",
+      "release": "1.16",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-26T03:54:24+00:00",
+      "type": "eol-changed",
+      "product": "karpenter",
+      "label": "Karpenter",
+      "release": "1.15",
+      "from": null,
+      "to": "2026-12-24"
+    },
+    {
+      "detectedAt": "2026-12-26T03:54:24+00:00",
+      "type": "release-added",
+      "product": "openai-api-models",
+      "label": "OpenAI API Models",
+      "release": "gpt-6.2-cyber",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-26T03:54:24+00:00",
+      "type": "release-added",
+      "product": "tarantool",
+      "label": "Tarantool",
+      "release": "3.10",
       "eolFrom": null
     }
   ]
