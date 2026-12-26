@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-25T05:58:30.800Z",
+  "updatedAt": "2026-12-26T05:52:08.254Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -12308,6 +12308,56 @@
         {
           "slug": "splunk",
           "label": "Splunk"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26T05:52:08.254Z-450aa1f4f2b8",
+      "syncedAt": "2026-12-26T05:52:08.254Z",
+      "sourceGeneratedAt": "2026-12-26T03:54:24+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "8ac2fa2e65dc7c1d08a55f0b72fc3ca592c8bb2c816ed8e6ac2763df51312f16",
+      "afterSha256": "450aa1f4f2b811a5b35613029d61f49671f2c645143f7b7944bc2b708135d4b6",
+      "productCount": 490,
+      "releaseCount": 9632,
+      "changes": {
+        "total": 12,
+        "releaseAdded": 3,
+        "releaseRemoved": 0,
+        "eolChanged": 1,
+        "supportChanged": 0,
+        "latestChanged": 7,
+        "releaseMetadataChanged": 1,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "karpenter",
+          "label": "Karpenter"
+        },
+        {
+          "slug": "metabase",
+          "label": "Metabase"
+        },
+        {
+          "slug": "openai-api-models",
+          "label": "OpenAI API Models"
+        },
+        {
+          "slug": "pnpm",
+          "label": "pnpm"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "tarantool",
+          "label": "Tarantool"
         }
       ]
     }
