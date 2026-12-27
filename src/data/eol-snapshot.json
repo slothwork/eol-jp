@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2.1",
-  "generatedAt": "2026-12-26T03:54:24+00:00",
+  "generatedAt": "2026-12-27T00:07:44+00:00",
   "sourceUrl": "https://endoflife.date/api/v1/products/full",
   "products": [
     {
@@ -32322,8 +32322,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.12.7.8",
-            "date": "2026-12-25",
+            "name": "26.12.8.12",
+            "date": "2026-12-26",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32339,8 +32339,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.11.31.17",
-            "date": "2026-12-25",
+            "name": "26.11.32.9",
+            "date": "2026-12-26",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32390,8 +32390,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.8.76.5",
-            "date": "2026-12-25",
+            "name": "26.8.77.10",
+            "date": "2026-12-26",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -60935,8 +60935,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "8.8.1",
-            "date": "2026-12-17",
+            "name": "8.9.1",
+            "date": "2026-12-26",
             "link": null
           }
         },
@@ -60952,8 +60952,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "7.19.1",
-            "date": "2026-12-17",
+            "name": "7.19.2",
+            "date": "2026-12-26",
             "link": null
           }
         },
@@ -129090,9 +129090,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "45.53.0",
-            "date": "2026-12-25",
-            "link": "https://github.com/renovatebot/renovate/releases/tag/45.53.0"
+            "name": "45.55.0",
+            "date": "2026-12-26",
+            "link": "https://github.com/renovatebot/renovate/releases/tag/45.55.0"
           }
         },
         {
