@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-27T05:43:38.823Z",
+  "updatedAt": "2026-12-28T06:29:51.276Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -12388,6 +12388,48 @@
         {
           "slug": "guzzle",
           "label": "Guzzle"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28T06:29:51.276Z-0eaa298ba26b",
+      "syncedAt": "2026-12-28T06:29:51.276Z",
+      "sourceGeneratedAt": "2026-12-28T00:08:02+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "d3f13c35840dd8a1bca2a6d67ff3807ae5f92fa746934e521b6a54b8887f29af",
+      "afterSha256": "0eaa298ba26b1fb9daae74c3ac37ee9973a57a711415fb073c425d2023d62448",
+      "productCount": 490,
+      "releaseCount": 9633,
+      "changes": {
+        "total": 10,
+        "releaseAdded": 1,
+        "releaseRemoved": 0,
+        "eolChanged": 0,
+        "supportChanged": 0,
+        "latestChanged": 9,
+        "releaseMetadataChanged": 0,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "amazon-linux",
+          "label": "Amazon Linux"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "drush",
+          "label": "Drush"
+        },
+        {
+          "slug": "haproxy-ingress",
+          "label": "HAProxy Ingress"
         },
         {
           "slug": "renovate",

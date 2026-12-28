@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-26T03:54:24+00:00",
+  "updatedAt": "2026-12-28T00:08:02+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -16407,6 +16407,14 @@
       "product": "tarantool",
       "label": "Tarantool",
       "release": "3.10",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-28T00:08:02+00:00",
+      "type": "release-added",
+      "product": "drush",
+      "label": "Drush",
+      "release": "15",
       "eolFrom": null
     }
   ]

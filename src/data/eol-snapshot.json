@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2.1",
-  "generatedAt": "2026-12-27T00:07:44+00:00",
+  "generatedAt": "2026-12-28T00:08:02+00:00",
   "sourceUrl": "https://endoflife.date/api/v1/products/full",
   "products": [
     {
@@ -3010,8 +3010,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "2023.12.20261217.0",
-            "date": "2026-12-17",
+            "name": "2023.12.20261219.0",
+            "date": "2026-12-27",
             "link": "https://aws.amazon.com/about-aws/whats-new/2023/03/amazon-linux-2023/"
           }
         },
@@ -3027,8 +3027,8 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": "2.0.20261217.0",
-            "date": "2026-12-17",
+            "name": "2.0.20261223.0",
+            "date": "2026-12-27",
             "link": "https://aws.amazon.com/about-aws/whats-new/2018/06/announcing-amazon-linux-2-with-long-term-support/"
           }
         },
@@ -32322,8 +32322,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.12.8.12",
-            "date": "2026-12-26",
+            "name": "26.12.9.19",
+            "date": "2026-12-27",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32390,8 +32390,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.8.77.10",
-            "date": "2026-12-26",
+            "name": "26.8.78.4",
+            "date": "2026-12-27",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -41716,6 +41716,23 @@
         "releasePolicy": "https://www.drush.org/latest/install/#drupal-compatibility"
       },
       "releases": [
+        {
+          "name": "15",
+          "label": "15",
+          "codename": null,
+          "releaseDate": "2026-12-23",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "15.0.1",
+            "date": "2026-12-25",
+            "link": "https://github.com/drush-ops/drush/releases/tag/15.0.1"
+          }
+        },
         {
           "name": "13",
           "label": "13",
@@ -61049,9 +61066,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "0.16.4",
-            "date": "2026-11-25",
-            "link": "https://github.com/n42-gateway/n42-gateway/releases/tag/v0.16.4"
+            "name": "0.16.5",
+            "date": "2026-12-27",
+            "link": "https://github.com/n42-gateway/n42-gateway/releases/tag/v0.16.5"
           }
         },
         {
@@ -61066,9 +61083,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "0.15.7",
-            "date": "2026-11-25",
-            "link": "https://github.com/n42-gateway/n42-gateway/releases/tag/v0.15.7"
+            "name": "0.15.8",
+            "date": "2026-12-27",
+            "link": "https://github.com/n42-gateway/n42-gateway/releases/tag/v0.15.8"
           }
         },
         {
@@ -61083,9 +61100,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "0.14.15",
-            "date": "2026-11-25",
-            "link": "https://github.com/n42-gateway/n42-gateway/releases/tag/v0.14.15"
+            "name": "0.14.16",
+            "date": "2026-12-27",
+            "link": "https://github.com/n42-gateway/n42-gateway/releases/tag/v0.14.16"
           }
         },
         {
@@ -61100,9 +61117,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "0.13.22",
-            "date": "2026-11-25",
-            "link": "https://github.com/n42-gateway/n42-gateway/releases/tag/v0.13.22"
+            "name": "0.13.23",
+            "date": "2026-12-27",
+            "link": "https://github.com/n42-gateway/n42-gateway/releases/tag/v0.13.23"
           }
         },
         {
@@ -129090,9 +129107,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "45.55.0",
-            "date": "2026-12-26",
-            "link": "https://github.com/renovatebot/renovate/releases/tag/45.55.0"
+            "name": "45.56.2",
+            "date": "2026-12-27",
+            "link": "https://github.com/renovatebot/renovate/releases/tag/45.56.2"
           }
         },
         {
