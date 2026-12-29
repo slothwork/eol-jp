@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-28T06:29:51.276Z",
+  "updatedAt": "2026-12-29T07:05:02.799Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -12430,6 +12430,68 @@
         {
           "slug": "haproxy-ingress",
           "label": "HAProxy Ingress"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29T07:05:02.799Z-0eeabdfa804b",
+      "syncedAt": "2026-12-29T07:05:02.799Z",
+      "sourceGeneratedAt": "2026-12-29T00:08:32+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "0eaa298ba26b1fb9daae74c3ac37ee9973a57a711415fb073c425d2023d62448",
+      "afterSha256": "0eeabdfa804b3812e2ad307ca5101c8957b11422ff00835f9b75307fcd2cf831",
+      "productCount": 490,
+      "releaseCount": 9633,
+      "changes": {
+        "total": 16,
+        "releaseAdded": 0,
+        "releaseRemoved": 0,
+        "eolChanged": 0,
+        "supportChanged": 0,
+        "latestChanged": 16,
+        "releaseMetadataChanged": 0,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "amazon-cdk",
+          "label": "Amazon CDK"
+        },
+        {
+          "slug": "api-platform",
+          "label": "API Platform"
+        },
+        {
+          "slug": "ceph",
+          "label": "Ceph"
+        },
+        {
+          "slug": "chef-infra-client",
+          "label": "Chef Infra Client"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "exim",
+          "label": "Exim"
+        },
+        {
+          "slug": "julia",
+          "label": "Julia"
+        },
+        {
+          "slug": "metabase",
+          "label": "Metabase"
+        },
+        {
+          "slug": "opentofu",
+          "label": "OpenTofu"
         },
         {
           "slug": "renovate",

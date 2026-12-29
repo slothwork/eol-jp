@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2.1",
-  "generatedAt": "2026-12-28T00:08:02+00:00",
+  "generatedAt": "2026-12-29T00:08:32+00:00",
   "sourceUrl": "https://endoflife.date/api/v1/products/full",
   "products": [
     {
@@ -1685,9 +1685,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "2.279.0",
-            "date": "2026-12-11",
-            "link": "https://github.com/aws/aws-cdk/releases/tag/v2.279.0"
+            "name": "2.280.0",
+            "date": "2026-12-28",
+            "link": "https://github.com/aws/aws-cdk/releases/tag/v2.280.0"
           }
         }
       ]
@@ -14703,9 +14703,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "5.1.0",
-            "date": "2026-12-19",
-            "link": "https://github.com/api-platform/core/releases/tag/v5.1.0"
+            "name": "5.1.1",
+            "date": "2026-12-28",
+            "link": "https://github.com/api-platform/core/releases/tag/v5.1.1"
           }
         },
         {
@@ -14720,9 +14720,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "5.0.15",
-            "date": "2026-12-18",
-            "link": "https://github.com/api-platform/core/releases/tag/v5.0.15"
+            "name": "5.0.16",
+            "date": "2026-12-28",
+            "link": "https://github.com/api-platform/core/releases/tag/v5.0.16"
           }
         },
         {
@@ -14737,9 +14737,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "4.4.12",
-            "date": "2026-12-14",
-            "link": "https://github.com/api-platform/core/releases/tag/v4.4.12"
+            "name": "4.4.13",
+            "date": "2026-12-28",
+            "link": "https://github.com/api-platform/core/releases/tag/v4.4.13"
           }
         },
         {
@@ -26865,9 +26865,9 @@
           "isEol": true,
           "isMaintained": false,
           "latest": {
-            "name": "19.2.8",
-            "date": "2026-12-19",
-            "link": "https://github.com/ceph/ceph/releases/tag/v19.2.8"
+            "name": "19.2.9",
+            "date": "2026-12-23",
+            "link": "https://github.com/ceph/ceph/releases/tag/v19.2.9"
           }
         },
         {
@@ -27695,9 +27695,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "18.11.11",
-            "date": "2026-07-10",
-            "link": "https://docs.chef.io/release_notes_client/#18.11.11"
+            "name": "18.12.1",
+            "date": "2026-12-18",
+            "link": "https://docs.chef.io/release_notes_client/#18.12.1"
           }
         },
         {
@@ -32322,8 +32322,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.12.9.19",
-            "date": "2026-12-27",
+            "name": "26.12.10.4",
+            "date": "2026-12-28",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32339,8 +32339,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.11.32.9",
-            "date": "2026-12-26",
+            "name": "26.11.33.32",
+            "date": "2026-12-28",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32390,8 +32390,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.8.78.4",
-            "date": "2026-12-27",
+            "name": "26.8.79.8",
+            "date": "2026-12-28",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32475,8 +32475,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.3.85.2",
-            "date": "2026-12-24",
+            "name": "26.3.86.10",
+            "date": "2026-12-28",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -45930,9 +45930,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "4.100.3",
-            "date": "2026-11-28",
-            "link": "https://code.exim.org/exim/exim/releases/tag/exim-4.100.3"
+            "name": "4.100.4",
+            "date": "2026-12-20",
+            "link": "https://code.exim.org/exim/exim/releases/tag/exim-4.100.4"
           }
         },
         {
@@ -73694,9 +73694,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "1.13.5",
-            "date": "2026-12-10",
-            "link": "https://github.com/JuliaLang/julia/blob/v1.13.5/NEWS.md"
+            "name": "1.13.6",
+            "date": "2026-12-28",
+            "link": "https://github.com/JuliaLang/julia/blob/v1.13.6/NEWS.md"
           }
         },
         {
@@ -89765,9 +89765,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "0.66.3.4",
-            "date": "2026-12-24",
-            "link": "https://github.com/metabase/metabase/releases/tag/v0.66.3.4"
+            "name": "0.66.3.5",
+            "date": "2026-12-28",
+            "link": "https://github.com/metabase/metabase/releases/tag/v0.66.3.5"
           }
         },
         {
@@ -113291,9 +113291,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "1.13.13",
-            "date": "2026-12-22",
-            "link": "https://github.com/opentofu/opentofu/blob/v1.13.13/CHANGELOG.md"
+            "name": "1.13.14",
+            "date": "2026-12-28",
+            "link": "https://github.com/opentofu/opentofu/blob/v1.13.14/CHANGELOG.md"
           }
         },
         {
@@ -113308,9 +113308,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "1.12.15",
-            "date": "2026-12-22",
-            "link": "https://github.com/opentofu/opentofu/blob/v1.12.15/CHANGELOG.md"
+            "name": "1.12.16",
+            "date": "2026-12-28",
+            "link": "https://github.com/opentofu/opentofu/blob/v1.12.16/CHANGELOG.md"
           }
         },
         {
@@ -129107,9 +129107,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "45.56.2",
-            "date": "2026-12-27",
-            "link": "https://github.com/renovatebot/renovate/releases/tag/45.56.2"
+            "name": "45.57.0",
+            "date": "2026-12-28",
+            "link": "https://github.com/renovatebot/renovate/releases/tag/45.57.0"
           }
         },
         {
