@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-28T00:08:02+00:00",
+  "updatedAt": "2026-12-30T00:08:22+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -16416,6 +16416,14 @@
       "label": "Drush",
       "release": "15",
       "eolFrom": null
+    },
+    {
+      "detectedAt": "2026-12-30T00:08:22+00:00",
+      "type": "release-added",
+      "product": "ruby",
+      "label": "Ruby",
+      "release": "4.1",
+      "eolFrom": "2030-03-31"
     }
   ]
 }

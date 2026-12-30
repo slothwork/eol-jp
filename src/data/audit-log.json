@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-29T07:05:02.799Z",
+  "updatedAt": "2026-12-30T06:23:54.501Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -12496,6 +12496,76 @@
         {
           "slug": "renovate",
           "label": "Renovate CLI"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30T06:23:54.501Z-321aeb9548bd",
+      "syncedAt": "2026-12-30T06:23:54.501Z",
+      "sourceGeneratedAt": "2026-12-30T00:08:22+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "0eeabdfa804b3812e2ad307ca5101c8957b11422ff00835f9b75307fcd2cf831",
+      "afterSha256": "321aeb9548bd0c1e23dfefe44fd64ffa75756a2e91206dd0731c25b15ab45885",
+      "productCount": 490,
+      "releaseCount": 9634,
+      "changes": {
+        "total": 21,
+        "releaseAdded": 1,
+        "releaseRemoved": 0,
+        "eolChanged": 0,
+        "supportChanged": 0,
+        "latestChanged": 20,
+        "releaseMetadataChanged": 0,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "api-platform",
+          "label": "API Platform"
+        },
+        {
+          "slug": "big-ip",
+          "label": "BIG-IP"
+        },
+        {
+          "slug": "bitcoin-core",
+          "label": "Bitcoin Core"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "cnspec",
+          "label": "cnspec"
+        },
+        {
+          "slug": "greenlight",
+          "label": "Greenlight"
+        },
+        {
+          "slug": "livewire",
+          "label": "Livewire"
+        },
+        {
+          "slug": "metabase",
+          "label": "Metabase"
+        },
+        {
+          "slug": "nestjs",
+          "label": "NestJS"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "ruby",
+          "label": "Ruby"
+        },
+        {
+          "slug": "youtrack",
+          "label": "YouTrack"
         }
       ]
     }
