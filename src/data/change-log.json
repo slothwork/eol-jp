@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-30T00:08:22+00:00",
+  "updatedAt": "2026-12-31T00:08:23+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -16424,6 +16424,50 @@
       "label": "Ruby",
       "release": "4.1",
       "eolFrom": "2030-03-31"
+    },
+    {
+      "detectedAt": "2026-12-31T00:08:23+00:00",
+      "type": "eol-changed",
+      "product": "samsung-mobile",
+      "label": "Samsung Mobile",
+      "release": "galaxy-a56-5g",
+      "from": "2031-03-28",
+      "to": "2032-03-31"
+    },
+    {
+      "detectedAt": "2026-12-31T00:08:23+00:00",
+      "type": "eol-changed",
+      "product": "samsung-mobile",
+      "label": "Samsung Mobile",
+      "release": "galaxy-a06-5g",
+      "from": "2031-02-19",
+      "to": "2030-03-31"
+    },
+    {
+      "detectedAt": "2026-12-31T00:08:23+00:00",
+      "type": "support-changed",
+      "product": "samsung-mobile",
+      "label": "Samsung Mobile",
+      "release": "galaxy-a06-5g",
+      "from": "2031-02-19",
+      "to": "2029-02-19"
+    },
+    {
+      "detectedAt": "2026-12-31T00:08:23+00:00",
+      "type": "eol-changed",
+      "product": "samsung-mobile",
+      "label": "Samsung Mobile",
+      "release": "galaxy-a16",
+      "from": "2030-11-20",
+      "to": "2031-08-31"
+    },
+    {
+      "detectedAt": "2026-12-31T00:08:23+00:00",
+      "type": "release-added",
+      "product": "zerto",
+      "label": "HPE Zerto",
+      "release": "10.10",
+      "eolFrom": "2028-12-08"
     }
   ]
 }

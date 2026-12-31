@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-30T06:23:54.501Z",
+  "updatedAt": "2026-12-31T06:19:21.379Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -12566,6 +12566,88 @@
         {
           "slug": "youtrack",
           "label": "YouTrack"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31T06:19:21.379Z-23e9b26f8129",
+      "syncedAt": "2026-12-31T06:19:21.379Z",
+      "sourceGeneratedAt": "2026-12-31T00:08:23+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "321aeb9548bd0c1e23dfefe44fd64ffa75756a2e91206dd0731c25b15ab45885",
+      "afterSha256": "23e9b26f812978a755030960b445e1625c586906cae887fdf1a1d8d78f9e240c",
+      "productCount": 490,
+      "releaseCount": 9635,
+      "changes": {
+        "total": 27,
+        "releaseAdded": 1,
+        "releaseRemoved": 0,
+        "eolChanged": 3,
+        "supportChanged": 1,
+        "latestChanged": 21,
+        "releaseMetadataChanged": 0,
+        "productMetadataChanged": 1
+      },
+      "affectedProducts": [
+        {
+          "slug": "amazon-cdk",
+          "label": "Amazon CDK"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "craft-cms",
+          "label": "Craft CMS"
+        },
+        {
+          "slug": "electron",
+          "label": "Electron"
+        },
+        {
+          "slug": "gleam",
+          "label": "Gleam"
+        },
+        {
+          "slug": "zerto",
+          "label": "HPE Zerto"
+        },
+        {
+          "slug": "laravel",
+          "label": "Laravel"
+        },
+        {
+          "slug": "linux",
+          "label": "Linux Kernel"
+        },
+        {
+          "slug": "metabase",
+          "label": "Metabase"
+        },
+        {
+          "slug": "pnpm",
+          "label": "pnpm"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "samsung-mobile",
+          "label": "Samsung Mobile"
+        },
+        {
+          "slug": "svelte",
+          "label": "Svelte"
+        },
+        {
+          "slug": "symfony",
+          "label": "Symfony"
+        },
+        {
+          "slug": "vuetify",
+          "label": "Vuetify"
         }
       ]
     }
