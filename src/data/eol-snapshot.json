@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2.1",
-  "generatedAt": "2026-12-31T00:08:23+00:00",
+  "generatedAt": "2027-01-01T00:08:28+00:00",
   "sourceUrl": "https://endoflife.date/api/v1/products/full",
   "products": [
     {
@@ -25,9 +25,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "7.7.2",
-            "date": "2026-11-30",
-            "link": "https://github.com/adonisjs/core/releases/tag/v7.7.2"
+            "name": "7.7.3",
+            "date": "2026-12-30",
+            "link": "https://github.com/adonisjs/core/releases/tag/v7.7.3"
           }
         },
         {
@@ -4898,8 +4898,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "10.6.28",
             "date": "2026-09-04",
@@ -11222,7 +11222,7 @@
           "latest": {
             "name": "1.7.2",
             "date": "2018-07-10",
-            "link": "https://docs.couchdb.org/en/stable/whatsnew/1.html"
+            "link": "https://docs.couchdb.org/en/stable/whatsnew/1.7.html"
           }
         }
       ]
@@ -20808,8 +20808,8 @@
           "ltsFrom": null,
           "eoasFrom": "2024-12-09",
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "7.7.3",
             "date": "2026-11-19",
@@ -32322,8 +32322,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.12.12.6",
-            "date": "2026-12-30",
+            "name": "26.12.13.5",
+            "date": "2026-12-31",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32339,8 +32339,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.11.35.6",
-            "date": "2026-12-30",
+            "name": "26.11.36.6",
+            "date": "2026-12-31",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32356,8 +32356,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.10.43.7",
-            "date": "2026-12-30",
+            "name": "26.10.44.6",
+            "date": "2026-12-31",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32390,8 +32390,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.8.81.5",
-            "date": "2026-12-30",
+            "name": "26.8.82.12",
+            "date": "2026-12-31",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32475,8 +32475,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.3.88.4",
-            "date": "2026-12-30",
+            "name": "26.3.89.7",
+            "date": "2026-12-31",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -34128,8 +34128,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "11.46.40",
-            "date": "2026-10-15",
+            "name": "11.46.60",
+            "date": "2026-12-31",
             "link": "https://documentation.commvault.com/11.46/software/innovation_update_release_in_11_46.html"
           }
         },
@@ -34409,8 +34409,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "2.2.34",
             "date": "2026-12-09",
@@ -42740,9 +42740,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "44.13.3",
-            "date": "2026-12-18",
-            "link": "https://releases.electronjs.org/release/v44.13.3"
+            "name": "44.13.4",
+            "date": "2026-12-30",
+            "link": "https://releases.electronjs.org/release/v44.13.4"
           }
         },
         {
@@ -52176,8 +52176,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -57923,8 +57923,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "1.37.4-gke.1264002",
-            "date": "2026-12-22",
+            "name": "1.37.4-gke.1361000",
+            "date": "2026-12-30",
             "link": "https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel"
           }
         },
@@ -57940,8 +57940,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "1.36.8-gke.1215000",
-            "date": "2026-12-22",
+            "name": "1.36.8-gke.1290000",
+            "date": "2026-12-30",
             "link": "https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel"
           }
         },
@@ -57957,8 +57957,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "1.35.12-gke.1158000",
-            "date": "2026-12-22",
+            "name": "1.35.12-gke.1210000",
+            "date": "2026-12-30",
             "link": "https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel"
           }
         },
@@ -57974,8 +57974,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "1.34.13-gke.1527000",
-            "date": "2026-12-22",
+            "name": "1.34.13-gke.1571000",
+            "date": "2026-12-30",
             "link": "https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel"
           }
         },
@@ -57991,8 +57991,8 @@
           "isEol": true,
           "isMaintained": true,
           "latest": {
-            "name": "1.33.13-gke.2873000",
-            "date": "2026-12-22",
+            "name": "1.33.13-gke.2914000",
+            "date": "2026-12-30",
             "link": "https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel"
           }
         },
@@ -58008,8 +58008,8 @@
           "isEol": true,
           "isMaintained": true,
           "latest": {
-            "name": "1.32.13-gke.3589000",
-            "date": "2026-12-22",
+            "name": "1.32.13-gke.3618000",
+            "date": "2026-12-30",
             "link": "https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel"
           }
         },
@@ -62965,7 +62965,7 @@
           "isMaintained": true,
           "latest": {
             "name": "7.3.5",
-            "date": "2026-12-04",
+            "date": "2026-12-31",
             "link": "https://www.ibm.com/docs/aix/7.3?topic=notes-aix-735-release"
           }
         },
@@ -65449,7 +65449,7 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
+          "isEol": true,
           "isMaintained": true,
           "latest": {
             "name": null,
@@ -73517,9 +73517,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "1.27.0",
-            "date": "2026-10-31",
-            "link": "https://github.com/jreleaser/jreleaser/releases/tag/v1.27.0"
+            "name": "1.28.0",
+            "date": "2026-12-31",
+            "link": "https://github.com/jreleaser/jreleaser/releases/tag/v1.28.0"
           }
         },
         {
@@ -75366,8 +75366,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "2.30.0",
             "date": "2026-08-02",
@@ -75383,8 +75383,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "2.29.0",
             "date": "2026-07-12",
@@ -75400,8 +75400,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "2.28.0",
             "date": "2026-06-22",
@@ -75417,8 +75417,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "2.27.8",
             "date": "2026-12-08",
@@ -75434,8 +75434,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "2.26.1",
             "date": "2026-05-27",
@@ -76376,8 +76376,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "5.18.1",
             "date": "2025-03-01",
@@ -76393,8 +76393,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "5.18.1",
             "date": "2025-03-01",
@@ -83270,8 +83270,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -83287,8 +83287,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -86045,8 +86045,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "13.0.2",
             "date": "2026-09-14",
@@ -88151,7 +88151,7 @@
           "eoasFrom": "2024-01-09",
           "eolFrom": "2024-12-31",
           "isEol": true,
-          "isMaintained": true,
+          "isMaintained": false,
           "latest": {
             "name": "4.4.13",
             "date": "2024-09-18",
@@ -88383,8 +88383,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "1.45.10",
             "date": "2026-12-23",
@@ -89765,9 +89765,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "0.66.4.2",
-            "date": "2026-12-30",
-            "link": "https://github.com/metabase/metabase/releases/tag/v0.66.4.2"
+            "name": "0.66.4.4",
+            "date": "2026-12-31",
+            "link": "https://github.com/metabase/metabase/releases/tag/v0.66.4.4"
           }
         },
         {
@@ -89782,9 +89782,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "0.65.12.3",
-            "date": "2026-12-23",
-            "link": "https://github.com/metabase/metabase/releases/tag/v0.65.12.3"
+            "name": "0.65.13.1",
+            "date": "2026-12-31",
+            "link": "https://github.com/metabase/metabase/releases/tag/v0.65.13.1"
           }
         },
         {
@@ -92826,8 +92826,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -92843,8 +92843,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -92860,8 +92860,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -92877,8 +92877,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -93506,8 +93506,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -93540,8 +93540,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -93557,8 +93557,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -93727,8 +93727,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -101615,8 +101615,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -104958,6 +104958,210 @@
             "date": null,
             "link": null
           }
+        },
+        {
+          "name": "25.12",
+          "label": "25.12",
+          "codename": null,
+          "releaseDate": "2025-12-23",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2026-07-31",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
+        {
+          "name": "25.06",
+          "label": "25.06",
+          "codename": null,
+          "releaseDate": "2025-06-22",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2026-01-23",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
+        {
+          "name": "24.12",
+          "label": "24.12",
+          "codename": null,
+          "releaseDate": "2024-12-23",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2025-07-23",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
+        {
+          "name": "24.06",
+          "label": "24.06",
+          "codename": null,
+          "releaseDate": "2024-06-16",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2025-01-23",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
+        {
+          "name": "23.12",
+          "label": "23.12",
+          "codename": null,
+          "releaseDate": "2023-12-18",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2024-07-16",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
+        {
+          "name": "23.06",
+          "label": "23.06",
+          "codename": null,
+          "releaseDate": "2023-06-07",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2024-01-18",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
+        {
+          "name": "22.12",
+          "label": "22.12",
+          "codename": null,
+          "releaseDate": "2022-12-18",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2023-07-07",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
+        {
+          "name": "22.06",
+          "label": "22.06",
+          "codename": null,
+          "releaseDate": "2022-06-12",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2023-01-18",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
+        {
+          "name": "21.12",
+          "label": "21.12",
+          "codename": null,
+          "releaseDate": "2021-12-29",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2022-07-12",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
+        {
+          "name": "21.06",
+          "label": "21.06",
+          "codename": null,
+          "releaseDate": "2021-07-04",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2022-01-29",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
+        {
+          "name": "21.03",
+          "label": "21.03",
+          "codename": null,
+          "releaseDate": "2021-03-31",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2021-08-04",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
+        {
+          "name": "20.05",
+          "label": "20.05",
+          "codename": null,
+          "releaseDate": "2020-05-31",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2021-04-30",
+          "isEol": true,
+          "isMaintained": false,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
         }
       ]
     },
@@ -105031,8 +105235,8 @@
           "ltsFrom": null,
           "eoasFrom": "2026-03-31",
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "7.0.1.15",
             "date": "2026-03-24",
@@ -105701,8 +105905,8 @@
           "ltsFrom": null,
           "eoasFrom": "2026-03-31",
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "pc.2024.3.1.14",
             "date": "2026-03-24",
@@ -114283,8 +114487,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -115960,8 +116164,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -117999,8 +118203,8 @@
           "ltsFrom": null,
           "eoasFrom": "2024-12-31",
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "8.2.37",
             "date": "2026-12-17",
@@ -120342,9 +120546,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "10.34.10",
-            "date": "2026-12-10",
-            "link": "https://github.com/pnpm/pnpm/releases/tag/v10.34.10"
+            "name": "10.34.11",
+            "date": "2026-12-30",
+            "link": "https://github.com/pnpm/pnpm/releases/tag/v10.34.11"
           }
         },
         {
@@ -122025,239 +122229,6 @@
             "name": "6.0",
             "date": "1997-01-29",
             "link": "https://www.postgresql.org/docs/release/6.0/"
-          }
-        }
-      ]
-    },
-    {
-      "slug": "postmarketos",
-      "label": "postmarketOS",
-      "category": "os",
-      "versionCommand": "cat /etc/os-release",
-      "links": {
-        "html": "https://endoflife.date/postmarketos",
-        "releasePolicy": "https://docs.postmarketos.org/pmaports/main/releases.html"
-      },
-      "releases": [
-        {
-          "name": "26.06",
-          "label": "26.06",
-          "codename": null,
-          "releaseDate": "2026-06-21",
-          "isLts": false,
-          "ltsFrom": null,
-          "eoasFrom": null,
-          "eolFrom": "2027-01-31",
-          "isEol": false,
-          "isMaintained": true,
-          "latest": {
-            "name": null,
-            "date": null,
-            "link": null
-          }
-        },
-        {
-          "name": "25.12",
-          "label": "25.12",
-          "codename": null,
-          "releaseDate": "2025-12-23",
-          "isLts": false,
-          "ltsFrom": null,
-          "eoasFrom": null,
-          "eolFrom": "2026-07-31",
-          "isEol": true,
-          "isMaintained": false,
-          "latest": {
-            "name": null,
-            "date": null,
-            "link": null
-          }
-        },
-        {
-          "name": "25.06",
-          "label": "25.06",
-          "codename": null,
-          "releaseDate": "2025-06-22",
-          "isLts": false,
-          "ltsFrom": null,
-          "eoasFrom": null,
-          "eolFrom": "2026-01-23",
-          "isEol": true,
-          "isMaintained": false,
-          "latest": {
-            "name": null,
-            "date": null,
-            "link": null
-          }
-        },
-        {
-          "name": "24.12",
-          "label": "24.12",
-          "codename": null,
-          "releaseDate": "2024-12-23",
-          "isLts": false,
-          "ltsFrom": null,
-          "eoasFrom": null,
-          "eolFrom": "2025-07-23",
-          "isEol": true,
-          "isMaintained": false,
-          "latest": {
-            "name": null,
-            "date": null,
-            "link": null
-          }
-        },
-        {
-          "name": "24.06",
-          "label": "24.06",
-          "codename": null,
-          "releaseDate": "2024-06-16",
-          "isLts": false,
-          "ltsFrom": null,
-          "eoasFrom": null,
-          "eolFrom": "2025-01-23",
-          "isEol": true,
-          "isMaintained": false,
-          "latest": {
-            "name": null,
-            "date": null,
-            "link": null
-          }
-        },
-        {
-          "name": "23.12",
-          "label": "23.12",
-          "codename": null,
-          "releaseDate": "2023-12-18",
-          "isLts": false,
-          "ltsFrom": null,
-          "eoasFrom": null,
-          "eolFrom": "2024-07-16",
-          "isEol": true,
-          "isMaintained": false,
-          "latest": {
-            "name": null,
-            "date": null,
-            "link": null
-          }
-        },
-        {
-          "name": "23.06",
-          "label": "23.06",
-          "codename": null,
-          "releaseDate": "2023-06-07",
-          "isLts": false,
-          "ltsFrom": null,
-          "eoasFrom": null,
-          "eolFrom": "2024-01-18",
-          "isEol": true,
-          "isMaintained": false,
-          "latest": {
-            "name": null,
-            "date": null,
-            "link": null
-          }
-        },
-        {
-          "name": "22.12",
-          "label": "22.12",
-          "codename": null,
-          "releaseDate": "2022-12-18",
-          "isLts": false,
-          "ltsFrom": null,
-          "eoasFrom": null,
-          "eolFrom": "2023-07-07",
-          "isEol": true,
-          "isMaintained": false,
-          "latest": {
-            "name": null,
-            "date": null,
-            "link": null
-          }
-        },
-        {
-          "name": "22.06",
-          "label": "22.06",
-          "codename": null,
-          "releaseDate": "2022-06-12",
-          "isLts": false,
-          "ltsFrom": null,
-          "eoasFrom": null,
-          "eolFrom": "2023-01-18",
-          "isEol": true,
-          "isMaintained": false,
-          "latest": {
-            "name": null,
-            "date": null,
-            "link": null
-          }
-        },
-        {
-          "name": "21.12",
-          "label": "21.12",
-          "codename": null,
-          "releaseDate": "2021-12-29",
-          "isLts": false,
-          "ltsFrom": null,
-          "eoasFrom": null,
-          "eolFrom": "2022-07-12",
-          "isEol": true,
-          "isMaintained": false,
-          "latest": {
-            "name": null,
-            "date": null,
-            "link": null
-          }
-        },
-        {
-          "name": "21.06",
-          "label": "21.06",
-          "codename": null,
-          "releaseDate": "2021-07-04",
-          "isLts": false,
-          "ltsFrom": null,
-          "eoasFrom": null,
-          "eolFrom": "2022-01-29",
-          "isEol": true,
-          "isMaintained": false,
-          "latest": {
-            "name": null,
-            "date": null,
-            "link": null
-          }
-        },
-        {
-          "name": "21.03",
-          "label": "21.03",
-          "codename": null,
-          "releaseDate": "2021-03-31",
-          "isLts": false,
-          "ltsFrom": null,
-          "eoasFrom": null,
-          "eolFrom": "2021-08-04",
-          "isEol": true,
-          "isMaintained": false,
-          "latest": {
-            "name": null,
-            "date": null,
-            "link": null
-          }
-        },
-        {
-          "name": "20.05",
-          "label": "20.05",
-          "codename": null,
-          "releaseDate": "2020-05-31",
-          "isLts": false,
-          "ltsFrom": null,
-          "eoasFrom": null,
-          "eolFrom": "2021-04-30",
-          "isEol": true,
-          "isMaintained": false,
-          "latest": {
-            "name": null,
-            "date": null,
-            "link": null
           }
         }
       ]
@@ -129107,9 +129078,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "45.60.2",
-            "date": "2026-12-30",
-            "link": "https://github.com/renovatebot/renovate/releases/tag/45.60.2"
+            "name": "45.60.6",
+            "date": "2026-12-31",
+            "link": "https://github.com/renovatebot/renovate/releases/tag/45.60.6"
           }
         },
         {
@@ -129449,9 +129420,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "9.1.2",
-            "date": "2026-12-22",
-            "link": "https://github.com/RocketChat/Rocket.Chat/releases/tag/9.1.2"
+            "name": "9.1.3",
+            "date": "2026-12-31",
+            "link": "https://github.com/RocketChat/Rocket.Chat/releases/tag/9.1.3"
           }
         },
         {
@@ -129466,9 +129437,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "9.0.2",
-            "date": "2026-12-22",
-            "link": "https://github.com/RocketChat/Rocket.Chat/releases/tag/9.0.2"
+            "name": "9.0.3",
+            "date": "2026-12-31",
+            "link": "https://github.com/RocketChat/Rocket.Chat/releases/tag/9.0.3"
           }
         },
         {
@@ -129483,9 +129454,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "8.9.3",
-            "date": "2026-12-22",
-            "link": "https://github.com/RocketChat/Rocket.Chat/releases/tag/8.9.3"
+            "name": "8.9.4",
+            "date": "2026-12-31",
+            "link": "https://github.com/RocketChat/Rocket.Chat/releases/tag/8.9.4"
           }
         },
         {
@@ -129500,9 +129471,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "8.8.4",
-            "date": "2026-12-22",
-            "link": "https://github.com/RocketChat/Rocket.Chat/releases/tag/8.8.4"
+            "name": "8.8.5",
+            "date": "2026-12-31",
+            "link": "https://github.com/RocketChat/Rocket.Chat/releases/tag/8.8.5"
           }
         },
         {
@@ -129517,9 +129488,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "8.7.4",
-            "date": "2026-12-22",
-            "link": "https://github.com/RocketChat/Rocket.Chat/releases/tag/8.7.4"
+            "name": "8.7.5",
+            "date": "2026-12-31",
+            "link": "https://github.com/RocketChat/Rocket.Chat/releases/tag/8.7.5"
           }
         },
         {
@@ -129534,9 +129505,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "8.6.6",
-            "date": "2026-12-22",
-            "link": "https://github.com/RocketChat/Rocket.Chat/releases/tag/8.6.6"
+            "name": "8.6.7",
+            "date": "2026-12-31",
+            "link": "https://github.com/RocketChat/Rocket.Chat/releases/tag/8.6.7"
           }
         },
         {
@@ -129551,9 +129522,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "8.5.7",
-            "date": "2026-12-22",
-            "link": "https://github.com/RocketChat/Rocket.Chat/releases/tag/8.5.7"
+            "name": "8.5.8",
+            "date": "2026-12-31",
+            "link": "https://github.com/RocketChat/Rocket.Chat/releases/tag/8.5.8"
           }
         },
         {
@@ -130932,8 +130903,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -147056,7 +147027,7 @@
           "eoasFrom": null,
           "eolFrom": "2023-12-31",
           "isEol": true,
-          "isMaintained": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -150167,7 +150138,7 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
+          "isEol": true,
           "isMaintained": true,
           "latest": {
             "name": "4.0.11",
@@ -150202,7 +150173,7 @@
           "eoasFrom": null,
           "eolFrom": "2025-12-31",
           "isEol": true,
-          "isMaintained": true,
+          "isMaintained": false,
           "latest": {
             "name": "3.4.13",
             "date": "2025-12-18",
@@ -150503,7 +150474,7 @@
           "eoasFrom": null,
           "eolFrom": "2025-12-31",
           "isEol": true,
-          "isMaintained": true,
+          "isMaintained": false,
           "latest": {
             "name": "2024.0.3",
             "date": "2025-12-11",
@@ -150832,7 +150803,7 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2026-12-31",
-          "isEol": false,
+          "isEol": true,
           "isMaintained": true,
           "latest": {
             "name": "7.0.10",
@@ -150867,7 +150838,7 @@
           "eoasFrom": null,
           "eolFrom": "2025-12-31",
           "isEol": true,
-          "isMaintained": true,
+          "isMaintained": false,
           "latest": {
             "name": "6.4.13",
             "date": "2025-11-17",
@@ -151463,8 +151434,8 @@
           "ltsFrom": null,
           "eoasFrom": "2026-03-31",
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "5.74.8",
             "date": "2026-12-11",
@@ -153315,8 +153286,8 @@
           "ltsFrom": null,
           "eoasFrom": "2025-12-31",
           "eolFrom": "2026-12-31",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "1.14.23",
             "date": "2026-12-08",
@@ -164294,9 +164265,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "4.10.6",
-            "date": "2026-12-13",
-            "link": "https://github.com/weechat/weechat/releases/tag/v4.10.6"
+            "name": "4.10.7",
+            "date": "2026-12-31",
+            "link": "https://github.com/weechat/weechat/releases/tag/v4.10.7"
           }
         },
         {
