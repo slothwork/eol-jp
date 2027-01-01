@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2026-12-31T00:08:23+00:00",
+  "updatedAt": "2027-01-01T00:08:28+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -16468,6 +16468,102 @@
       "label": "HPE Zerto",
       "release": "10.10",
       "eolFrom": "2028-12-08"
+    },
+    {
+      "detectedAt": "2027-01-01T00:08:28+00:00",
+      "type": "release-added",
+      "product": "nura",
+      "label": "Nura",
+      "release": "25.12",
+      "eolFrom": "2026-07-31"
+    },
+    {
+      "detectedAt": "2027-01-01T00:08:28+00:00",
+      "type": "release-added",
+      "product": "nura",
+      "label": "Nura",
+      "release": "25.06",
+      "eolFrom": "2026-01-23"
+    },
+    {
+      "detectedAt": "2027-01-01T00:08:28+00:00",
+      "type": "release-added",
+      "product": "nura",
+      "label": "Nura",
+      "release": "24.12",
+      "eolFrom": "2025-07-23"
+    },
+    {
+      "detectedAt": "2027-01-01T00:08:28+00:00",
+      "type": "release-added",
+      "product": "nura",
+      "label": "Nura",
+      "release": "24.06",
+      "eolFrom": "2025-01-23"
+    },
+    {
+      "detectedAt": "2027-01-01T00:08:28+00:00",
+      "type": "release-added",
+      "product": "nura",
+      "label": "Nura",
+      "release": "23.12",
+      "eolFrom": "2024-07-16"
+    },
+    {
+      "detectedAt": "2027-01-01T00:08:28+00:00",
+      "type": "release-added",
+      "product": "nura",
+      "label": "Nura",
+      "release": "23.06",
+      "eolFrom": "2024-01-18"
+    },
+    {
+      "detectedAt": "2027-01-01T00:08:28+00:00",
+      "type": "release-added",
+      "product": "nura",
+      "label": "Nura",
+      "release": "22.12",
+      "eolFrom": "2023-07-07"
+    },
+    {
+      "detectedAt": "2027-01-01T00:08:28+00:00",
+      "type": "release-added",
+      "product": "nura",
+      "label": "Nura",
+      "release": "22.06",
+      "eolFrom": "2023-01-18"
+    },
+    {
+      "detectedAt": "2027-01-01T00:08:28+00:00",
+      "type": "release-added",
+      "product": "nura",
+      "label": "Nura",
+      "release": "21.12",
+      "eolFrom": "2022-07-12"
+    },
+    {
+      "detectedAt": "2027-01-01T00:08:28+00:00",
+      "type": "release-added",
+      "product": "nura",
+      "label": "Nura",
+      "release": "21.06",
+      "eolFrom": "2022-01-29"
+    },
+    {
+      "detectedAt": "2027-01-01T00:08:28+00:00",
+      "type": "release-added",
+      "product": "nura",
+      "label": "Nura",
+      "release": "21.03",
+      "eolFrom": "2021-08-04"
+    },
+    {
+      "detectedAt": "2027-01-01T00:08:28+00:00",
+      "type": "release-added",
+      "product": "nura",
+      "label": "Nura",
+      "release": "20.05",
+      "eolFrom": "2021-04-30"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "startedAt": "2026-09-05",
-  "updatedAt": "2026-12-31T06:19:21.379Z",
+  "updatedAt": "2027-01-01T06:52:50.440Z",
   "entries": [
     {
       "id": "2026-09-06T04:38:21.632Z-426c2bf779b4",
@@ -12648,6 +12648,188 @@
         {
           "slug": "vuetify",
           "label": "Vuetify"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01T06:52:50.440Z-a0042e89c8c9",
+      "syncedAt": "2027-01-01T06:52:50.440Z",
+      "sourceGeneratedAt": "2027-01-01T00:08:28+00:00",
+      "sourceUrl": "https://endoflife.date/api/v1/products/full",
+      "beforeSha256": "23e9b26f812978a755030960b445e1625c586906cae887fdf1a1d8d78f9e240c",
+      "afterSha256": "a0042e89c8c9bb141037426d618a45aa0b2b5ffa45f347592c9cbef0582e55a7",
+      "productCount": 489,
+      "releaseCount": 9634,
+      "changes": {
+        "total": 94,
+        "releaseAdded": 12,
+        "releaseRemoved": 13,
+        "eolChanged": 0,
+        "supportChanged": 0,
+        "latestChanged": 29,
+        "releaseMetadataChanged": 40,
+        "productMetadataChanged": 0
+      },
+      "affectedProducts": [
+        {
+          "slug": "adonisjs",
+          "label": "AdonisJS"
+        },
+        {
+          "slug": "kindle",
+          "label": "Amazon Kindle"
+        },
+        {
+          "slug": "amazon-rds-mariadb",
+          "label": "Amazon RDS for MariaDB"
+        },
+        {
+          "slug": "apache-couchdb",
+          "label": "Apache CouchDB"
+        },
+        {
+          "slug": "bazel",
+          "label": "Bazel"
+        },
+        {
+          "slug": "clickhouse",
+          "label": "ClickHouse"
+        },
+        {
+          "slug": "commvault",
+          "label": "Commvault"
+        },
+        {
+          "slug": "composer",
+          "label": "Composer"
+        },
+        {
+          "slug": "electron",
+          "label": "Electron"
+        },
+        {
+          "slug": "freebsd",
+          "label": "FreeBSD"
+        },
+        {
+          "slug": "google-kubernetes-engine",
+          "label": "Google Kubernetes Engine"
+        },
+        {
+          "slug": "ibm-aix",
+          "label": "IBM AIX"
+        },
+        {
+          "slug": "intel-processors",
+          "label": "Intel Processors"
+        },
+        {
+          "slug": "jreleaser",
+          "label": "JReleaser"
+        },
+        {
+          "slug": "kiali",
+          "label": "Kiali"
+        },
+        {
+          "slug": "looker",
+          "label": "Looker"
+        },
+        {
+          "slug": "mariadb",
+          "label": "MariaDB"
+        },
+        {
+          "slug": "mautic",
+          "label": "Mautic"
+        },
+        {
+          "slug": "mediawiki",
+          "label": "MediaWiki"
+        },
+        {
+          "slug": "metabase",
+          "label": "Metabase"
+        },
+        {
+          "slug": "motorola-mobility",
+          "label": "Motorola Mobility"
+        },
+        {
+          "slug": "nixos",
+          "label": "NixOS"
+        },
+        {
+          "slug": "nura",
+          "label": "Nura"
+        },
+        {
+          "slug": "nutanix-aos",
+          "label": "Nutanix AOS"
+        },
+        {
+          "slug": "nutanix-prism",
+          "label": "Nutanix Prism Central"
+        },
+        {
+          "slug": "oracle-apex",
+          "label": "Oracle APEX"
+        },
+        {
+          "slug": "cortex-xdr",
+          "label": "Palo Alto Networks Cortex XDR agent"
+        },
+        {
+          "slug": "php",
+          "label": "PHP"
+        },
+        {
+          "slug": "pnpm",
+          "label": "pnpm"
+        },
+        {
+          "slug": "postmarketos",
+          "label": "postmarketOS"
+        },
+        {
+          "slug": "renovate",
+          "label": "Renovate CLI"
+        },
+        {
+          "slug": "rocket-chat",
+          "label": "Rocket.Chat"
+        },
+        {
+          "slug": "ros-2",
+          "label": "ROS 2"
+        },
+        {
+          "slug": "spring-boot",
+          "label": "Spring Boot"
+        },
+        {
+          "slug": "spring-cloud",
+          "label": "Spring Cloud"
+        },
+        {
+          "slug": "spring-security",
+          "label": "Spring Security"
+        },
+        {
+          "slug": "statamic",
+          "label": "Statamic"
+        },
+        {
+          "slug": "sles",
+          "label": "SUSE Linux Enterprise Server"
+        },
+        {
+          "slug": "sylius",
+          "label": "Sylius"
+        },
+        {
+          "slug": "weechat",
+          "label": "WeeChat"
         }
       ]
     }
