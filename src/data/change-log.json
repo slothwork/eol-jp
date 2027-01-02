@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2",
   "startedAt": "2026-09-04",
-  "updatedAt": "2027-01-01T00:08:28+00:00",
+  "updatedAt": "2027-01-02T00:06:33+00:00",
   "events": [
     {
       "detectedAt": "2026-09-05T00:07:19+00:00",
@@ -16564,6 +16564,168 @@
       "label": "Nura",
       "release": "20.05",
       "eolFrom": "2021-04-30"
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "release-added",
+      "product": "n42-gateway",
+      "label": "N42 Gateway",
+      "release": "0.17",
+      "eolFrom": "2027-12-31"
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "release-added",
+      "product": "n42-gateway",
+      "label": "N42 Gateway",
+      "release": "0.16",
+      "eolFrom": "2028-12-31"
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "release-added",
+      "product": "n42-gateway",
+      "label": "N42 Gateway",
+      "release": "0.15",
+      "eolFrom": "2027-12-31"
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "release-added",
+      "product": "n42-gateway",
+      "label": "N42 Gateway",
+      "release": "0.14",
+      "eolFrom": "2027-12-31"
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "release-added",
+      "product": "n42-gateway",
+      "label": "N42 Gateway",
+      "release": "0.13",
+      "eolFrom": "2026-12-31"
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "release-added",
+      "product": "n42-gateway",
+      "label": "N42 Gateway",
+      "release": "0.12",
+      "eolFrom": "2025-10-15"
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "release-added",
+      "product": "ipad",
+      "label": "Apple iPad",
+      "release": "mini-8",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "eol-changed",
+      "product": "mongodb",
+      "label": "MongoDB Server",
+      "release": "2.4",
+      "from": "2013-03-31",
+      "to": "2016-03-31"
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "release-added",
+      "product": "numpy",
+      "label": "NumPy",
+      "release": "2.6",
+      "eolFrom": "2028-12-29"
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "eol-changed",
+      "product": "pixel",
+      "label": "Google Pixel",
+      "release": "6a",
+      "from": "2027-07-01",
+      "to": "2027-08-01"
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "support-changed",
+      "product": "pixel",
+      "label": "Google Pixel",
+      "release": "6a",
+      "from": "2027-07-01",
+      "to": "2027-08-01"
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "eol-changed",
+      "product": "pixel",
+      "label": "Google Pixel",
+      "release": "6pro",
+      "from": "2026-10-01",
+      "to": "2026-11-01"
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "support-changed",
+      "product": "pixel",
+      "label": "Google Pixel",
+      "release": "6pro",
+      "from": "2026-10-01",
+      "to": "2026-11-01"
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "eol-changed",
+      "product": "pixel",
+      "label": "Google Pixel",
+      "release": "6",
+      "from": "2026-10-01",
+      "to": "2026-11-01"
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "support-changed",
+      "product": "pixel",
+      "label": "Google Pixel",
+      "release": "6",
+      "from": "2026-10-01",
+      "to": "2026-11-01"
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "release-added",
+      "product": "rust",
+      "label": "Rust",
+      "release": "1.101",
+      "eolFrom": null
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "eol-changed",
+      "product": "rust",
+      "label": "Rust",
+      "release": "1.100",
+      "from": null,
+      "to": "2026-12-24"
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "eol-changed",
+      "product": "typo3",
+      "label": "TYPO3",
+      "release": "6",
+      "from": "2013-04-30",
+      "to": "2017-04-04"
+    },
+    {
+      "detectedAt": "2027-01-02T00:06:33+00:00",
+      "type": "eol-changed",
+      "product": "typo3",
+      "label": "TYPO3",
+      "release": "4",
+      "from": "2009-07-03",
+      "to": "2012-11-27"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2.1",
-  "generatedAt": "2027-01-01T00:08:28+00:00",
+  "generatedAt": "2027-01-02T00:06:33+00:00",
   "sourceUrl": "https://endoflife.date/api/v1/products/full",
   "products": [
     {
@@ -32322,8 +32322,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.12.13.5",
-            "date": "2026-12-31",
+            "name": "26.12.14.7",
+            "date": "2027-01-01",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32339,8 +32339,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.11.36.6",
-            "date": "2026-12-31",
+            "name": "26.11.37.6",
+            "date": "2027-01-01",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32356,8 +32356,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.10.44.6",
-            "date": "2026-12-31",
+            "name": "26.10.45.5",
+            "date": "2027-01-01",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32390,8 +32390,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.8.82.12",
-            "date": "2026-12-31",
+            "name": "26.8.83.3",
+            "date": "2027-01-01",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -32475,8 +32475,8 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "26.3.89.7",
-            "date": "2026-12-31",
+            "name": "26.3.90.4",
+            "date": "2027-01-01",
             "link": "https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md"
           }
         },
@@ -34129,7 +34129,7 @@
           "isMaintained": true,
           "latest": {
             "name": "11.46.60",
-            "date": "2026-12-31",
+            "date": "2026-12-16",
             "link": "https://documentation.commvault.com/11.46/software/innovation_update_release_in_11_46.html"
           }
         },
@@ -50021,9 +50021,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "5.2.2",
-            "date": "2026-12-15",
-            "link": "https://github.com/fluent/fluent-bit/releases/tag/v5.2.2"
+            "name": "5.2.3",
+            "date": "2026-12-31",
+            "link": "https://github.com/fluent/fluent-bit/releases/tag/v5.2.3"
           }
         },
         {
@@ -61045,15 +61045,32 @@
       ]
     },
     {
-      "slug": "haproxy-ingress",
-      "label": "HAProxy Ingress",
+      "slug": "n42-gateway",
+      "label": "N42 Gateway",
       "category": "server-app",
       "versionCommand": null,
       "links": {
-        "html": "https://endoflife.date/haproxy-ingress",
-        "releasePolicy": null
+        "html": "https://endoflife.date/n42-gateway",
+        "releasePolicy": "https://github.com/n42-gateway/n42-gateway/discussions/1538"
       },
       "releases": [
+        {
+          "name": "0.17",
+          "label": "0.17",
+          "codename": null,
+          "releaseDate": "2026-11-30",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2027-12-31",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "0.17.1",
+            "date": "2026-12-27",
+            "link": "https://github.com/n42-gateway/n42-gateway/releases/tag/v0.17.1"
+          }
+        },
         {
           "name": "0.16",
           "label": "0.16",
@@ -61062,7 +61079,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
+          "eolFrom": "2028-12-31",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -61079,7 +61096,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
+          "eolFrom": "2027-12-31",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -61096,7 +61113,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
+          "eolFrom": "2027-12-31",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -61113,9 +61130,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-12-31",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "0.13.23",
             "date": "2026-12-27",
@@ -61194,8 +61211,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2027-01-01",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "3.3.21",
             "date": "2026-12-23",
@@ -66457,6 +66474,23 @@
         "releasePolicy": null
       },
       "releases": [
+        {
+          "name": "mini-8",
+          "label": "iPad Mini (A20 Pro)",
+          "codename": null,
+          "releaseDate": "2026-11-06",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": null,
+            "date": null,
+            "link": null
+          }
+        },
         {
           "name": "air-8-11",
           "label": "iPad Air 11-inch (M4)",
@@ -90843,9 +90877,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "5.3.3",
-            "date": "2026-12-21",
-            "link": "https://github.com/micronaut-projects/micronaut-core/releases/tag/v5.3.3"
+            "name": "5.3.4",
+            "date": "2027-01-01",
+            "link": "https://github.com/micronaut-projects/micronaut-core/releases/tag/v5.3.4"
           }
         },
         {
@@ -91441,7 +91475,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2013-03-31",
+          "eolFrom": "2016-03-31",
           "isEol": true,
           "isMaintained": false,
           "latest": {
@@ -104591,6 +104625,23 @@
       },
       "releases": [
         {
+          "name": "2.6",
+          "label": "2.6",
+          "codename": null,
+          "releaseDate": "2026-12-28",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": "2028-12-29",
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "2.6.0",
+            "date": "2026-12-28",
+            "link": "https://github.com/numpy/numpy/releases/tag/v2.6.0"
+          }
+        },
+        {
           "name": "2.5",
           "label": "2.5",
           "codename": null,
@@ -115687,7 +115738,7 @@
           "eoasFrom": null,
           "eolFrom": "2021-01-01",
           "isEol": true,
-          "isMaintained": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -115755,7 +115806,7 @@
           "eoasFrom": null,
           "eolFrom": "2018-01-01",
           "isEol": true,
-          "isMaintained": true,
+          "isMaintained": false,
           "latest": {
             "name": null,
             "date": null,
@@ -119451,8 +119502,8 @@
           "releaseDate": "2022-07-28",
           "isLts": false,
           "ltsFrom": null,
-          "eoasFrom": "2027-07-01",
-          "eolFrom": "2027-07-01",
+          "eoasFrom": "2027-08-01",
+          "eolFrom": "2027-08-01",
           "isEol": false,
           "isMaintained": true,
           "latest": {
@@ -119468,8 +119519,8 @@
           "releaseDate": "2021-10-28",
           "isLts": false,
           "ltsFrom": null,
-          "eoasFrom": "2026-10-01",
-          "eolFrom": "2026-10-01",
+          "eoasFrom": "2026-11-01",
+          "eolFrom": "2026-11-01",
           "isEol": true,
           "isMaintained": false,
           "latest": {
@@ -119485,8 +119536,8 @@
           "releaseDate": "2021-10-28",
           "isLts": false,
           "ltsFrom": null,
-          "eoasFrom": "2026-10-01",
-          "eolFrom": "2026-10-01",
+          "eoasFrom": "2026-11-01",
+          "eolFrom": "2026-11-01",
           "isEol": true,
           "isMaintained": false,
           "latest": {
@@ -124793,8 +124844,8 @@
           "ltsFrom": null,
           "eoasFrom": null,
           "eolFrom": "2027-01-01",
-          "isEol": false,
-          "isMaintained": true,
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "4.0.2.1",
             "date": "2026-12-16",
@@ -129078,9 +129129,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "45.60.6",
-            "date": "2026-12-31",
-            "link": "https://github.com/renovatebot/renovate/releases/tag/45.60.6"
+            "name": "45.61.0",
+            "date": "2027-01-01",
+            "link": "https://github.com/renovatebot/renovate/releases/tag/45.61.0"
           }
         },
         {
@@ -133886,6 +133937,23 @@
       },
       "releases": [
         {
+          "name": "1.101",
+          "label": "1.101",
+          "codename": null,
+          "releaseDate": "2026-12-24",
+          "isLts": false,
+          "ltsFrom": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isEol": false,
+          "isMaintained": true,
+          "latest": {
+            "name": "1.101.0",
+            "date": "2026-12-24",
+            "link": "https://github.com/rust-lang/rust/releases/tag/1.101.0"
+          }
+        },
+        {
           "name": "1.100",
           "label": "1.100",
           "codename": null,
@@ -133893,9 +133961,9 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": null,
-          "isEol": false,
-          "isMaintained": true,
+          "eolFrom": "2026-12-24",
+          "isEol": true,
+          "isMaintained": false,
           "latest": {
             "name": "1.100.1",
             "date": "2026-11-27",
@@ -157120,7 +157188,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2013-04-30",
+          "eolFrom": "2017-04-04",
           "isEol": true,
           "isMaintained": false,
           "latest": {
@@ -157137,7 +157205,7 @@
           "isLts": false,
           "ltsFrom": null,
           "eoasFrom": null,
-          "eolFrom": "2009-07-03",
+          "eolFrom": "2012-11-27",
           "isEol": true,
           "isMaintained": false,
           "latest": {
@@ -162675,9 +162743,9 @@
           "isEol": false,
           "isMaintained": true,
           "latest": {
-            "name": "3.5.48",
-            "date": "2026-12-18",
-            "link": "https://github.com/vuejs/core/releases/tag/v3.5.48"
+            "name": "3.5.49",
+            "date": "2027-01-01",
+            "link": "https://github.com/vuejs/core/releases/tag/v3.5.49"
           }
         },
         {
