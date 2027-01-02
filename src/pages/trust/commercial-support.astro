@@ -1,4 +1,5 @@
 ---
+import { eolPath } from '@/lib/site-path';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { featuredProducts, getJapanCommercialSupport } from '@/lib/eol';
 import { formatJaDate } from '@/lib/date';
@@ -15,7 +16,7 @@ const rows = featuredProducts().flatMap((product) => {
 >
   <section class="page-head"><div class="container">
     <nav class="breadcrumb" aria-label="パンくずリスト">
-      <a href="/">ホーム</a><span>/</span><a href="/trust/official-sources/">公式ソース照合</a><span>/</span><span aria-current="page">商用サポート</span>
+      <a href={eolPath('/')}>ホーム</a><span>/</span><a href={eolPath('/trust/official-sources/')}>公式ソース照合</a><span>/</span><span aria-current="page">商用サポート</span>
     </nav>
     <span class="eyebrow">TRUST & SUPPORT OPTIONS</span>
     <h1>日本で利用できる商用サポート</h1>
@@ -38,7 +39,7 @@ const rows = featuredProducts().flatMap((product) => {
       {rows.map(({ product, support }) => (
         <article class="version-item">
           <span class="eyebrow">COMMERCIAL SUPPORT</span>
-          <h2><a href={`/eol/${product.slug}/`}>{product.label}</a></h2>
+          <h2><a href={eolPath(`/eol/${product.slug}/`)}>{product.label}</a></h2>
           <h3>{support.service}</h3>
           <p><strong>提供:</strong> {support.provider}</p>
           <p>{support.summary}</p>
@@ -67,7 +68,7 @@ const rows = featuredProducts().flatMap((product) => {
         <li>オープンソース版と商用版でサポート対象が異なる製品があります。契約対象の製品名・エディションを確認してください。</li>
         <li>移行できる場合は、原則としてサポート中の新しいバージョンへの更新を優先してください。</li>
       </ul>
-      <p><a href="/trust/official-sources/">主要20製品の公式ソース照合状況を見る →</a></p>
+      <p><a href={eolPath('/trust/official-sources/')}>主要20製品の公式ソース照合状況を見る →</a></p>
     </section>
   </div></section>
 </BaseLayout>

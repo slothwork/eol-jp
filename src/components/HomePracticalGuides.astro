@@ -1,4 +1,5 @@
 ---
+import { eolPath } from '@/lib/site-path';
 import VersionCheckGuide from '@/components/VersionCheckGuide.astro';
 import { getProduct } from '@/lib/eol';
 const guides = ['nodejs', 'python', 'php'].flatMap((slug) => {
@@ -15,7 +16,7 @@ const guides = ['nodejs', 'python', 'php'].flatMap((slug) => {
         <article class="panel">
           <h3>{product.label}</h3>
           <VersionCheckGuide slug={product.slug} />
-          <p><a href={`/eol/${product.slug}/#version-support-table`}>{product.label}のサポート期限を確認 →</a></p>
+          <p><a href={eolPath(`/eol/${product.slug}/#version-support-table`)}>{product.label}のサポート期限を確認 →</a></p>
         </article>
       ))}
     </div>
@@ -34,7 +35,7 @@ const guides = ['nodejs', 'python', 'php'].flatMap((slug) => {
           <li>フレームワークとデータベース</li>
           <li>Webサーバー・リバースプロキシ</li>
         </ul>
-        <p><a href="/category/framework/">フレームワーク・ランタイムから確認 →</a></p>
+        <p><a href={eolPath('/category/framework/')}>フレームワーク・ランタイムから確認 →</a></p>
       </article>
       <article class="panel">
         <h3>サーバー・インフラ</h3>
@@ -44,7 +45,7 @@ const guides = ['nodejs', 'python', 'php'].flatMap((slug) => {
           <li>データベース・キャッシュ・監視製品</li>
           <li>マネージドサービス固有の提供期限</li>
         </ul>
-        <p><a href="/category/server-app/">サーバー・インフラ製品から確認 →</a></p>
+        <p><a href={eolPath('/category/server-app/')}>サーバー・インフラ製品から確認 →</a></p>
       </article>
       <article class="panel">
         <h3>社内PC・業務端末</h3>
@@ -54,7 +55,7 @@ const guides = ['nodejs', 'python', 'php'].flatMap((slug) => {
           <li>業務システムが要求する実行環境</li>
           <li>端末メーカーの保守条件と更新要件</li>
         </ul>
-        <p><a href="/category/os/">OSの期限から確認 →</a></p>
+        <p><a href={eolPath('/category/os/')}>OSの期限から確認 →</a></p>
       </article>
     </div>
     <p class="section-note">当サイトに掲載されていない製品やサービスの期限は、提供元の公式情報で確認してください。</p>

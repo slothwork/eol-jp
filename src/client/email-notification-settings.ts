@@ -1,3 +1,4 @@
+import { eolPath } from '@/lib/site-path';
 import {
   EMAIL_NOTIFICATION_STORAGE_KEY,
   MAX_EMAIL_NOTIFICATION_ITEMS,
@@ -115,7 +116,7 @@ const updateUi = () => {
 const initialize = async () => {
   emailState = parseEmailNotificationState(localStorage.getItem(EMAIL_NOTIFICATION_STORAGE_KEY));
   try {
-    const response = await fetch('/api/notifications/email/config', { headers: { Accept: 'application/json' } });
+    const response = await fetch(eolPath('/api/notifications/email/config'), { headers: { Accept: 'application/json' } });
     const config = await response.json() as { enabled?: boolean; turnstileSiteKey?: string | null };
     emailEnabled = Boolean(response.ok && config.enabled && config.turnstileSiteKey);
     if (!emailEnabled) {
@@ -138,7 +139,7 @@ const initialize = async () => {
 
     if (emailState.subscription) {
       const { id, token } = emailState.subscription;
-      const response = await fetch(`/api/notifications/email/subscriptions/${encodeURIComponent(id)}`, {
+      const response = await fetch(eolPath(`/api/notifications/email/subscriptions/${encodeURIComponent(id)}`), {
         headers: { Authorization: `Bearer ${token}`, Accept: 'application/json' }
       });
       if (response.status === 404 || response.status === 401) {
@@ -166,7 +167,7 @@ requestForm?.addEventListener('submit', async (event) => {
   }
   if (requestButton) requestButton.disabled = true;
   try {
-    const response = await fetch('/api/notifications/email/request', {
+    const response = await fetch(eolPath('/api/notifications/email/request'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify({ email, turnstileToken, ...payload })
@@ -197,7 +198,7 @@ verifyForm?.addEventListener('submit', async (event) => {
   if (!challengeId) return;
   if (verifyButton) verifyButton.disabled = true;
   try {
-    const response = await fetch('/api/notifications/email/verify', {
+    const response = await fetch(eolPath('/api/notifications/email/verify'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify({ challengeId, code: codeInput?.value.trim() ?? '' })
@@ -248,7 +249,7 @@ syncButton?.addEventListener('click', async () => {
   const payload = readPayload();
   if (syncButton) syncButton.disabled = true;
   try {
-    const response = await fetch(`/api/notifications/email/subscriptions/${encodeURIComponent(subscription.id)}`, {
+    const response = await fetch(eolPath(`/api/notifications/email/subscriptions/${encodeURIComponent(subscription.id)}`), {
       method: 'PUT',
       headers: {
         Authorization: `Bearer ${subscription.token}`,
@@ -278,7 +279,7 @@ deleteButton?.addEventListener('click', async () => {
   clearMessage();
   if (deleteButton) deleteButton.disabled = true;
   try {
-    const response = await fetch(`/api/notifications/email/subscriptions/${encodeURIComponent(subscription.id)}`, {
+    const response = await fetch(eolPath(`/api/notifications/email/subscriptions/${encodeURIComponent(subscription.id)}`), {
       method: 'DELETE',
       headers: { Authorization: `Bearer ${subscription.token}` }
     });

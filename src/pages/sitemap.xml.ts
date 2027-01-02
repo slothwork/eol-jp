@@ -1,3 +1,4 @@
+import { eolPath } from '@/lib/site-path';
 import { products } from '@/lib/eol';
 import { isIndexableProduct } from '@/lib/index-policy';
 
@@ -26,7 +27,7 @@ export async function GET({ site }: { site?: URL }) {
     ...indexableProducts.map((product) => `/eol/${product.slug}/`)
   ];
   const urls = [...new Set(paths)]
-    .map((path) => `<url><loc>${new URL(path, base).toString()}</loc></url>`)
+    .map((path) => `<url><loc>${new URL(eolPath(path), base).toString()}</loc></url>`)
     .join('');
 
   return new Response(

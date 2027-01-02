@@ -1,4 +1,5 @@
 ---
+import { eolPath } from '@/lib/site-path';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import {
   featuredProducts,
@@ -23,7 +24,7 @@ const nonComparableCount = rows.filter(({ review }) => review?.comparisonStatus 
 >
   <section class="page-head"><div class="container">
     <nav class="breadcrumb" aria-label="パンくずリスト">
-      <a href="/">ホーム</a><span>/</span><span aria-current="page">公式ソース照合状況</span>
+      <a href={eolPath('/')}>ホーム</a><span>/</span><span aria-current="page">公式ソース照合状況</span>
     </nav>
     <span class="eyebrow">TRUST & VERIFICATION</span>
     <h1>ベンダー公式ソースとの照合状況</h1>
@@ -41,7 +42,7 @@ const nonComparableCount = rows.filter(({ review }) => review?.comparisonStatus 
     <div class="notice">
       <strong>表示の読み方</strong>
       <p>「公式ソース確認済み」は、そのURLがベンダー/公式プロジェクトの一次情報として確認できたことを示します。「公式日付と一致確認済み」は、別途サイトのスナップショットに入っているEOL日を人手で照合した場合だけ表示します。</p>
-      <p><a href="/trust/commercial-support/">日本で利用できる商用サポート情報を見る →</a></p>
+      <p><a href={eolPath('/trust/commercial-support/')}>日本で利用できる商用サポート情報を見る →</a></p>
     </div>
 
     <div class="table-wrap"><table>
@@ -57,7 +58,7 @@ const nonComparableCount = rows.filter(({ review }) => review?.comparisonStatus 
       <tbody>
         {rows.map(({ product, review }) => (
           <tr>
-            <td><a href={`/eol/${product.slug}/`}><strong>{product.label}</strong></a></td>
+            <td><a href={eolPath(`/eol/${product.slug}/`)}><strong>{product.label}</strong></a></td>
             <td>
               {review ? <a href={review.sourceUrl} rel="external">{review.sourceLabel} →</a> : <span>未登録</span>}
               {review?.note && <><br/><small>{review.note}</small></>}

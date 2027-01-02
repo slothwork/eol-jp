@@ -1,4 +1,5 @@
 ---
+import { eolPath } from '@/lib/site-path';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import DenseTable from '@/components/DenseTable.astro';
 import changeLog from '@/data/change-log.json';
@@ -67,7 +68,7 @@ function changeText(event: ChangeEvent) {
     <div class="notice">
       <strong>履歴について</strong>
       <p>このページは公式ベンダーの変更履歴そのものではなく、EOL情報.jp が定期同期時に検出した差分です。重要な判断では必ず製品ページから公式サポート方針も確認してください。</p>
-      <p><a href="/trust/audit-log/">変更前後のSHA-256を含むデータ監査ログを見る →</a></p>
+      <p><a href={eolPath('/trust/audit-log/')}>変更前後のSHA-256を含むデータ監査ログを見る →</a></p>
     </div>
 
     {visibleEvents.length > 0 ? (
@@ -86,7 +87,7 @@ function changeText(event: ChangeEvent) {
             <tr data-product={event.product}>
               <td class="change-table-date"><time datetime={event.detectedAt}>{formatJaDate(event.detectedAt.slice(0, 10))}</time></td>
               <td class="change-table-type"><span class="eyebrow">{changeLabel(event)}</span></td>
-              <td class="change-table-product"><a href={`/eol/${event.product}/`}>{event.label}</a></td>
+              <td class="change-table-product"><a href={eolPath(`/eol/${event.product}/`)}>{event.label}</a></td>
               <td class="change-table-release"><strong>{event.release}</strong></td>
               <td class="change-table-detail">{changeText(event)}</td>
             </tr>

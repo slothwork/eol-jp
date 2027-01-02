@@ -1,4 +1,5 @@
 ---
+import { eolPath } from '@/lib/site-path';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import DeadlineTable from '@/components/DeadlineTable.astro';
 import { upcomingReleases } from '@/lib/eol';
@@ -23,10 +24,10 @@ const items = upcomingReleases(config.days);
     <h1>{config.title}</h1>
     <p>{config.lead}</p>
     <div class="hero-actions">
-      <a class="button" href="/upcoming/30-days/">30日以内</a>
-      <a class="button" href="/upcoming/90-days/">90日以内</a>
-      <a class="button" href="/upcoming/180-days/">180日以内</a>
-      <a class="button" href="/upcoming/">1年以内</a>
+      <a class="button" href={eolPath('/upcoming/30-days/')}>30日以内</a>
+      <a class="button" href={eolPath('/upcoming/90-days/')}>90日以内</a>
+      <a class="button" href={eolPath('/upcoming/180-days/')}>180日以内</a>
+      <a class="button" href={eolPath('/upcoming/')}>1年以内</a>
     </div>
   </div></section>
   <section class="section"><div class="container">

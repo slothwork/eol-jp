@@ -1,4 +1,5 @@
 ---
+import { eolPath } from '@/lib/site-path';
 import DenseTable from '@/components/DenseTable.astro';
 import changeLog from '@/data/change-log.json';
 import { products } from '@/lib/eol';
@@ -32,7 +33,7 @@ function direction(from?: string | null, to?: string | null) {
           <tr>
             <td class="change-table-date"><time datetime={event.detectedAt}>{new Date(event.detectedAt).toLocaleDateString('ja-JP', { timeZone: 'Asia/Tokyo' })}</time></td>
             <td class="change-table-type">{event.type === 'eol-changed' ? 'EOL変更' : '通常サポート変更'}</td>
-            <td class="change-table-product"><a href={`/eol/${event.product}/`}>{event.label}</a></td>
+            <td class="change-table-product"><a href={eolPath(`/eol/${event.product}/`)}>{event.label}</a></td>
             <td class="change-table-release"><strong>{event.release}</strong></td>
             <td class="change-table-detail">{formatJaDate(event.from)} → {formatJaDate(event.to)}<span class="dense-table-secondary">{direction(event.from, event.to)}</span></td>
           </tr>
@@ -40,6 +41,6 @@ function direction(from?: string | null, to?: string | null) {
       </DenseTable>
     ) : <p class="notice">記録済みの期限変更はまだありません。変更を検出すると、ここに表示します。</p>}
     <p class="section-note">元データの訂正を含む場合があります。実際のサポート条件は製品ページから公式情報をご確認ください。</p>
-    <p><a href="/changes/">変更履歴をすべて見る →</a></p>
+    <p><a href={eolPath('/changes/')}>変更履歴をすべて見る →</a></p>
   </div>
 </section>

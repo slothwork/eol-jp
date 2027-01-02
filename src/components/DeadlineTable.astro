@@ -1,4 +1,5 @@
 ---
+import { eolPath } from '@/lib/site-path';
 import DenseTable from '@/components/DenseTable.astro';
 import StatusBadge from '@/components/StatusBadge.astro';
 import type { Product } from '@/lib/eol';
@@ -47,7 +48,7 @@ const headers = [
 >
   {items.map(({ product, release }) => (
     <tr data-deadline-row>
-      <td class="deadline-table-product"><strong><a href={`/eol/${product.slug}/`}>{product.label}</a></strong></td>
+      <td class="deadline-table-product"><strong><a href={eolPath(`/eol/${product.slug}/`)}>{product.label}</a></strong></td>
       <td class="deadline-table-version"><strong>{release.name}</strong>{release.isLts && <span class="dense-table-inline-note">LTS</span>}</td>
       <td class="deadline-table-status"><StatusBadge status={statusFor(release)} /></td>
       <td class="deadline-table-relative"><strong>{relativeEol(release.eolFrom)}</strong></td>

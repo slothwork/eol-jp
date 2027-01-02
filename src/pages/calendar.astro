@@ -1,4 +1,5 @@
 ---
+import { eolPath } from '@/lib/site-path';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { upcomingReleases } from '@/lib/eol';
 import { formatJaDate } from '@/lib/date';
@@ -33,7 +34,7 @@ const monthLabel = (month: string) => {
 <BaseLayout title="EOLカレンダー" description="ソフトウェア・OS・データベースのEOL予定を月別カレンダー形式で確認できます。iCalendarも購読できます。">
   <section class="page-head"><div class="container">
     <h1>EOLカレンダー</h1>
-    <p>今後2年間のサポート終了予定を月単位で確認できます。<a href="/calendar.ics">iCalendarを購読</a>できます。</p>
+    <p>今後2年間のサポート終了予定を月単位で確認できます。<a href={eolPath('/calendar.ics')}>iCalendarを購読</a>できます。</p>
   </div></section>
 
   <section class="section"><div class="container">
@@ -54,7 +55,7 @@ const monthLabel = (month: string) => {
       <div id="calendar-list" class="deadline-list">
         {initialItems.map((item) => (
           <div class="deadline-row">
-            <div><strong><a href={`/eol/${item.productSlug}/`}>{item.productLabel}</a></strong></div>
+            <div><strong><a href={eolPath(`/eol/${item.productSlug}/`)}>{item.productLabel}</a></strong></div>
             <div>v{item.releaseName}</div>
             <div>{item.dateLabel}</div>
             <div class="muted">EOL</div>
@@ -67,6 +68,7 @@ const monthLabel = (month: string) => {
 
   <script id="calendar-data" type="application/json" is:inline set:html={JSON.stringify(calendarData)}></script>
   <script>
+    import { eolPath } from '@/lib/site-path';
     type CalendarItem = {
       productLabel: string;
       productSlug: string;
@@ -103,7 +105,7 @@ const monthLabel = (month: string) => {
       if (count) count.textContent = `${items.length}件`;
       list.innerHTML = items.map((item) => `
         <div class="deadline-row">
-          <div><strong><a href="/eol/${encodeURIComponent(item.productSlug)}/">${escapeHtml(item.productLabel)}</a></strong></div>
+          <div><strong><a href="${eolPath(`/eol/${encodeURIComponent(item.productSlug)}/`)}">${escapeHtml(item.productLabel)}</a></strong></div>
           <div>v${escapeHtml(item.releaseName)}</div>
           <div>${escapeHtml(item.dateLabel)}</div>
           <div class="muted">EOL</div>

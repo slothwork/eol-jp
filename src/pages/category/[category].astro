@@ -1,4 +1,5 @@
 ---
+import { eolPath } from '@/lib/site-path';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import ProductTable from '@/components/ProductTable.astro';
 import { getCategoryLabel, products } from '@/lib/eol';
@@ -22,7 +23,7 @@ const title = `${label}のEOL・サポート終了日一覧`;
     <p>{items.length}製品を掲載しています。製品・対象系列・EOL期限をテーブルで比較し、詳細は各製品ページで確認できます。</p>
     <nav class="filter-tabs" aria-label="カテゴリを切り替える">
       {categories.map((item) => (
-        <a class:list={['filter-tab', item === category && 'active']} href={`/category/${item}/`} aria-current={item === category ? 'page' : undefined}>
+        <a class:list={['filter-tab', item === category && 'active']} href={eolPath(`/category/${item}/`)} aria-current={item === category ? 'page' : undefined}>
           {getCategoryLabel(item)}
         </a>
       ))}

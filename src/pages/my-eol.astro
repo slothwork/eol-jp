@@ -1,4 +1,5 @@
 ---
+import { eolPath } from '@/lib/site-path';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import DenseTable from '@/components/DenseTable.astro';
 
@@ -62,7 +63,7 @@ const myEolHeaders = [
       <div class="panel" data-my-eol-empty hidden>
         <h2>まだ保存された製品はありません</h2>
         <p>各製品ページの「MY EOL」から利用中バージョンを保存すると、ここに一覧表示されます。</p>
-        <a class="button primary" href="/eol/">製品一覧から選ぶ</a>
+        <a class="button primary" href={eolPath('/eol/')}>製品一覧から選ぶ</a>
       </div>
 
       <div data-my-eol-content hidden>

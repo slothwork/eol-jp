@@ -1,4 +1,5 @@
 ---
+import { eolBasePath, eolLogicalPath, eolPath } from '@/lib/site-path';
 import '@/styles.css';
 import '@/design-tokens.css';
 import '@/external-notifications.css';
@@ -14,11 +15,12 @@ interface Props {
   canonicalPath?: string;
   noindex?: boolean;
 }
-const { title, description, canonicalPath = Astro.url.pathname, noindex = false } = Astro.props;
+const { title, description, canonicalPath: inputCanonicalPath = Astro.url.pathname, noindex = false } = Astro.props;
+const canonicalPath = eolLogicalPath(inputCanonicalPath);
 const siteName = 'EOL情報.jp';
 const siteBase = Astro.site ?? Astro.url.origin;
-const canonical = new URL(canonicalPath, siteBase).toString();
-const ogImage = new URL('/og-default.png', siteBase).toString();
+const canonical = new URL(eolPath(canonicalPath), siteBase).toString();
+const ogImage = new URL(eolPath('/og-default.png'), siteBase).toString();
 const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
 const navItems = [
   { href: '/eol/', label: '製品一覧', prefixes: ['/eol/', '/category/'] },
@@ -46,8 +48,8 @@ const productHistorySlug = canonicalPath.match(/^\/eol\/([^/]+)\/$/)?.[1] ?? nul
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex,follow" />}
     <link rel="canonical" href={canonical} />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href={eolPath('/favicon.svg')} />
+    <link rel="apple-touch-icon" sizes="180x180" href={eolPath('/apple-touch-icon.png')} />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="ja_JP" />
     <meta property="og:site_name" content={siteName} />
@@ -70,7 +72,7 @@ const productHistorySlug = canonicalPath.match(/^\/eol\/([^/]+)\/$/)?.[1] ?? nul
       '@context': 'https://schema.org',
       '@type': 'WebSite',
       name: siteName,
-      url: Astro.site?.toString() ?? canonical,
+      url: eolBasePath ? new URL(eolPath('/'), siteBase).toString() : Astro.site?.toString() ?? canonical,
       image: ogImage,
       inLanguage: 'ja-JP',
       description: 'ソフトウェアやOSのEOL・サポート終了日を日本語で確認できるサイト'
@@ -79,7 +81,7 @@ const productHistorySlug = canonicalPath.match(/^\/eol\/([^/]+)\/$/)?.[1] ?? nul
   <body>
     <header class="site-header" data-site-header>
       <div class="container nav-wrap">
-        <a class="brand" href="/">EOL情報.jp</a>
+        <a class="brand" href={eolPath('/')}>EOL情報.jp</a>
         <button
           class="mobile-nav-toggle"
           type="button"
@@ -94,7 +96,7 @@ const productHistorySlug = canonicalPath.match(/^\/eol\/([^/]+)\/$/)?.[1] ?? nul
           {navItems.map((item) => {
             const current = navCurrent(item.href, item.prefixes);
             return (
-              <a href={item.href} aria-current={current}>
+              <a href={eolPath(item.href)} aria-current={current}>
                 {current && <span aria-hidden="true">• </span>}
                 {current ? <strong>{item.label}</strong> : item.label}
               </a>
@@ -135,14 +137,14 @@ const productHistorySlug = canonicalPath.match(/^\/eol\/([^/]+)\/$/)?.[1] ?? nul
           <p>ライフサイクルデータの一部は <a href="https://endoflife.date/" rel="external">endoflife.date</a> を利用しています。</p>
           <nav class="footer-links" aria-label="フッターナビゲーション">
             <a href="https://slothwright.com/" target="_blank" rel="external noopener noreferrer">運営サイト：Slothwright（新しいタブ）</a>
-            <a href="/about/">データ出典・免責事項</a>
-            <a href="/trust/official-sources/">公式ソース照合状況</a>
-            <a href="/trust/audit-log/">変更監査ログ</a>
-            <a href="/changes/">変更履歴</a>
-            <a href="/api/">公開API</a>
-            <a href="/my-eol/github-import/">GitHubから検出</a>
-            <a href="/feed.xml">RSS</a>
-            <a href="/calendar.ics">iCalendar</a>
+            <a href={eolPath('/about/')}>データ出典・免責事項</a>
+            <a href={eolPath('/trust/official-sources/')}>公式ソース照合状況</a>
+            <a href={eolPath('/trust/audit-log/')}>変更監査ログ</a>
+            <a href={eolPath('/changes/')}>変更履歴</a>
+            <a href={eolPath('/api/')}>公開API</a>
+            <a href={eolPath('/my-eol/github-import/')}>GitHubから検出</a>
+            <a href={eolPath('/feed.xml')}>RSS</a>
+            <a href={eolPath('/calendar.ics')}>iCalendar</a>
           </nav>
         </div>
       </div>
